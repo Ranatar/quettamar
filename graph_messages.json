@@ -1151,56 +1151,48 @@
   "ru": "Что показать",
   "en": "Show"
  },
- "ux.kind.unusual": {
-  "ru": "производные корня из редко сходящихся смысловых групп",
-  "en": "derivatives of a root from semantic groups that seldom meet"
+ "ux.kind.shift": {
+  "ru": "сдвиги значения: корень и далёкие от него производные",
+  "en": "shifts of meaning: a root and derivatives far from it"
  },
- "ux.kind.explained": {
-  "ru": "названия, объяснённые в заметках Eldamo",
-  "en": "names explained in Eldamo’s notes"
+ "ux.kind.named": {
+  "ru": "названия-образы: буквальный смысл слова или имени",
+  "en": "names as pictures: the literal sense of a word or name"
  },
  "ux.kind.converge": {
-  "ru": "сближения: похожи формой и значением, общего источника нет",
-  "en": "convergences: alike in form and meaning, no common source"
+  "ru": "сближения: похожие слова из разных корней",
+  "en": "convergences: alike words from different roots"
  },
- "ux.about.unusual": {
-  "ru": "Производные корня по одним деривациям (без элементов и слияний), чья смысловая группа Eldamo (группы Бака: Physical World, Body Parts and Functions, Emotion…) реже всего встречается под одним корнем с группами остальных его производных. Сверху — самые неожиданные.",
-  "en": "Derivatives of a root along derivations only (no elements or merges) whose Eldamo semantic group (Buck’s groups: Physical World, Body Parts and Functions, Emotion…) least often meets the groups of its other derivatives under one root. The most unexpected first."
+ "ux.kind.check": {
+  "ru": "связи, которые стоит проверить",
+  "en": "links worth checking"
  },
- "ux.about.explained": {
-  "ru": "Производные корня, чьи заметки в Eldamo объясняют, почему слово так названо, или чья глосса даёт буквальное значение. Имена видны при включённой галочке «имена».",
-  "en": "Derivatives of a root whose Eldamo notes explain why the word is so called, or whose gloss gives its literal meaning. Names show when the “names” switch is on."
+ "ux.about.shift": {
+  "ru": "Корень и производные, чьё значение ушло от него далеко: животное — «издающее звуки», остров — «торчащее». Отобрано вручную; заметка объясняет мостик между значениями.",
+  "en": "A root and derivatives whose meaning moved far from it: an animal is “one that makes sounds”, an island “one that sticks up”. Picked by hand; the note explains the bridge between the meanings."
+ },
+ "ux.about.named": {
+  "ru": "Слова и имена, чей буквальный смысл — образ: роса — «звёздный сок», Орион — «Мечник Небес». Среди них есть и сложения нео-эльдарина.",
+  "en": "Words and names whose literal sense is a picture: dew is “star-juice”, Orion “the Swordsman of Heaven”. Neo-Eldarin compounds are among them."
  },
  "ux.about.converge": {
-  "ru": "Пары поздних слов (Q., S.), похожих и формой, и словом глоссы, у которых нет общего источника по связям происхождения и нет связи-сравнения: кандидаты в народную этимологию или в забытое родство. Рядом — их корни.",
-  "en": "Pairs of later words (Q., S.) alike both in form and in a word of the gloss that have no common source along links of origin and no link of comparison: candidates for folk etymology or a forgotten kinship. Their roots beside them."
+  "ru": "Слова, похожие и формой, и значением, но выведенные из разных корней: hithren и mithren — оба «серый».",
+  "en": "Words alike in form and in meaning but derived from different roots: hithren and mithren both mean “grey”."
+ },
+ "ux.about.check": {
+  "ru": "Связи графа, которые выглядят неожиданно, но, возможно, это склейка корней или пробел в данных.",
+  "en": "Links of the graph that look unexpected but may be merged roots or a gap in the data."
  },
  "ux.none": {
-  "ru": "В данных графа нет смысловых групп Eldamo.",
-  "en": "The graph data has no Eldamo semantic groups."
+  "ru": "Списка неожиданных этимологий в данных графа нет.",
+  "en": "The graph data has no list of unexpected etymologies."
  },
  "ux.empty": {
   "ru": "Ничего — при нынешних фильтрах языков и слов.",
   "en": "Nothing with the current filters of languages and words."
  },
- "ux.card.unusual": {
-  "ru": "Неожиданные производные",
-  "en": "Unexpected derivatives"
- },
- "ux.card.explained": {
-  "ru": "Объяснённые названия",
-  "en": "Explained names"
- },
- "ux.card.converge": {
-  "ru": "Сближения без общего источника",
-  "en": "Convergences without a common source"
- },
- "ux.unusual.title": {
-  "ru": "производные, чья смысловая группа редко сходится под одним корнем с группами других производных",
-  "en": "derivatives whose semantic group seldom meets those of the other derivatives under one root"
- },
- "ux.converge.title": {
-  "ru": "похожие формой и значением слова без общего источника и без связи-сравнения",
-  "en": "words alike in form and meaning without a common source or a link of comparison"
+ "ux.neo": {
+  "ru": "нео-эльдарин",
+  "en": "Neo-Eldarin"
  }
 }

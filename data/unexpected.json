@@ -1,0 +1,1459 @@
+{
+ "about": {
+  "ru": "Неожиданные этимологии, отобранные вручную по графу (Eldamo 0.8.14)",
+  "en": "Unexpected etymologies, picked by hand from the graph (Eldamo 0.8.14)"
+ },
+ "entries": [
+  {
+   "kind": "shift",
+   "ids": [
+    "2788343861",
+    "4257748311",
+    "4243988031"
+   ],
+   "ru": "Животное — «издающее нечленораздельные звуки»: у Толкина laman обычно о четвероногих (WJ/416).",
+   "en": "An animal is “one that makes inarticulate sounds”; Tolkien says laman was used mostly of four-footed beasts (WJ/416)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2015361065",
+    "836155143",
+    "2404162451"
+   ],
+   "ru": "Привычка, обычай — то, что «пристало, прилипло».",
+   "en": "A habit or custom is what “sticks, cleaves” to one."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1697470297",
+    "1315538687"
+   ],
+   "ru": "«Лечить» от «молодой»: исцелить — значит омолодить.",
+   "en": "“To heal” from “young”: to heal is to make young again."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3818864254",
+    "4205744267",
+    "934524111"
+   ],
+   "ru": "Роза — от корня праздника, «праздничный» цветок.",
+   "en": "The rose comes from a root of feasting: the “festive” flower."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3868478593",
+    "1709219635",
+    "4133685985",
+    "1594792097"
+   ],
+   "ru": "Один корень даёт «трепет, ужас», «море» и «святой»: море и святыня — то, что внушает благоговейный страх.",
+   "en": "One root gives “awe, dread”, “sea” and “holy”: the sea and the sacred are what inspire awe."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2146334475",
+    "639945257"
+   ],
+   "ru": "Океан — «волнуемый ветром»: от корня «дуть, быть взволнованным».",
+   "en": "The ocean is “the one stirred by wind”: from a root “blow, be disturbed”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3135262111",
+    "1055386559",
+    "3950740861",
+    "1105424257"
+   ],
+   "ru": "Суша и дуб — от «твёрдого, иссохшего»: земля как твёрдое и сухое в противоположность воде, дуб как твёрдое дерево.",
+   "en": "Land and the oak come from “hard, dried up”: land as the dry and firm against water, the oak as the hard tree."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3817618641",
+    "1321915903"
+   ],
+   "ru": "Брод — от «шеи»: узкое место, перешеек через воду.",
+   "en": "A ford from “neck”: a narrow crossing over water."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1942130596",
+    "3774770873",
+    "76179337"
+   ],
+   "ru": "Шея — от «пересекать, проходить»: праформа ✶langō значила проход, перевал, перешеек и лишь потом шею (PE17/91–92).",
+   "en": "The neck from “cross, pass over”: ✶langō first meant a passage, a mountain pass or isthmus, then the neck (PE17/91–92)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2323310591",
+    "3234145695",
+    "999065361",
+    "4017635091"
+   ],
+   "ru": "Перешеек, талия и мост — всё «соединяющее».",
+   "en": "An isthmus, a waist and a bridge: all “joiners”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1563612417",
+    "3930209269",
+    "782831771"
+   ],
+   "ru": "От «рога» — мыс (рог суши) и олень (рогатый).",
+   "en": "From “horn”: a cape (a horn of land) and the deer (the horned one)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3639475677",
+    "1599520923"
+   ],
+   "ru": "Морда, нос — и мыс: «выступающее».",
+   "en": "Snout, nose and cape: “that which juts out”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3261961507",
+    "2353256327",
+    "912013899",
+    "1848226355"
+   ],
+   "ru": "Книга, кора и «голый» — от «снимать кору»: книга как кора, ср. латинское liber «кора, книга».",
+   "en": "Book, bark and “bald” from “peel”: a book as bark, compare Latin liber “bark, book”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1501200451",
+    "1014874171",
+    "285722173"
+   ],
+   "ru": "Руна — «резаное»: от корня «резать, рассекать».",
+   "en": "A rune is “a cut thing”: from “cut, cleave”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3163621569",
+    "3849434087"
+   ],
+   "ru": "Буква — «надрез, зарубка», как и руны.",
+   "en": "A letter is “an incision, a notch”, like the runes."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1374611429",
+    "3323631173",
+    "1675760439",
+    "848395871",
+    "2468728023",
+    "933365477"
+   ],
+   "ru": "От «один, единственный» — Единый (Eru), первоматерия erma (MR/338, 349) и пустыня («где одиноко»).",
+   "en": "From “one, alone”: the One (Eru), prime matter erma (MR/338, 349) and the desert (“the lonely place”)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "715547337",
+    "1062987751"
+   ],
+   "ru": "Вселенная называется словом «Будь!»: Eä — «есть, да будет» от глагола «существовать» (MR/39).",
+   "en": "The universe is named by the word “Be!”: Eä “it is, let it be” from the verb “exist” (MR/39)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2374539001",
+    "3655691749",
+    "1681774093",
+    "999040421"
+   ],
+   "ru": "Мир Арда — «владение»: от корня «держать, хранить, владеть».",
+   "en": "Arda, the World, is “a realm”: from “keep, hold, possess”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "721831795",
+    "2818816369",
+    "3222272777",
+    "3423653599"
+   ],
+   "ru": "Судьба — «установленное»: тот же корень «селиться, устанавливать», что и Ambar «мир, обиталище».",
+   "en": "Fate is “what is settled”: the same root “settle, establish” as Ambar “world, habitation”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "4136487061",
+    "3583944535",
+    "311394245"
+   ],
+   "ru": "Эльфы — «ушедшие»: одна из толкиновских этимологий Elda (рядом с «звёздным народом» от √EL и «прекрасными» от √DEL²).",
+   "en": "The Elves as “those who went away”: one of Tolkien’s etymologies of Elda (beside “star-folk” from √EL and “the fair” from √DEL²)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3171724219",
+    "1405651303",
+    "2557917401"
+   ],
+   "ru": "«Человек, кто-то» — «говорящий»: личность — тот, кто говорит словами (WJ/372).",
+   "en": "“Person, somebody” is “one who speaks”: a person speaks with words (WJ/372)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2689781023",
+    "3521740537",
+    "2784467005"
+   ],
+   "ru": "День — от «жара»: ✶auri «жар, время солнца» (PE17/120, 148).",
+   "en": "Day from “heat”: ✶auri “heat, period of sun” (PE17/120, 148)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3999209813",
+    "3071385603",
+    "3606114301"
+   ],
+   "ru": "Ворота — «подход», от корня направления «к».",
+   "en": "A gate is “an approach”, from a root of direction “to, towards”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2397948849",
+    "1036223143",
+    "4064662529"
+   ],
+   "ru": "Лягушка и блоха — «прыгуны».",
+   "en": "The frog and the flea are “leapers”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1782780429",
+    "1358554987",
+    "3825441513",
+    "4104058537",
+    "2924025105",
+    "152594715"
+   ],
+   "ru": "Лебедь (и в нео-квэнья лосось) — «стремительный».",
+   "en": "The swan (and in Neo-Quenya the salmon) is “the rushing one”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3343056359",
+    "496344991",
+    "2838634633"
+   ],
+   "ru": "Улица и плита — от «дробить, толочь»: мощёная, «битая» дорога.",
+   "en": "Street and flagstone from “crush, pound”: a paved, “beaten” road."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2732089993",
+    "2584365479",
+    "3626698653"
+   ],
+   "ru": "Комната и зал — от «дерева»: деревянная постройка.",
+   "en": "Room and hall from “wood”: a timber building."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "585932595",
+    "3431724583"
+   ],
+   "ru": "Дом — и (устар.) тело: тело как дом души (PE17/108).",
+   "en": "A house, and archaically the body: the body as the soul’s house (PE17/108)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1027069297",
+    "959060637",
+    "308669399"
+   ],
+   "ru": "Клятва и суд — от «неволи, темницы, рока»: клятва связывает.",
+   "en": "Oath and judgement from “duress, prison, doom”: an oath binds."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1963614533",
+    "1426393517",
+    "1620015377",
+    "4200449413"
+   ],
+   "ru": "Дружба и клятва — «узы»: от корня «связывать».",
+   "en": "Friendship and oath are “bonds”: from “bind”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2289996209",
+    "54714613"
+   ],
+   "ru": "Простить — «отпустить», как греческое ἀφίημι.",
+   "en": "To forgive is to “let go”, like Greek aphiēmi."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3034511199",
+    "399279737",
+    "1209194993"
+   ],
+   "ru": "Народ — «многие».",
+   "en": "A people is “the many”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3684699955",
+    "2761759351"
+   ],
+   "ru": "Служить — от «любить, заботиться»: служение как преданность.",
+   "en": "To serve from “love, care for”: service as devotion."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3079936879",
+    "3298435681",
+    "2277369249"
+   ],
+   "ru": "Надежда-доверие estel — «стойкость», от «оставаться твёрдым».",
+   "en": "Hope as trust, estel, is “steadfastness”, from “remain firm”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3250945375",
+    "2449627081",
+    "4200880481",
+    "3549544985"
+   ],
+   "ru": "Остров — «торчащий» из воды: tol лишь о скалистых островах с отвесными берегами (VT47/28); тот же корень даёт большой палец.",
+   "en": "An island “sticks up” from the water: tol properly of isles with sheer sides (VT47/28); the same root gives the thumb."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2153060147",
+    "722125299",
+    "1889777045",
+    "2517943711"
+   ],
+   "ru": "Искушение — «давление», от «угнетать, давить».",
+   "en": "Temptation is “pressure”, from “oppress, press”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "274140471",
+    "1670557505",
+    "2399437541"
+   ],
+   "ru": "Ночь и мгла — от «выдыхать»: тьма как испарение.",
+   "en": "Night and gloom from “breathe out”: darkness as an exhalation."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "4117350297",
+    "3825300573",
+    "4031180395",
+    "2498098539"
+   ],
+   "ru": "Пустота, бездна — «зевок», от «зевать, разевать» (ср. Гиннунгагап).",
+   "en": "The void, the abyss is “a yawn”, from “yawn, gape” (compare Ginnungagap)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3979401141",
+    "1552369487",
+    "126806607"
+   ],
+   "ru": "Живот — «пустое»: от корня «пустота».",
+   "en": "The belly is “the hollow”: from a root “void”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2747035577",
+    "3092365337",
+    "3148469075"
+   ],
+   "ru": "Чрево и раб — от «трудиться, страдать»: ср. английское labour «труд, роды».",
+   "en": "Womb and slave from “labour, be afflicted”: compare English labour."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2360940019",
+    "3570443779",
+    "496874211",
+    "147012101"
+   ],
+   "ru": "Изгородь и плоский речной остров — «лежащее».",
+   "en": "A hedge and a flat river isle: “that which lies”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "300830067",
+    "133691265",
+    "2825491331"
+   ],
+   "ru": "Горсть, сложенная ладонь — от «подходить, соответствовать».",
+   "en": "The cupped hand from “fit, suit”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1676885995",
+    "3865228681"
+   ],
+   "ru": "Лицо, щёки — «красное, румяное», как древнеанглийское rudu (Ety/KARÁN).",
+   "en": "Face, cheeks: “the ruddy”, like Old English rudu (Ety/KARÁN)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "205673835",
+    "3187467167",
+    "3748571905",
+    "589940275"
+   ],
+   "ru": "Господин, госпожа и порядок — от «владеть».",
+   "en": "Lord, lady and order from “possess”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "848755523",
+    "223773401"
+   ],
+   "ru": "Миловать — «дать место, уступить».",
+   "en": "To have mercy is to “make room, give way”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2267980685",
+    "3077901823",
+    "3770266621",
+    "1064816999"
+   ],
+   "ru": "Тополь и мачта — «стоящие прямо».",
+   "en": "The poplar and the mast: “those standing straight”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "471662883",
+    "3375594199",
+    "3061781529"
+   ],
+   "ru": "Дерево — «поднимающееся ввысь».",
+   "en": "A tree is “one that rises up”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "4078228143",
+    "996011749"
+   ],
+   "ru": "Лиственница — «волосатая» (хвоя как волосы).",
+   "en": "The larch is “the hairy one” (needles like hair)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2677154533",
+    "3617275365"
+   ],
+   "ru": "Кролик — от корня «лошадь» (у раннего Толкина ᴱ√LOPO — бегающие животные).",
+   "en": "The rabbit from a root “horse” (early ᴱ√LOPO had to do with running animals)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "121511331",
+    "4242767351",
+    "3776519379",
+    "526886071"
+   ],
+   "ru": "Чайка и кошка — «скулящие, мяукающие».",
+   "en": "The gull and the cat are “whiners”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "819768579",
+    "1267609903",
+    "2859895159",
+    "8771979"
+   ],
+   "ru": "Пчела и мёд — от «сочиться, капать».",
+   "en": "The bee and honey from “ooze, drip”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2893767113",
+    "2854880019",
+    "1181190183"
+   ],
+   "ru": "Белый, бледный — от «маленький, слабый».",
+   "en": "White, pale from “small, weak”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3531228993",
+    "1330131825"
+   ],
+   "ru": "«Почитаемый» — от «ужас, страх»: благоговение.",
+   "en": "“Revered” from “dread, terror”: awe."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2007955391",
+    "2864436961",
+    "2138204605"
+   ],
+   "ru": "Сердце (внутренний разум) — от «предостерегать, побуждать»: órë — внутренний голос, предупреждение.",
+   "en": "The heart (inner mind) from “warn, urge”: órë is an inner voice, a premonition."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "988926729",
+    "2025617429",
+    "2790153967"
+   ],
+   "ru": "Город и огороженное поле — от «вращаться вокруг точки»: круг ограды.",
+   "en": "A walled town and a fenced field from “revolve on a fixed point”: the circle of a fence."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3385538733",
+    "1921175447"
+   ],
+   "ru": "Цветок, который открывается и закрывается при любой смене света, — «мигающий» (PE17/146).",
+   "en": "A flower that opened and shut at any change of light: “the blinking one” (PE17/146)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "293576115",
+    "1667426933"
+   ],
+   "ru": "Улица — от «карабкаться руками и ногами»: так Толкин называл улицы Минас-Тирита.",
+   "en": "A street from “climb with hands and feet”: Tolkien’s word for the streets of Minas Tirith."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3408200903",
+    "1250275655",
+    "591465205"
+   ],
+   "ru": "Орёл и горный поток — «низвергающиеся».",
+   "en": "The eagle and the torrent: “those that come swooping down”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "711143803",
+    "931865129"
+   ],
+   "ru": "Телери — «замыкающие», последние в походе эльфов.",
+   "en": "The Teleri are “the hindmost” of the Elves on the march."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "662979175",
+    "1006295235",
+    "2968833565",
+    "2109433897"
+   ],
+   "ru": "Гриб — «навес», ранее inwetelumbe «навес фей» (QL/42, 90).",
+   "en": "The mushroom is “a canopy”, earlier inwetelumbe “fairy-canopy” (QL/42, 90)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "680679683",
+    "724907889"
+   ],
+   "ru": "Чудовище — «не-красота»: ú- + корень красоты.",
+   "en": "A monster is “un-beauty”: ú- with the root of beauty."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1353450485",
+    "3989707245",
+    "3107467887"
+   ],
+   "ru": "Берёза и королева — от «высоты и величия»: Элберет и серебристая берёза.",
+   "en": "The birch and the queen from “height and majesty”: Elbereth and the silver birch."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3623458469",
+    "3442276471"
+   ],
+   "ru": "Дёрн — «содранное»: от «сдирать, снимать».",
+   "en": "Turf is “the stripped”: from “strip, flay”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1021486877",
+    "3503701545",
+    "1154583583"
+   ],
+   "ru": "Хлеб — «куча», от «нагромождать».",
+   "en": "Bread is “a heap”, from “pile up”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2750554607",
+    "3486657907"
+   ],
+   "ru": "Гросс (144) — «собрание», от «собирать».",
+   "en": "A gross (144) is “a gathering”, from “gather”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "581250661",
+    "3872213169",
+    "2070709419"
+   ],
+   "ru": "Благодать — «сладость».",
+   "en": "Grace is “sweetness”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "553486517",
+    "1223740641",
+    "261637557"
+   ],
+   "ru": "Лето и «хвалить, благословлять» — от «жить, процветать».",
+   "en": "Summer and “to praise, bless” from “be alive, flourish”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2071154627",
+    "3106919459"
+   ],
+   "ru": "Воск — «скользкое».",
+   "en": "Wax is “the slippery”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1451832359",
+    "3364483487",
+    "3073908195"
+   ],
+   "ru": "Раковина — «звучащая»: рог Ульмо.",
+   "en": "The shell is “the resounding one”: the horn of Ulmo."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2926213191",
+    "344968903",
+    "1739068697"
+   ],
+   "ru": "Башня — от «один, первый»: стоящая особняком, выдающаяся.",
+   "en": "A tower from “one, first”: standing alone, prominent."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "864239635",
+    "3816813615",
+    "631518771",
+    "3415551581"
+   ],
+   "ru": "Нолдор — «мудрые», но Толкин выводил S. Noll и от √ÑGOL² «тёмно-бурый».",
+   "en": "The Noldor are “the wise”, but Tolkien also derived S. Noll from √ÑGOL² “dark-hued”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2165931205",
+    "1923199161"
+   ],
+   "ru": "Мужчина — «супруг»: от «вступать в брак».",
+   "en": "A man is “a husband”: from “wed”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3184130133",
+    "1339115679",
+    "2694772611"
+   ],
+   "ru": "Оборотень — от корня, который значит и «выть», и «искажать, обманывать, принимать чужой вид».",
+   "en": "The werewolf from a root meaning both “howl” and “falsify, deform, disguise”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3228054095",
+    "3448747961",
+    "2912052339",
+    "2220832587",
+    "1864027637"
+   ],
+   "ru": "Запад — «наклон, нисхождение» солнца.",
+   "en": "The west is the sun’s “bowing, going down”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1173773531",
+    "2160452415",
+    "1268185039"
+   ],
+   "ru": "Мёртвый и смертный — от «выдыхать»: умереть — испустить дух, ср. латинское exspirare.",
+   "en": "Dead and mortal from “breathe out”: to die is to expire, compare Latin exspirare."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3137038241",
+    "3364950527"
+   ],
+   "ru": "Жаждущий — «разинувший рот».",
+   "en": "Thirsty is “open-mouthed”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1421057433",
+    "3593477243",
+    "3380703333"
+   ],
+   "ru": "Луна — «Блуждающая» (UT/242).",
+   "en": "The Moon is “the Wayward” (UT/242)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2469577131",
+    "2107842759"
+   ],
+   "ru": "Осадок — «осевшее», от «сидеть», как латинское sedimentum от sedere.",
+   "en": "Residue is “what has sat down”, from “sit”, like Latin sedimentum from sedere."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2783482025",
+    "4133724681"
+   ],
+   "ru": "Машина — от «ум, сокровенная мысль», как engine от латинского ingenium.",
+   "en": "A machine from “mind, inner thought”, as engine from Latin ingenium."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2828293081",
+    "1520510967"
+   ],
+   "ru": "Химия — от «почвы, земли»: напоминает толкование «химии» через «чёрную землю» Египта.",
+   "en": "Chemistry from “soil, earth”: recalling the derivation of chemistry from the “black earth” of Egypt."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "962324493",
+    "3813683991",
+    "1104202725"
+   ],
+   "ru": "Угол и игла — от «три»: треугольник, трёхгранное острие.",
+   "en": "Corner and needle from “three”: a triangle, a three-edged point."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2229908895",
+    "3542178817"
+   ],
+   "ru": "Летучая мышь — «тихая».",
+   "en": "The bat is “the quiet one”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1736344325",
+    "3407556995"
+   ],
+   "ru": "«Прохладный, свежий (о воде)» — от «кипеть, пузыриться»: родниковая вода.",
+   "en": "“Cool, fresh (of water)” from “boil, bubble”: spring water."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2968833565",
+    "3982889789"
+   ],
+   "ru": "Струп — «кровля» над раной.",
+   "en": "A scab is “a roof” over a wound."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1553034811",
+    "1570977363"
+   ],
+   "ru": "Кувшин — «вращаемый» на гончарном круге.",
+   "en": "A jar is “the turned one” on the potter’s wheel."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1449481231",
+    "1204588533"
+   ],
+   "ru": "Сова — «кричащая», как петух того же корня.",
+   "en": "The owl is “the crier”, like the cock of the same root."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2471490339",
+    "2558263103"
+   ],
+   "ru": "Богатство — от «жадность, вожделение».",
+   "en": "Wealth from “greed, lust”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1938303951",
+    "1645250275",
+    "2302731731"
+   ],
+   "ru": "Мрамор — от «радость».",
+   "en": "Marble from “joy”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1223050479",
+    "1477365621"
+   ],
+   "ru": "Север — «правая сторона», юг — «левая»: стороны света названы, глядя на запад (PE17/18).",
+   "en": "North is “the right hand”, south “the left”: the quarters are named facing west (PE17/18)."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2915116991"
+   ],
+   "ru": "Люди — «Вторые»: второй народ после эльфов.",
+   "en": "Men are “the Second”: the second kindred after the Elves."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3070085111",
+    "3090842977"
+   ],
+   "ru": "Люди — «Хворые»; старость смертных — «годо-болезнь» (Ety/GENG-WĀ).",
+   "en": "Men are “the Sickly”; mortal old age is “year-sick” (Ety/GENG-WĀ)."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3711359261",
+    "935867799"
+   ],
+   "ru": "Люди — «Двуногие»; мелкие гномы — «двуногие звери»: синдар сперва сочли их животными (WJ/388).",
+   "en": "Men are “the Two-footed”; the Petty-dwarves “two-legged animals”: the Sindar first took them for beasts (WJ/388)."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3903080649"
+   ],
+   "ru": "Смертный — «склонный умереть».",
+   "en": "A mortal is “one apt to die”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "973681123",
+    "2014524399"
+   ],
+   "ru": "Люди — «Следующие», пришедшие после.",
+   "en": "Men are “the Followers”, those who came after."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2906921893"
+   ],
+   "ru": "Эльфы — «Говорящие».",
+   "en": "The Elves are “those that speak”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1531362389"
+   ],
+   "ru": "Нандор — «повернувшие назад».",
+   "en": "The Nandor are “those who go back”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "863158895",
+    "3593477243"
+   ],
+   "ru": "Луна — «Сияние» и «Блуждающая».",
+   "en": "The Moon is “the Sheen” and “the Wayward”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "4273482913",
+    "22584125"
+   ],
+   "ru": "Земля — «обиталище, поселение».",
+   "en": "The Earth is “the habitation, the settlement”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "49544953"
+   ],
+   "ru": "Год — «время роста, цветения».",
+   "en": "A year is “a time of growth, blooming”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1274666463"
+   ],
+   "ru": "Гласный — «недостающий».",
+   "en": "A vowel is “lacking”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1017752503"
+   ],
+   "ru": "Глубокая долина — «междуземье».",
+   "en": "A deep valley is “tween-land”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "4154323611"
+   ],
+   "ru": "Большой палец — «хвататель».",
+   "en": "The thumb is “the picker”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "4096509999"
+   ],
+   "ru": "Удача — «управление».",
+   "en": "Fortune is “governance”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "723386541",
+    "1323679033"
+   ],
+   "ru": "Дерево lebethron — «пальцевое»: «вероятно, потому что его листья… похожи на руку с пальцами» (PE17/89).",
+   "en": "The lebethron tree is the “finger tree”: “probably because its leaves… [were] shaped like a fingered hand” (PE17/89)."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3089808201"
+   ],
+   "ru": "Морозные узоры, снежинка — «холодное перо».",
+   "en": "Frost patterns, a snowflake: “chill feather”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2974067879"
+   ],
+   "ru": "Роса — «звёздный сок».",
+   "en": "Dew is “star-juice”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2237558917"
+   ],
+   "ru": "Вид травы — «перо ветра».",
+   "en": "A kind of grass: “wind feather”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3135473047",
+    "3468375187",
+    "3671129013"
+   ],
+   "ru": "Соловей — «певец сумерек», «дочь сумерек».",
+   "en": "The nightingale is “the dusk-singer”, “daughter of twilight”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2807327843",
+    "188173945"
+   ],
+   "ru": "Ласточка — «певец весны».",
+   "en": "The swallow is “the spring-singer”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2725102035"
+   ],
+   "ru": "Белка — «прячущая орехи» (PE22/155).",
+   "en": "The squirrel is “the nut-hider” (PE22/155)."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1989343939",
+    "2575898013",
+    "1859337157"
+   ],
+   "ru": "Орион — «Мечник Небес».",
+   "en": "Orion is “the Swordsman of Heaven”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3051931427",
+    "465515769"
+   ],
+   "ru": "Плеяды — «гроздь (серебряных) мух».",
+   "en": "The Pleiades are “a cluster of (silver) flies”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "443015957",
+    "268507763"
+   ],
+   "ru": "Радуга — «небесный мост».",
+   "en": "The rainbow is “the sky-bridge”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2539317947"
+   ],
+   "ru": "Дориат — «Земля Пояса» (Завесы Мелиан).",
+   "en": "Doriath is “the Land of the Girdle” (of Melian)."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "618362003"
+   ],
+   "ru": "Гондолин — «Поющий камень».",
+   "en": "Gondolin is “the Singing Stone”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2501521429",
+    "2277369249"
+   ],
+   "ru": "Две надежды: amdir — «взгляд вверх», надежда по разумению, estel — «стойкость», вера.",
+   "en": "Two hopes: amdir “looking up”, hope based on reason, and estel “steadfastness”, trust."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2776183209"
+   ],
+   "ru": "Гордый — «жестковыйный».",
+   "en": "Proud is “stiff-necked”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3493509515"
+   ],
+   "ru": "Осень — «падение», как английское fall.",
+   "en": "Autumn is “the fall”, like English fall."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2252580389"
+   ],
+   "ru": "Святки — «ночь полена».",
+   "en": "Yule is “log-night”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1537848751"
+   ],
+   "ru": "Злорадство — «радость раны».",
+   "en": "Schadenfreude is “wound-joy”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2451691919"
+   ],
+   "ru": "Улитка — «носящая дом».",
+   "en": "The snail is “the house-bearer”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1593795871"
+   ],
+   "ru": "Крокодил — «зубастое бревно».",
+   "en": "The crocodile is “a toothed beam”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3334463873"
+   ],
+   "ru": "Страус — «воробей-верблюд», как греческое στρουθοκάμηλος.",
+   "en": "The ostrich is a “sparrow-camel”, like Greek strouthokamēlos."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1873304745"
+   ],
+   "ru": "Медведь — «медоед», как русское «медведь».",
+   "en": "The bear is “honey-eater”, like Russian medved."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3098432903"
+   ],
+   "ru": "Кит — «овца волн».",
+   "en": "The whale is “the sheep of the waves”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2147847773"
+   ],
+   "ru": "Скупой — «змеиносердый».",
+   "en": "Miserly is “serpent-hearted”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1714023943"
+   ],
+   "ru": "Жуткий — «крадущий покой».",
+   "en": "Uncanny is “peace-stealing”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "193277445"
+   ],
+   "ru": "Делать бесполезное — «сеять камень».",
+   "en": "To waste effort is “to sow stone”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "645084977"
+   ],
+   "ru": "Скворец — «множество звёзд».",
+   "en": "The starling is “an abundance of stars”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2653650511"
+   ],
+   "ru": "Гусеница — «червь-верблюд».",
+   "en": "The caterpillar is a “camel worm”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2112506369"
+   ],
+   "ru": "Кувшинка — «водяная снежинка».",
+   "en": "The water lily is “a water snowflake”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1936323279"
+   ],
+   "ru": "Наперстянка — «колокол смерти».",
+   "en": "The foxglove is “the death-bell”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "4096616451"
+   ],
+   "ru": "Зарядить прибор — «наполнить молнией».",
+   "en": "To charge a device is “to fill with lightning”."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "3445738619",
+    "1654675747"
+   ],
+   "ru": "Два «серых» из разных корней: √KHITH «туман» и √MITH «серый».",
+   "en": "Two words for “grey” from different roots: √KHITH “mist” and √MITH “grey”."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "778130225",
+    "2806898495"
+   ],
+   "ru": "Два «ужаса»: √NDAY и √DYEL.",
+   "en": "Two words for “horror”: √NDAY and √DYEL."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "1423746157",
+    "3958295597"
+   ],
+   "ru": "Две «дочери»: √SEL(D) и √YEL.",
+   "en": "Two words for “daughter”: √SEL(D) and √YEL."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "4161645487",
+    "2945289967"
+   ],
+   "ru": "«Знойный, неприятно жаркий» — от √UG «не нравиться», а «быть горячим» — от √UR «жар».",
+   "en": "“Torrid, unpleasantly hot” comes from √UG “dislike”, “to be hot” from √UR “heat”."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "3151703189",
+    "2313781075",
+    "599940467"
+   ],
+   "ru": "«Огненный, пылающий» от √RUY и «огненно-красный» от √RUN.",
+   "en": "“Blazing, fiery” from √RUY and “fiery red” from √RUN."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "1232107373",
+    "993581959"
+   ],
+   "ru": "«Желанный, прелестный» от √IR «желать» и «драгоценный, прелестный» от √MIR.",
+   "en": "“Desirable, lovely” from √IR “desire” and “precious, lovely” from √MIR."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "267774209",
+    "2802355209"
+   ],
+   "ru": "Два «твёрдых»: √NDOR и √STOR.",
+   "en": "Two words for “hard”: √NDOR and √STOR."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "2323045631",
+    "1736299199",
+    "881359705",
+    "3154585085"
+   ],
+   "ru": "«Маленький» из трёх корней — √NIK, √PIK, √NIP: звукоизобразительный ряд.",
+   "en": "“Little” from three roots, √NIK, √PIK and √NIP: a sound-symbolic set."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "1243468823",
+    "2308381215"
+   ],
+   "ru": "«Драгоценный» от √MAY и от √MIR.",
+   "en": "“Precious” from √MAY and from √MIR."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "2028190201",
+    "4069992565"
+   ],
+   "ru": "«Белый, облако»: квенийское от √SPAN, синдаринское от √PHAN — Толкин перекраивал этимологию.",
+   "en": "“White, cloud”: the Quenya word from √SPAN, the Sindarin from √PHAN; Tolkien reshaped the etymology."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "1755704227",
+    "3713703897"
+   ],
+   "ru": "«Вождь» от √KAN «громко звать, приказывать» и от √KUN(DU) «вести».",
+   "en": "“Chief” from √KAN “cry aloud, command” and from √KUN(DU) “lead”."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "3576977983",
+    "246715839"
+   ],
+   "ru": "«Указывать» от √TEÑ и от √TEN.",
+   "en": "“Indicate” from √TEÑ and from √TEN."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "4273689701",
+    "1357813931"
+   ],
+   "ru": "Два «света»: √KAL и √GAL¹.",
+   "en": "Two words for “light”: √KAL and √GAL¹."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "3444682405",
+    "1138081385"
+   ],
+   "ru": "«Солнечный, золотой свет»: aure от ᴱ√AWA, laurë от √(G)LAWAR.",
+   "en": "“Sunlight, gold light”: aure from ᴱ√AWA, laurë from √(G)LAWAR."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "1855518633",
+    "1064582707"
+   ],
+   "ru": "Два lossë: «белый цветок» от √LOT(H) и «снежный» от √(G)LOS.",
+   "en": "Two lossë: “white flower” from √LOT(H) and “snowy” from √(G)LOS."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "3683864041",
+    "1127545279"
+   ],
+   "ru": "Ваньяр: «белокурые» (√GWAY) или «прекрасные» (√BAN).",
+   "en": "The Vanyar: “fair-haired” (√GWAY) or “fair, beautiful” (√BAN)."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "1092536931",
+    "2354154493"
+   ],
+   "ru": "Два «жить»: √KOY и √KUY «пробуждаться».",
+   "en": "Two verbs “to live”: √KOY and √KUY “awake”."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "2108335185",
+    "2109730547",
+    "2869193917"
+   ],
+   "ru": "Нео-синдаринское «козёл» выведено через ✶nayak из √NAY¹ «причинять горе»: так связывает Eldamo; стоит проверить, не случайное ли это совпадение форм (✶najak- «козёл», PE21/82).",
+   "en": "Neo-Sindarin “goat” is derived through ✶nayak from √NAY¹ “cause grief”, as Eldamo links it; worth checking whether this is a chance likeness of forms (✶najak- “goat”, PE21/82)."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "2518000351",
+    "3389605587"
+   ],
+   "ru": "Q. lúmë «время» на графе выводится из √UL «лить», хотя заметки Eldamo связывают его с √LU и ᴱ√LUHU.",
+   "en": "Q. lúmë “time” is derived on the graph from √UL “pour”, though Eldamo’s notes link it to √LU and ᴱ√LUHU."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "3548415883",
+    "2334454935",
+    "2375289541"
+   ],
+   "ru": "«Башня» выводится и из √BARAT «высокий», и из √M(B)ARAT «рок»: возможно, склейка двух корней.",
+   "en": "“Tower” derives both from √BARAT “lofty” and from √M(B)ARAT “doom”: perhaps two roots merged."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "1356770137",
+    "3613765759"
+   ],
+   "ru": "Q. tolyo «торчащий» (средний палец) выведен из √TOLOD «восемь», а заметки Eldamo — из √TOL «торчать» (VT47/10).",
+   "en": "Q. tolyo “sticker-up” (middle finger) is derived from √TOLOD “eight”, though Eldamo’s notes give √TOL “stick up” (VT47/10)."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "4114972767",
+    "548969375"
+   ],
+   "ru": "У этих сложений найден только корень второй части (√TEN): у leptenta- в Eldamo нет элементов, поэтому корни √LEP и √KHEN теряются.",
+   "en": "Only the root of the second part (√TEN) is found for these compounds: leptenta- has no elements in Eldamo, so √LEP and √KHEN are lost."
+  }
+ ]
+}

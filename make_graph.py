@@ -11,7 +11,8 @@ Nodes are Eldamo pages (words, primitive forms, roots), keyed by page id; edges 
 the origin to what comes from it (root -> primitive form -> word), with the relation:
 deriv, element, combine, see, deprecated, cognate (from the trees of the words) and
 merged, filed, rootderiv (from the index of roots). The graph is written as compact JSON
-into the template, at the /*GRAPH*/ placeholder, and the interface catalog graph_messages.json
+into the template, at the /*GRAPH*/ placeholder (with the hand-picked unexpected etymologies of
+data/unexpected.json), and the interface catalog graph_messages.json
 (key -> {ru, en}, next to the template) at /*MESSAGES*/, so the page is one self-contained file.
 """
 import json
@@ -112,10 +113,6 @@ def main(src, template, out, standalone=False):
             n['as'] = [src.get('id') or '', src['form']]   # its base: ᴱQ. aiko for ᴺQ.[ᴱQ.] aico
         if e.get('warnings'):
             n['wn'] = [WARN.index(x) for x in e['warnings']]   # Eldamo's ⚠️ and why
-        if e.get('cat'):
-            n['c'] = e['cat'][:2]       # the semantic group (Buck's: PW, BP, EM...): unexpected etymologies
-        if e.get('explained'):
-            n['ex'] = 1                 # Eldamo's notes explain why it is so called
 
     gap_seq = [0]
     in_tree = set()     # nodes some word's tree passes through
@@ -246,12 +243,16 @@ def main(src, template, out, standalone=False):
         'rels': RELS,
         'kinds': KINDS,
         'warn': WARN,
-        'cats': doc.get('categories', {}),     # Eldamo's names of the semantic groups (n.c)
         'ids': ids,
         'nodes': [nodes[x] for x in ids],
         'edges': [[index[a], index[b], RELS.index(rel)] + ([e] if e else [])
                   for (a, b, rel), e in edges.items()],
     }
+    # the unexpected etymologies picked by hand (data/unexpected.json next to the template): page ids
+    # and a note in both languages; the page shows those whose nodes are on the graph
+    picked = os.path.join(os.path.dirname(os.path.abspath(template)), 'data', 'unexpected.json')
+    if os.path.exists(picked):
+        graph['unexpected'] = json.load(open(picked, encoding='utf-8'))
     data = json.dumps(graph, ensure_ascii=False, separators=(',', ':'))
     data = data.replace('</', '<\\/')
     page = open(template, encoding='utf-8').read()

@@ -73,8 +73,6 @@ LANG_NAMES = {'nq': 'Neo-Quenya', 'q': 'Quenya', 'mq': 'Middle Quenya', 'eq': 'E
               'np': 'Neo-Primitive Elvish', 'p': 'Primitive Elvish', 'mp': 'Middle Primitive Elvish',
               'ep': 'Early Primitive Elvish'}
 MAX_DEPTH = 9
-# notes that explain a name or a meaning: the "unexpected etymologies" of the graph
-EXPLAINS = re.compile(r'\bso[ -]named\b|\bso[ -]called\W{0,3}(?:probably |perhaps |presumably )?because\b|\bnamed (?:for|because)\b|\bcalled (?:so )?because\b', re.I)
 WEAK_RULES = ('deprecated', 'cognate', 'struck')
 
 
@@ -1196,10 +1194,6 @@ def build(d: Data, group: str, R=None):
         }
         if w.get('mark'):
             e['mark'] = w.get('mark')
-        if w.get('cat'):
-            e['cat'] = w.get('cat')          # Eldamo's semantic category (Buck's groups: PW_, BP_, EM_...)
-        if EXPLAINS.search(w.findtext('notes') or ''):
-            e['explained'] = True            # its notes explain why it is so called (ᴱQ. telumbe, "fairy-canopy")
         # see_instead -- what Eldamo suggests instead (its <deprecated l v>); a form of another
         # conception merged into a word can carry it too (ᴹQ. ... inside a Q. word)
         # (as deprecation-index.xq: the word's own <deprecated>, else that of the word its <see> names:
@@ -1505,8 +1499,6 @@ def main(argv):
         print('roots:', info['roots'])
     doc = {
         'source': {'eldamo_version': d.root.get('version'), 'site': 'https://eldamo.org'},
-        # Eldamo's semantic groups (<cat-group id label>), the first two letters of a word's `cat`
-        'categories': {g.get('id'): g.get('label') for g in d.root.iter('cat-group')},
         'groups': info,
         'words': words,
         'roots': roots,

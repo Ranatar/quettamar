@@ -108,9 +108,6 @@ it is its own root.
   “Cognates” section. The “+N” counters by a label do not count them, a double-click expands them too; in the path
   search a cognate is a loose link (weight 2) and a change of branch. Before, the graph showed a cognate only when a
   way to a root went through it, so S. Edhelharn (its roots by the elements Edhel + sarn) had no Q. Elessar.
-- `cat` — Eldamo's semantic category (`PW_SUN`, `BP_HEA`…; the first two letters are Buck's group: world, body,
-  emotion…), on 19 thousand entries (the names of the groups are in `categories` at the top of the file, as in Eldamo); `explained: true` — Eldamo's notes explain why the word is so called
-  ("so named because…": Q. formen, S. thond). Both serve the unexpected etymologies of the graph.
 - `warnings` — why Eldamo puts ⚠️ before the word on its vocabulary and deprecation pages: `deprecated` (its own
   `<deprecated>`, or that of the word its `<see>` names), `deleted` (`|`), `rejected` (`-`), `doubtful` (`‽`),
   `unglossed`, `early` (ᴱ✶, ᴱN., ᴱQ., G.). Words of the three lists have none (the lists leave such words out);
@@ -339,21 +336,16 @@ the “form of another conception” mark, the card names neither their merge no
 they stand on their own. The marker ᴺQ.[ᴱQ.] belongs to the neologism and is hidden with it. The choice is remembered
 in the browser.
 
-**Unexpected etymologies** (a panel under the path between words) — three kinds apart, each a list from the most
-unexpected down; a click opens the node. The card of a root or a word shows the same.
-
-- *derivatives of a root from semantic groups that seldom meet* — derivatives of a root along derivations only (no
-  elements or merges) whose semantic group (`cat`) least often meets the groups of its other derivatives under one
-  root: the mean PMI of the pair of groups over all roots is below zero (√TIR "watch" → Q. tirion "watch-tower" —
-  warfare and hunting; ᴹ√UNUK → ᴺQ. unco "jar" — food);
-- *names explained in Eldamo's notes* — derivatives with `explained` or a literal meaning in the gloss ("(lit.)",
-  "(orig.)"): √LEP → Q. lepetta "Gondorian hardwood" (leaves like fingers), ᴹ√STUD → S. thond;
-- *convergences* — pairs of later words (Q., S.) alike in form (common subsequence ≥ 0.75) and in a word of the gloss
-  that have no common source along links of origin and no link of comparison (cognate, see, instead): candidates for
-  folk etymology or a forgotten kinship (Q. írima ~ mírima, S. hithren ~ mithren).
-
-All of it is computed in the browser from the graph data when the panel first opens, and follows the filters of
-languages and words.
+**Unexpected etymologies** (a panel under the path between words) — a list picked by hand, in
+`data/unexpected.json`; `make_graph.py` embeds it in the graph. Four sections: *shifts of meaning* — a root and
+derivatives far from it (√LAM “inarticulate sound” → Q. laman “animal”; √TOL “stick up” → Q. tollë “island”),
+*names as pictures* — the literal sense of a word or name (N. gilhof “dew”, lit. “star-juice”; Q. formen “north”,
+lit. “right hand”), *convergences* — words alike in form and meaning from different roots (S. hithren and mithren
+“grey”: √KHITH and √MITH) and *links worth checking* (perhaps merged roots or a gap in the data). Each entry has
+Eldamo pages and a note in both languages; it shows while one of its words passes the filters of languages and
+words, and also in the card of each of its nodes. The list comes from a full pass over candidates (derivatives
+whose gloss shares nothing with that of the root and of the derivatives close to it; glosses with “(lit.)” and
+“(orig.)”; pairs of alike words without a common source), checked against Eldamo's notes.
 
 **Path between words** (a panel under the search; the ends are picked in the fields or with “path from here” / “path
 to here” in a card; address `#path-<A>-<B>-<kind>-<crossings>`). Three kinds:

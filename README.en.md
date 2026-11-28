@@ -336,7 +336,7 @@ the “form of another conception” mark, the card names neither their merge no
 they stand on their own. The marker ᴺQ.[ᴱQ.] belongs to the neologism and is hidden with it. The choice is remembered
 in the browser.
 
-**Unexpected etymologies** (a panel under the path between words) — a list of 359 entries picked by hand, in
+**Unexpected etymologies** (a panel under the path between words) — a list of 467 entries picked by hand, in
 `data/unexpected.json`; `make_graph.py` embeds it in the graph. Four sections: *shifts of meaning* — a root and
 derivatives far from it (√LAM “inarticulate sound” → Q. laman “animal”; √TOL “stick up” → Q. tollë “island”),
 *names as pictures* — the literal sense of a word or name (N. gilhof “dew”, lit. “star-juice”; Q. formen “north”,
@@ -345,7 +345,7 @@ lit. “right hand”), *convergences* — words alike in form and meaning from 
 Eldamo pages and a note in both languages; it shows while one of its words passes the filters of languages and
 words, and also in the card of each of its nodes. The list comes from a full pass over candidates (derivatives
 whose gloss shares nothing with that of the root and of the derivatives close to it; glosses with “(lit.)” and
-“(orig.)”; pairs of alike words without a common source), checked against Eldamo's notes, and from reading through 2373 Eldamo notes that explain an origin (because, so called, literally, originally, connected to…).
+“(orig.)”; pairs of alike words without a common source), checked against Eldamo's notes, and from reading through 2373 Eldamo notes that explain an origin (because, so called, literally, originally, connected to…), and of compounds whose gloss shares nothing with their elements' (a literal picture: ᴱQ. Ungoliante, “cloud-spider”).
 
 **Path between words** (a panel under the search; the ends are picked in the fields or with “path from here” / “path
 to here” in a card; address `#path-<A>-<B>-<kind>-<crossings>`). Three kinds:

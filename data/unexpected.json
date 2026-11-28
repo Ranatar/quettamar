@@ -2601,6 +2601,1091 @@
    "en": "Sindarin distinguishes shadows: gwath is not the shadow of an object but dim light “owing to cloud or mist, or in deep valleys”, while a shadow cast by light is morchant, literally “dark shape” (VT42/9; UT/261)."
   },
   {
+   "kind": "named",
+   "ids": [
+    "3469303167",
+    "3008119863",
+    "3903003725"
+   ],
+   "ru": "Ад — «огонь Нижнего Воздуха»: Fatanyu = Fâ «Нижний Воздух» + tan(y)a «огонь».",
+   "en": "Hell is ‘the fire of the Lowest Air’: Fatanyu = Fâ ‘Lowest Air’ + tan(y)a ‘fire’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "305812215",
+    "3964265247",
+    "2463178357"
+   ],
+   "ru": "Белладонна — «мгла Фуи»: fuiyáru = Fui «богиня смерти, Ниэнна» + yara «мгла, порча, нависшая тьма».",
+   "en": "Deadly nightshade is ‘Fui’s blight’: fuiyáru = Fui ‘Death-goddess, Nienna’ + yara ‘gloom, blight, lowering darkness’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1503272889",
+    "4231086885",
+    "1242833731"
+   ],
+   "ru": "Радуга — «лук эфира»: iluqinga = ilu «эфир» + qinga «лук».",
+   "en": "The rainbow is ‘the bow of the ether’: iluqinga = ilu ‘ether’ + qinga ‘bow’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1344739115",
+    "2699251405",
+    "4122602355"
+   ],
+   "ru": "Угорь — «рыба-змея»: ingwil(in) = ingwe «рыба» + lin «змея».",
+   "en": "The eel is a ‘fish-snake’: ingwil(in) = ingwe ‘fish’ + lin ‘snake’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2987386041",
+    "2885389353",
+    "4276978383"
+   ],
+   "ru": "Апельсин — «золотой плод»: kulmarin = kulu «золото» + marin «спелый плод (вроде яблока)».",
+   "en": "The orange is a ‘golden apple’: kulmarin = kulu ‘gold’ + marin ‘(ripe) fruit of apple type’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1966499275",
+    "1786685337",
+    "2045968979"
+   ],
+   "ru": "Неделя — «семь светов»: otsola = otso «семь» + kala «свет».",
+   "en": "The week is ‘seven lights’: otsola = otso ‘seven’ + kala ‘light’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "448419997",
+    "4211682293",
+    "3898706877"
+   ],
+   "ru": "Пена, а заодно и русалка, — буквально «мыльная»: poimine = poime «мыло» + именной суффикс -ine.",
+   "en": "Lather, foam — and a mermaid — is literally ‘the soapy one’: poimine = poime ‘soap’ + noun suffix -ine."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2396338579",
+    "2050076959",
+    "74558265"
+   ],
+   "ru": "Летучая мышь — «безмолвная»: qildare = qilda «тихий, притихший, безмолвный» + именной суффикс -re.",
+   "en": "The bat is ‘the hushed one’: qildare = qilda ‘quiet, hushed, still’ + noun suffix -re."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "4179513959",
+    "1435963111",
+    "1832039103"
+   ],
+   "ru": "Ландыш — «поникшенький»: qiqilla = qiqi- «свисать, никнуть» + уменьшительное -lla.",
+   "en": "The lily of the valley is ‘the little drooper’: qiqilla = qiqi- ‘to hang, droop’ + diminutive -lla."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "466179511",
+    "775915413",
+    "2514072513"
+   ],
+   "ru": "Ковчег — «дом-корабль»: markirya = mar «дом, жилище» + kirya «корабль».",
+   "en": "The ark is a ‘house-ship’: markirya = mar ‘house, home, dwelling’ + kirya ‘ship, boat’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "579395883",
+    "2345954655",
+    "3805666867",
+    "1301238655"
+   ],
+   "ru": "Созвездие — «совместность звёзд»: letinwesse = le «с, вместе» + tinwe «звезда» + отвлечённый суффикс -sse.",
+   "en": "A constellation is a ‘with-star-ness’, stars in company: letinwesse = le ‘with’ + tinwe ‘star’ + abstract suffix -sse."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1936286415",
+    "1948406207",
+    "2763217291"
+   ],
+   "ru": "Виола — «пищащая арфа»: salqin = SALA «арфа, лира» + QINI «пищать».",
+   "en": "The viola is a ‘squeaking harp’: salqin = SALA ‘harp(ing), lyre’ + QINI ‘squeak’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1579603813",
+    "960271249",
+    "3796164521"
+   ],
+   "ru": "Фонтан — «крылатое течение»: vaskelu = VASA «крыло» + KELE «течь, струиться».",
+   "en": "A fountain is a ‘winged flow’: vaskelu = VASA ‘wing’ + KELE ‘flow, run, trickle’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3896993009",
+    "2058094203",
+    "1126335679"
+   ],
+   "ru": "Лориэн — «белый сон»: Olosphantur = (O)LOS «сон, сновидение» + SPAN «белый».",
+   "en": "Lórien is ‘white dream’: Olosphantur = (O)LOS ‘sleep; dream’ + SPAN ‘white’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1866111983",
+    "441511097",
+    "1599520923"
+   ],
+   "ru": "Слон — «длинный нос»: andamunda = anda «длинный» + mundo «морда, нос».",
+   "en": "The elephant is ‘long-snout’: andamunda = anda ‘long’ + mundo ‘snout, nose’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "889390947",
+    "2363046263",
+    "1679927161"
+   ],
+   "ru": "Завтра — «тот, дальний день»: enar = en «там, вдали» + are «день».",
+   "en": "Tomorrow is ‘yonder day’: enar = en ‘there, yonder, far away’ + are ‘day’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2616914151",
+    "190402303",
+    "145746557"
+   ],
+   "ru": "Сильмарил — «самоцвет вселенной»: Ilumíre = ilu «вселенная, мир» + míre «самоцвет, сокровище».",
+   "en": "A Silmaril is a ‘world-jewel’: Ilumíre = ilu ‘universe, world’ + míre ‘jewel, treasure’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3581257171",
+    "2068485323",
+    "1943629529"
+   ],
+   "ru": "Октябрь — «угасание пламени»: Narqelie = nár(e) «пламя» + qelie «угасание».",
+   "en": "October is ‘the fading of flame’: Narqelie = nár(e) ‘flame’ + qelie ‘fading’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3389506093",
+    "1039187959",
+    "3055627447"
+   ],
+   "ru": "Треугольник — «трёхрогий»: neltil = nel- «трёх-» + tilde «шип, рог».",
+   "en": "A triangle is a ‘three-horn’: neltil = nel- ‘tri-’ + tilde ‘spike, horn’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2670948515",
+    "3786969797",
+    "731283643"
+   ],
+   "ru": "Брат и родич — «со-рождённый»: onóro = WO «вместе» + NŌ/ONO «рождать».",
+   "en": "A brother or kinsman is ‘one begotten together’: onóro = WO ‘together’ + NŌ/ONO ‘beget’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3923553327",
+    "120849315",
+    "491009435"
+   ],
+   "ru": "Купол — «башня-шар»: koromindo = koron «шар» + mindon «одинокая башня».",
+   "en": "A cupola is a ‘ball-tower’: koromindo = koron ‘globe, ball’ + mindon ‘(isolated) tower’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "850513311",
+    "1426436209",
+    "2579855349"
+   ],
+   "ru": "Осень — «оскудение»: qelle = qel- «иссякать, изменять» + отвлечённый суффикс -le.",
+   "en": "Autumn is ‘the failing’: qelle = qel- ‘to fail’ + abstract suffix -le."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2631217941",
+    "3082223343",
+    "3973901321"
+   ],
+   "ru": "Унголиант, «Ткачиха мрака», — буквально «паук-туча»: Ungoliante = ungo «туча, тёмная тень» + liante «паук».",
+   "en": "Ungoliant the ‘Gloomweaver’ is literally a ‘cloud-spider’: Ungoliante = ungo ‘cloud, dark shadow’ + liante ‘spider’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1489616061",
+    "2012857119",
+    "2676748905"
+   ],
+   "ru": "Ариэн, дева Солнца, — «дочь дня»: Árien = AR «день» + -ien «дочь».",
+   "en": "Arien the Sun-maiden is ‘daughter of day’: Árien = AR ‘day’ + -ien ‘daughter’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1322838637",
+    "2117124255",
+    "3691534333"
+   ],
+   "ru": "Чудовище — «не-Дивный», не из Прекрасного народа: úvanimo = ú- «не-» + Vanimo «Прекрасный; Дивный народ».",
+   "en": "A monster is an ‘un-Fair-one’: úvanimo = ú- ‘not, un-’ + Vanimo ‘The Beautiful; Fair Folk’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "166080165",
+    "539805327",
+    "801791423"
+   ],
+   "ru": "Лишайник — «паутина деревьев»: aldalin = alda «дерево» + líne «паутина».",
+   "en": "Lichen is ‘tree-cobweb’: aldalin = alda ‘tree’ + líne ‘cobweb’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2143464847",
+    "999040421",
+    "3364483487"
+   ],
+   "ru": "Земная кора — «раковина Арды»: ardahyalma = Arda «Мир» + hyalma «раковина, рог Ульмо».",
+   "en": "The planetary crust is ‘the shell of Arda’: ardahyalma = Arda ‘the World’ + hyalma ‘conch, shell’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "460586157",
+    "2205424493",
+    "1553034811"
+   ],
+   "ru": "Велосипед — «дважды-вертун»: ataquer = at(a)- «двойной» + KWER «вращаться».",
+   "en": "A bicycle is a ‘double-revolver’: ataquer = at(a)- ‘double’ + KWER ‘revolve’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1694112397",
+    "1523015937",
+    "2177391265"
+   ],
+   "ru": "Лжец — «прячущий правду»: enwacuvindo = enwa «истинный; факт» + cuv- «прятать».",
+   "en": "A liar is a ‘truth-hider’: enwacuvindo = enwa ‘real, true; fact’ + cuv- ‘to conceal, hide’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3593330519",
+    "429609191",
+    "1650368141"
+   ],
+   "ru": "Единорог — «одноострый»: eretildo = er «один» + tildë «тонкое острие».",
+   "en": "The unicorn is ‘one-point’: eretildo = er ‘one, alone’ + tildë ‘a fine sharp point’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3387166105",
+    "1411958217",
+    "1127061965"
+   ],
+   "ru": "Проницательный — «прозревающий покровы»: fantercenya = fana «одеяние, покров» + tercenya «прозорливый».",
+   "en": "Perspicacious is ‘veil-perceiving’: fantercenya = fana ‘raiment, veil’ + tercenya ‘of insight’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3084705231",
+    "2161244609",
+    "3627972525"
+   ],
+   "ru": "Цирюльник — «поэт волос»: findimaitar = findë «волосы, коса» + maitar «художник; поэт».",
+   "en": "A barber is a ‘hair-poet’: findimaitar = findë ‘hair, tress’ + maitar ‘artist; poet’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1800497301",
+    "2161244609",
+    "1107111719"
+   ],
+   "ru": "Ячмень — «волосатое зерно»: findori = findë «волосы» + ori «зерно».",
+   "en": "Barley is ‘hair-grain’: findori = findë ‘hair’ + ori ‘grain’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3176101509",
+    "4182277215",
+    "222937805"
+   ],
+   "ru": "Verschlimmbessern, «ухудшить, желая улучшить», — буквально «испортить-превзойти»: hastarya- = hasta- «портить» + arya- «превосходить».",
+   "en": "To verschlimmbessern is literally ‘to mar-excel’: hastarya- = hasta- ‘to mar’ + arya- ‘to excel’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1770183717",
+    "1388922597",
+    "2071002431"
+   ],
+   "ru": "Веко — «крыша глаза»: hentópa = hen «глаз» + tópa «крыша».",
+   "en": "The eyelid is the ‘eye-roof’: hentópa = hen ‘eye’ + tópa ‘roof’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3216787173",
+    "4029157119",
+    "2584365479"
+   ],
+   "ru": "Уборная — «комната „прочь!“»: hexan = heca «прочь!, отойди!» + sambe «комната».",
+   "en": "The toilet is the ‘begone-room’: hexan = heca ‘be gone!, stand aside!’ + sambe ‘room’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2489001543",
+    "1236141771",
+    "2658327839"
+   ],
+   "ru": "Фонема — «картинка звука»: hlónemma = hlón(a) «шум, звук» + emma «картина».",
+   "en": "A phoneme is a ‘sound-picture’: hlónemma = hlón(a) ‘noise, sound’ + emma ‘picture’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3588875097",
+    "89596439",
+    "743690107"
+   ],
+   "ru": "Вздор — «вихревая речь»: hwinquetë = SWIN «вихрь, водоворот» + KWET «говорить».",
+   "en": "Nonsense is ‘whirl-talk’: hwinquetë = SWIN ‘whirl, eddy’ + KWET ‘say, speak’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1491769503",
+    "3187284057",
+    "106071007"
+   ],
+   "ru": "Производное слово — «слово-дитя»: híniquetta = KHIN «дитя» + quetta «слово».",
+   "en": "A derivative is a ‘child-word’: híniquetta = KHIN ‘child’ + quetta ‘word’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "868788635",
+    "2707392759",
+    "2888127845",
+    "400062103"
+   ],
+   "ru": "Блудница — «та, что торгует собой»: imbacindë = im- «сам, себя» + MBAKH «обмен» + -ndë «деятельница».",
+   "en": "A harlot is ‘she who trades herself’: imbacindë = im- ‘self’ + MBAKH ‘exchange’ + -ndë ‘feminine agent’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "4076641065",
+    "2707392759",
+    "2971302431"
+   ],
+   "ru": "Лицемер — «украшающий себя»: imnetyando = im- «сам» + netya- «подравнивать, украшать».",
+   "en": "A hypocrite is a ‘self-adorner’: imnetyando = im- ‘self’ + netya- ‘to trim, adorn’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1022389009",
+    "4138433471",
+    "3674846579"
+   ],
+   "ru": "Пролить — «раз-наполнить»: hwat- = S- «лишительное» + KWAT «наполнять; полный».",
+   "en": "To spill is to ‘un-fill’: hwat- = S- ‘privative’ + KWAT ‘fill; full’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3508607391",
+    "1338367829",
+    "2449084653"
+   ],
+   "ru": "Тур, «скот Арава», — «бык Оромэ»: aromundo = Arǭmēz «Оромэ» + mundo «бык».",
+   "en": "The aurochs, ‘kine of Araw’, is ‘Oromë’s bull’: aromundo = Arǭmēz ‘Oromë’ + mundo ‘bull, ox’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "264772677",
+    "2377476565",
+    "3872213169"
+   ],
+   "ru": "Рута — «трава благодати»: laiquelis = laiquë «трава» + lissë «благодать».",
+   "en": "Rue is the ‘herb of grace’: laiquelis = laiquë ‘herb’ + lissë ‘grace’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "610402497",
+    "1468650059",
+    "3303637545"
+   ],
+   "ru": "Перевод — «мост языка»: lambelanga = lambë «язык» + langa «переправа, брод, мост».",
+   "en": "Translation is a ‘language-bridge’: lambelanga = lambë ‘language, tongue’ + langa ‘ferry, ford, bridge’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1261692357",
+    "3010809839",
+    "2884871231"
+   ],
+   "ru": "Зев в ткачестве, просвет между нитями основы, — «ущелье ткани»: lanaxa = LAN «ткать» + aksa «ущелье, узкая тропа».",
+   "en": "The weaving shed is a ‘weave-ravine’: lanaxa = LAN ‘weave’ + aksa ‘ravine, narrow path’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3926856149",
+    "224310919",
+    "55154845"
+   ],
+   "ru": "Беспроводной — «без паутинки»: lialóra = lia «тонкая нить, паутинка» + -lóra «без».",
+   "en": "Wireless is ‘gossamer-less’: lialóra = lia ‘fine thread, spider filament’ + -lóra ‘without’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1014819591",
+    "4124184657",
+    "1583596137"
+   ],
+   "ru": "Скука — «пустой ум»: lustindo = lusta «пустой» + indo «ум, настроение».",
+   "en": "Ennui is ‘void mind’: lustindo = lusta ‘void, empty’ + indo ‘mind, mood’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2519111117",
+    "93385717",
+    "2305656567"
+   ],
+   "ru": "Спелый — «могущий озолотиться»: malima = MAL «золото» + -ima «-имый».",
+   "en": "Ripe is ‘gold-able’: malima = MAL ‘gold’ + -ima ‘-able’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2820971979",
+    "1131725613",
+    "615208449"
+   ],
+   "ru": "Философия — «любовь к знанию»: melinólë = mel- «любить» + nólë «знание, долгое учение».",
+   "en": "Philosophy is ‘love of lore’: melinólë = mel- ‘to love’ + nólë ‘lore, knowledge, long study’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2626060869",
+    "800769433",
+    "873711875"
+   ],
+   "ru": "Исчезнуть — «появиться назад»: nannem- = nan- «назад» + nem- «казаться, являться».",
+   "en": "To disappear is to ‘appear back’: nannem- = nan- ‘back (again)’ + nem- ‘to seem, appear’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2201087137",
+    "3825415825",
+    "1138081385"
+   ],
+   "ru": "Жёлтый ирис — «мокрое золото»: nendalaurë = nenda «мокрый» + laurë «золото».",
+   "en": "The yellow iris is ‘wet gold’: nendalaurë = nenda ‘wet’ + laurë ‘gold’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1929444519",
+    "2657320935",
+    "2658327839"
+   ],
+   "ru": "Карта — «портрет земли»: noremma = nórë «земля, страна» + emma «картина».",
+   "en": "A map is a ‘land-picture’: noremma = nórë ‘land, country’ + emma ‘picture’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2741669143",
+    "1984432589",
+    "743690107"
+   ],
+   "ru": "Контекст — «околоречие»: osquetië = OS «вокруг» + KWET «говорить».",
+   "en": "Context is ‘round-speech’: osquetië = OS ‘round, about’ + KWET ‘say, speak’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1146387897",
+    "3022220127",
+    "893766403",
+    "948396235"
+   ],
+   "ru": "Клавиатура — «сборище шишечек»: otolmië = o- «вместе» + tolma «выступ, шишка, ручка» + -ië.",
+   "en": "A keyboard is ‘knobs-together’: otolmië = o- ‘together’ + tolma ‘knob, short rounded handle’ + -ië."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2807760141",
+    "2076017911",
+    "2677154533"
+   ],
+   "ru": "Осёл — «полуконь»: pellopë = per- «полу-» + LOP «конь».",
+   "en": "The donkey is a ‘half-horse’: pellopë = per- ‘half-’ + LOP ‘horse’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3236206449",
+    "155820761",
+    "3993000065"
+   ],
+   "ru": "Леопард — «крапчатый лев»: picara = pika «пятнышко» + rá «лев».",
+   "en": "The leopard is a ‘dot-lion’: picara = pika ‘small spot, dot’ + rá ‘lion’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2865474293",
+    "1563612417",
+    "2939681803"
+   ],
+   "ru": "Морковь — «рог-корень»: rassulca = RAS «рог» + sulka «съедобный корень».",
+   "en": "The carrot is a ‘horn-root’: rassulca = RAS ‘horn’ + sulka ‘edible root’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2173441005",
+    "86460877",
+    "2725102035"
+   ],
+   "ru": "Бурундук — «полосатый прятальщик орехов»: rimpeccuvo = rimpe «полоса» + peccuvo «белка, (букв.) прячущий орехи».",
+   "en": "The chipmunk is a ‘striped nut-hider’: rimpeccuvo = rimpe ‘stripe’ + peccuvo ‘squirrel, (lit.) nut-hider’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2873287507",
+    "1173410171",
+    "3612182043"
+   ],
+   "ru": "Жилет — «беструбный»: rotsenca = rotsë «труба» + -enca «без».",
+   "en": "A waistcoat is ‘tubeless’: rotsenca = rotsë ‘pipe, tube’ + -enca ‘without’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2466081949",
+    "757071129",
+    "1836034401"
+   ],
+   "ru": "Лисичка (гриб) — «лисий рог»: ruscuromba = rusco «лиса» + romba «рог, труба».",
+   "en": "The chanterelle is a ‘fox-horn’: ruscuromba = rusco ‘fox’ + romba ‘horn, trumpet’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3707463389",
+    "2742326269",
+    "591209383"
+   ],
+   "ru": "Вверх тормашками — «основанием к макушке»: talmacasta = talma «основание» + cas(ta) «к верху».",
+   "en": "Upside down is ‘base to the top’: talmacasta = talma ‘basis’ + cas(ta) ‘to the top’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1846621537",
+    "1736344325",
+    "676043631"
+   ],
+   "ru": "Тыква — «бурлящий плод»: velyávë = WEL «кипеть, пузыриться» + yávë «плод».",
+   "en": "The gourd is a ‘bubble-fruit’: velyávë = WEL ‘boil, bubble’ + yávë ‘fruit’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2928729077",
+    "4216525045",
+    "2474159089"
+   ],
+   "ru": "Скандал — «грязное волнение»: váravalmë = vára «грязный» + valmë «волнение, чувство».",
+   "en": "A scandal is ‘dirty excitement’: váravalmë = vára ‘soiled, dirty’ + valmë ‘excitement, emotion’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2666291327",
+    "673954951",
+    "2089719563"
+   ],
+   "ru": "Электричество — «течение вспышки»: ítacelmë = íta «вспышка» + KEL «течь».",
+   "en": "Electricity is ‘flash-flow’: ítacelmë = íta ‘flash’ + KEL ‘flow’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3120396967",
+    "1615728321",
+    "2244369383"
+   ],
+   "ru": "Язык-речь — «лизание», движение языка: labmē = LAB «лизать, двигать языком» + -(u)mē «единичное действие».",
+   "en": "Language is ‘a licking’, a moving of the tongue: labmē = LAB ‘lick, move the tongue’ + -(u)mē ‘a single action’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3484711051",
+    "4138433471",
+    "3708293651"
+   ],
+   "ru": "Скрыть, завесить — «обессветить»: SKAL = S- «лишительное» + KAL «свет; сиять».",
+   "en": "To veil is to ‘un-light’: SKAL = S- ‘privative’ + KAL ‘light; shine’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3634460659",
+    "4138433471",
+    "3158934985"
+   ],
+   "ru": "Серый — «без искры»: STIN = S- «лишительное» + TIN «искриться, искра».",
+   "en": "Grey is ‘spark-less’: STIN = S- ‘privative’ + TIN ‘sparkle, spark’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3178456103",
+    "4282118887",
+    "2475504767"
+   ],
+   "ru": "Йоль — «солнце вверх»: Amanar = am- «вверх» + Anar «Солнце».",
+   "en": "Yule is ‘Sun-up’: Amanar = am- ‘up’ + Anar ‘Sun’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1680997061",
+    "4270658761",
+    "224176419"
+   ],
+   "ru": "Большой палец в детских стишках — «палец-отец»: atartil = atar «отец» + tillë «кончик; палец».",
+   "en": "The thumb of nursery rhymes is the ‘father-finger’: atartil = atar ‘father’ + tillë ‘tip; finger’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1712718167",
+    "2615625981",
+    "3159645779"
+   ],
+   "ru": "Лицо — «то, во что вглядываются и что читают»: cendelë = cenda- «пристально смотреть; читать» + -lë.",
+   "en": "The face is ‘a watching, a reading’: cendelë = cenda- ‘to watch intensively; to read’ + -lë."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "952196565",
+    "1260023323",
+    "721831795"
+   ],
+   "ru": "Воплощённые — «обитатели тел»: Hröambari = hröa «тело» + MBAR «селиться, обитать».",
+   "en": "The Incarnates are ‘body-dwellers’: Hröambari = hröa ‘body’ + MBAR ‘settle, dwell’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "217950615",
+    "1583596137",
+    "1249818513",
+    "731610737"
+   ],
+   "ru": "Искушение — «давка в уме»: insangarë = indo «ум, мысль» + sanga «толпа, давка, напор» + -rë.",
+   "en": "Temptation is ‘a press upon the mind’: insangarë = indo ‘mind, thought’ + sanga ‘throng, press, pressure’ + -rë."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1781827207",
+    "3458309631",
+    "1718974607"
+   ],
+   "ru": "Десятичная система — «счёт горстями»: maquanotië = maqua «горсть, пятёрка; кисть руки» + notië «счёт».",
+   "en": "The decimal system is ‘hand-full counting’: maquanotië = maqua ‘hand-full, group of five; hand’ + notië ‘counting’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3718908391",
+    "586121369",
+    "1229903721"
+   ],
+   "ru": "Телепатия — «дальний мост»: palanyantië = palan «далеко» + yanta «мост».",
+   "en": "Telepathy is a ‘far-bridge’: palanyantië = palan ‘far, distant’ + yanta ‘bridge’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3926816979",
+    "2845131777",
+    "2640495199",
+    "3547079839"
+   ],
+   "ru": "Душистое вечнозелёное дерево — «венок-дар Варды»: vardarianna = Varda + ría «венок» + anna «дар».",
+   "en": "A fragrant evergreen tree is ‘Varda’s garland-gift’: vardarianna = Varda + ría ‘wreath, garland’ + anna ‘gift’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "180480173",
+    "3022220127",
+    "1644048887"
+   ],
+   "ru": "Согласный звук — «со-звук»: ólama = o- «вместе» + láma «звук».",
+   "en": "A consonant is a ‘together-sound’: ólama = o- ‘together’ + láma ‘sound’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3242623169",
+    "2356625351",
+    "1974139119"
+   ],
+   "ru": "Малиновка — «алая кольчуга»: amosgarn = ammos «кольчуга, кираса» + carn(in) «алый».",
+   "en": "The robin is a ‘scarlet hauberk’: amosgarn = ammos ‘byrne, hauberk, cuirass’ + carn(in) ‘scarlet’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2660811057",
+    "1411939263",
+    "211582795"
+   ],
+   "ru": "Целовать — значит просто «действовать губой»: cailtha- = cail «губа» + глагольный суффикс -tha.",
+   "en": "To kiss is simply ‘to lip’: cailtha- = cail ‘lip’ + verb suffix -tha."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "695976839",
+    "508501433",
+    "788296041"
+   ],
+   "ru": "Грецкий орех и каштан — «божий орех»: codwalion = cod «орех» + Gwala «один из богов».",
+   "en": "The walnut or chestnut is ‘a god’s nut’: codwalion = cod ‘nut’ + Gwala ‘one of the gods’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "152220799",
+    "3257294349",
+    "2399514207"
+   ],
+   "ru": "Колчан — «одетый стрелами»: fengvain = feng «боевая стрела» + bain «одетый».",
+   "en": "A quiver is ‘arrow-clad’: fengvain = feng ‘arrow, war arrow’ + bain ‘clad’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3469420839",
+    "93583903",
+    "2676041195"
+   ],
+   "ru": "Гавань — «горсть», ладонь ковшиком: gobos = gob «ковшик ладони» + -os.",
+   "en": "A haven is ‘the hollow of the hand’: gobos = gob ‘hollow of hand’ + -os."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1753134109",
+    "117390885",
+    "198785973"
+   ],
+   "ru": "Супруг или супруга — «спутник по ложу»: hauthwaid = haus «ложе» + gwaid «родня; спутник».",
+   "en": "A consort is a ‘bed-companion’: hauthwaid = haus ‘bed’ + gwaid ‘kinsmen; companion’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2802759587",
+    "2287161805",
+    "168424007"
+   ],
+   "ru": "Морозный узор на стёклах — «ледяной папоротник»: helfileg = hel- «замерзать» + fileg «папоротник».",
+   "en": "Frost on window-panes is a ‘freeze-fern’: helfileg = hel- ‘to freeze’ + fileg ‘fern’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "186552835",
+    "2287161805",
+    "58678541"
+   ],
+   "ru": "Сосулька — «ледяная коса»: helfingl = hel- «замерзать» + fingl «коса, локон».",
+   "en": "An icicle is a ‘freeze-tress’: helfingl = hel- ‘to freeze’ + fingl ‘tress’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1229495209",
+    "2228850761",
+    "3821667617"
+   ],
+   "ru": "Птичья дужка-вилочка — «манящая кость»: lempachùn = lempa- «манить, сгибая палец» + hûn «кость».",
+   "en": "The wishbone is a ‘beckoning bone’: lempachùn = lempa- ‘to beckon, crook the finger’ + hûn ‘bone’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3886766727",
+    "1429322425",
+    "118403249"
+   ],
+   "ru": "Арктур — «тёмная искра»: Morwinthi = MORO «чёрный, тёмный» + GWINI «искриться».",
+   "en": "Arcturus is the ‘dark sparkle’: Morwinthi = MORO ‘black, dark’ + GWINI ‘sparkle’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3773109063",
+    "3002447935",
+    "2472193703"
+   ],
+   "ru": "Груша — «узкое яблоко»: orfing = orf «яблоко» + fing «узкий».",
+   "en": "The pear is a ‘narrow apple’: orfing = orf ‘apple’ + fing ‘narrow’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3252351417",
+    "3019119575",
+    "1714601705"
+   ],
+   "ru": "Ворсянка — «чесальный цветок»: tuthlos = tûs- «чесать шерсть» + lôs «цветок».",
+   "en": "The teasel is a ‘wool-combing flower’: tuthlos = tûs- ‘to tease wool, comb out’ + lôs ‘flower’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2931168611",
+    "1722442427",
+    "1895017281"
+   ],
+   "ru": "Беспечность — и заодно безопасность — «без-заботность»: uchir = u- «не-» + hîr «забота, тревога».",
+   "en": "Recklessness — and security too — is ‘un-care’: uchir = u- ‘negative prefix’ + hîr ‘care, anxiety’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "944482569",
+    "357611825",
+    "1953081923"
+   ],
+   "ru": "Коварный, зловещий — «левая хитрость»: crumguru = crum «левая рука» + curu «хитрость».",
+   "en": "Wily, sinister is ‘left-hand cunning’: crumguru = crum ‘left hand’ + curu ‘cunning’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "477860199",
+    "1288970879",
+    "2053376127"
+   ],
+   "ru": "Подснежник — «бледная слеза»: nínim = nîn «слеза» + nimp «бледный».",
+   "en": "The snowdrop is a ‘pale tear’: nínim = nîn ‘tear’ + nimp ‘pale’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2940516959",
+    "544018431",
+    "922897991"
+   ],
+   "ru": "Плач — «слёзы и скрежет зубовный»: nírnaeth = nîr «слеза, плач» + naeth «кусание, скрежет зубов».",
+   "en": "Lamentation is ‘tears and gnashing of teeth’: nírnaeth = nîr ‘tear, weeping’ + naeth ‘biting, gnashing of teeth’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3433147883",
+    "2338502807",
+    "1553114487"
+   ],
+   "ru": "Стрекоза — «муха-змей»: budhulug = budhu «большая муха» + lhûg «змей, червь».",
+   "en": "The dragonfly is a ‘fly-serpent’: budhulug = budhu ‘large fly’ + lhûg ‘reptile, serpent, worm’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3547278161",
+    "91170911",
+    "1197269529"
+   ],
+   "ru": "Погода — «перемены в вышине»: gwilwist = WIL «летать, парить в воздухе» + gwist «перемена».",
+   "en": "Weather is ‘air-float change’: gwilwist = WIL ‘fly, float in air’ + gwist ‘change’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2426401205",
+    "2215927903",
+    "456672245"
+   ],
+   "ru": "Перчатка — «узы руки»: mawedh = maw «рука» + gwedh «узы».",
+   "en": "A glove is a ‘hand-bond’: mawedh = maw ‘hand’ + gwedh ‘bond’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3322065045",
+    "851450157",
+    "814201087"
+   ],
+   "ru": "Гречиха — «трёхзерно»: nelio = nel- «трёх-» + iau «зерно».",
+   "en": "Buckwheat is ‘tri-corn’: nelio = nel- ‘tri-’ + iau ‘corn’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1971818529",
+    "2800164959",
+    "1174207155"
+   ],
+   "ru": "Комар — «муха-игла»: píeg = pī «мошка» + EK «острие».",
+   "en": "The mosquito is a ‘point-fly’: píeg = pī ‘small insect, fly’ + EK ‘sharp point’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "739409739",
+    "283529505",
+    "240709727"
+   ],
+   "ru": "Грешник — «мастер кривды»: raegdan = raeg «неправый, кривой» + tân «строитель, кузнец, мастер».",
+   "en": "A sinner is a ‘wright of wrong’: raegdan = raeg ‘wrong, twisted’ + tân ‘builder, smith, artificer’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3147348377",
+    "832542041",
+    "1667426933"
+   ],
+   "ru": "Лестница — «улица для лазанья»: redrath = RET «лезть» + rath «улица».",
+   "en": "A ladder is a ‘climb-street’: redrath = RET ‘climb’ + rath ‘street’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "586570079",
+    "3988422785",
+    "2544610491"
+   ],
+   "ru": "Моча — «горькое озерцо»: saerlin = saer «горький» + LIN «пруд, озеро».",
+   "en": "Urine is a ‘bitter pool’: saerlin = saer ‘bitter’ + LIN ‘pool, mere, lake’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3414469823",
+    "2618686727",
+    "3738278997"
+   ],
+   "ru": "Искусственный язык — «сработанный язык»: tallam = TAN «строить, мастерить» + lam «язык».",
+   "en": "A conlang is a ‘crafted tongue’: tallam = TAN ‘construct, make with tools’ + lam ‘tongue; language’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1793358013",
+    "3118136801",
+    "2298504997"
+   ],
+   "ru": "Барсук — «серый копатель»: thindrostir = thind «серый» + rosta- «выдалбливать, рыть».",
+   "en": "The badger is the ‘grey excavator’: thindrostir = thind ‘grey’ + rosta- ‘to hollow out, excavate’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "4979145",
+    "2198351911",
+    "3164901039"
+   ],
+   "ru": "Орк — это «гвалт»: glamog = glam «гвалт, нестройный рёв и вой зверей» + единичный суффикс -og.",
+   "en": "An orc is ‘a din’: glamog = glam ‘din, the confused yelling and bellowing of beasts’ + singular suffix -og."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2982995049",
+    "1647088037",
+    "4176522889"
+   ],
+   "ru": "Окно — буквально «глазность»: henneth = hen(d) «глаз» + отвлечённый суффикс -th.",
+   "en": "A window is literally ‘eye-ness’: henneth = hen(d) ‘eye’ + abstract suffix -th."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1565923431",
+    "851450157",
+    "3061781529"
+   ],
+   "ru": "Бук — «трёхдерево»: neldor = nel- «трёх-» + orn «дерево».",
+   "en": "The beech is a ‘tri-tree’: neldor = nel- ‘tri-’ + orn ‘tree’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1243673055",
+    "27393673",
+    "1321915903"
+   ],
+   "ru": "Радуга — «мокрая переправа»: ninniach = nîn «мокрый» + iach «брод, переправа».",
+   "en": "The rainbow is a ‘wet crossing’: ninniach = nîn ‘wet’ + iach ‘ford, crossing’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2339283191",
+    "3158934985",
+    "3071271425"
+   ],
+   "ru": "Сумерки — «искристая тьма»: tinnu = TIN «искра» + dû «ночь, сумрак».",
+   "en": "Twilight is ‘sparkle-dusk’: tinnu = TIN ‘sparkle, spark’ + dû ‘night, dimness’."
+  },
+  {
    "kind": "converge",
    "ids": [
     "3445738619",

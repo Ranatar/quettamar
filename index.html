@@ -2065,7 +2065,7 @@ const UX_KINDS = ['shift', 'named', 'converge', 'homophone', 'check'];
 const UX_CONCS = [2, 1, 0, 3];
 // the word an entry is filed under: its first word that is not a root, of the chosen conception if one is chosen
 const uxWord = e => { const c = $('ux-conc').value; const ws = e.nodes.filter(i => G.nodes[i].k !== 'root');
-  return (c !== '' && ws.find(i => eraOf(G.nodes[i].l) === +c)) ?? ws[0] ?? e.nodes[0]; };
+  return (c !== '' ? ws.find(i => eraOf(G.nodes[i].l) === +c) : undefined) ?? ws[0] ?? e.nodes[0]; };
 const uxConcs = e => new Set(e.nodes.filter(i => G.nodes[i].k !== 'root').map(i => eraOf(G.nodes[i].l)));
 function uxRender() {
   if (mode !== 'ux') return;

@@ -479,7 +479,7 @@ neither of their own nor through merged forms (S. rhîw “winter”, Q. fúmë 
 ✶dankĭnā, ✶stama- have only a reference to a source — the root is obvious from the form, but Eldamo does not link
 it, and it is not guessed here).
 
-Comparison with Quettamin 3.26 (2026-11-28, Eldamo 0.8.14): the roots agree for 24,384 entries of 24,386 (without
-ᴱN. and rejected words, which Quettamin does not have); N√GAWAK (rule `self` here) and ᴱQ. Mar (ᴱ√MARA² through Ôla
-Mar here) differ. The fixes for an inflected form and the second part from a derivation (rules 1 and 3) and the
+Comparison with Quettamin 3.28 (2026-11-29, Eldamo 0.8.14; Quettamin now resolves rejected words and ᴱN. too and
+computes cognates as here): the roots agree for 25,844 entries of 25,845; only N√GAWAK differs (rule `self` here).
+The “cognate” links of the graphs agree for 5,187 pairs of 5,196. The fixes for an inflected form and the second part from a derivation (rules 1 and 3) and the
 choice of a neo word's base are the same in both projects.

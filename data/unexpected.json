@@ -4261,6 +4261,384 @@
    "en": "The Sindarin name suffix -we only looks like Quenya -wë: the true cognate is -u (Elu from Elwë), while S -we is “of distinct origin”, from WEG “live, be active”, used to render Quenya names, as Voronwë > Bronweg (PE17/189)."
   },
   {
+   "kind": "homophone",
+   "ids": [
+    "88706815",
+    "1199484639"
+   ],
+   "ru": "Петь и молчать звучат почти одинаково: ᴹQ. lin- «петь» от ᴹ√LIN² и lína- «молчать» от ᴹ√DIN.",
+   "en": "To sing and to be silent sound almost alike: ᴹQ. lin- ‘to sing’ from ᴹ√LIN² and lína- ‘to be silent’ from ᴹ√DIN."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1381089033",
+    "441051823"
+   ],
+   "ru": "Отрицание и согласие почти неразличимы на слух: Q. ala- «отрицать; *не быть» от √ALA/ALA²/LA и (a)lá «да» от √AL(A)/ALA¹/LAƷ.",
+   "en": "Denial and assent are nearly indistinguishable to the ear: Q. ala- ‘to deny; *to not be’ from √ALA/ALA²/LA and (a)lá ‘yes’ from √AL(A)/ALA¹/LAƷ."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "2056127189",
+    "2525472127"
+   ],
+   "ru": "Лицо и спина различаются лишь последней гласной: ᴱQ. alma «лицо» от ᴱ√ALA¹ и almo «плечи, спина» от ᴱ√ALA².",
+   "en": "Face and back differ only in the final vowel: ᴱQ. alma ‘face’ from ᴱ√ALA¹ and almo ‘shoulder(s), back’ from ᴱ√ALA²."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1115019499",
+    "2490614027"
+   ],
+   "ru": "Защита и нападение звучат одинаково: Q. carma «шлем» от √KAS/KASA и carma «инструмент, орудие, средство, оружие» от √KAR/KARA.",
+   "en": "Defence and attack sound the same: Q. carma ‘helm’ from √KAS/KASA and carma ‘tool, implement, means, weapon’ from √KAR/KARA."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "2141985029",
+    "501264327"
+   ],
+   "ru": "Голова и дело — почти одно слово: ᴹQ. kár «голова» от ᴹ√KAS/KASA и kar «дело, деяние» от ᴹ√KAR.",
+   "en": "Head and deed are almost one word: ᴹQ. kár ‘head’ from ᴹ√KAS/KASA and kar ‘deed’ from ᴹ√KAR."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1161351743",
+    "4080724511"
+   ],
+   "ru": "Начало и имя звучат одинаково: ᴹQ. esse «начало» от ᴹ√ESE(T) и esse «имя» от ᴹ√ES¹.",
+   "en": "Beginning and name sound the same: ᴹQ. esse ‘beginning’ from ᴹ√ESE(T) and esse ‘name’ from ᴹ√ES¹."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3987283071",
+    "4293525453"
+   ],
+   "ru": "Смерть и сияние совпадают по звучанию: ᴹQ. faire «естественная смерть (как действие)» от ᴹ√PHIR и faire «сияние» от ᴹ√PHAY.",
+   "en": "Death and radiance coincide in sound: ᴹQ. faire ‘natural death (as act)’ from ᴹ√PHIR and faire ‘radiance’ from ᴹ√PHAY."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1413634939",
+    "1646355593"
+   ],
+   "ru": "Сердце и камень звучат одинаково: ᴱQ. hon «сердце» от ᴱ√HONO и hon «камень, скала» от ᴱ√ONO/ƷONO.",
+   "en": "Heart and stone sound the same: ᴱQ. hon ‘heart’ from ᴱ√HONO and hon ‘stone, rock’ from ᴱ√ONO/ƷONO."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "2048429987",
+    "2358767199"
+   ],
+   "ru": "Ждать и рваться в дело звучат почти одинаково: ᴹQ. hora- «ждать» от ᴹ√SKOR и horya- «испытывать порыв, быть вынужденным что-то сделать, решительно приниматься за дело» от ᴹ√KHOR.",
+   "en": "Waiting and rushing into action sound almost alike: ᴹQ. hora- ‘to wait for’ from ᴹ√SKOR and horya- ‘to have an impulse, be compelled to do something, set vigorously out to do’ from ᴹ√KHOR."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3386616171",
+    "1318978407"
+   ],
+   "ru": "Тень и лето различаются лишь последней гласной: ᴹQ. laira «тенистый» от ᴹ√DAY и laire «лето» от ᴹ√LAY.",
+   "en": "Shade and summer differ only in the final vowel: ᴹQ. laira ‘shady’ from ᴹ√DAY and laire ‘summer’ from ᴹ√LAY."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1810842265",
+    "3893088687"
+   ],
+   "ru": "Ширь и предел — одно слово: Q. landa «широкий» от √LAD/LAÐA/LAŘA и landa «граница» от √(G)LAN.",
+   "en": "Breadth and limit are one word: Q. landa ‘wide’ from √LAD/LAÐA/LAŘA and landa ‘boundary’ from √(G)LAN."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3416962055",
+    "3355366245"
+   ],
+   "ru": "Могила и богатство звучат почти одинаково: ᴹQ. lára «могила» от ᴹ√DAG и lárea «тучный, богатый» от ᴹ√LAR/LARA.",
+   "en": "The grave and wealth sound almost alike: ᴹQ. lára ‘grave’ from ᴹ√DAG and lárea ‘fat, rich’ from ᴹ√LAR/LARA."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "2627887317",
+    "3880471189"
+   ],
+   "ru": "Толстое и тонкое звучат почти одинаково: Q. leluya «толстый (об отдельном предмете)» от √DEL³ и lelya «изящный, красивый и тонкий, стройный, прелестный» от √DEL².",
+   "en": "Thick and slender sound almost alike: Q. leluya ‘thick (of a single thing)’ from √DEL³ and lelya ‘delicate, beautiful and fine, slender, lovely’ from √DEL²."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1769190327",
+    "850441815"
+   ],
+   "ru": "Искусство и голод носят одно имя: Q. maita- «искусно создавать, замышлять, сочинять» от √MAY/MAẎA и maita «голодный» от √MAT/MATA.",
+   "en": "Art and hunger share a single form: Q. maita- ‘to make with art, design, compose’ from √MAY/MAẎA and maita ‘hungry’ from √MAT/MATA."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3754836411",
+    "835463643"
+   ],
+   "ru": "Моль и ржа, две губительницы сокровищ, звучат одинаково: ᴱQ. malo «моль» от ᴱ√MALA¹ и malo «ржавчина» от ᴱ√MALA².",
+   "en": "Moth and rust, the two spoilers of treasure, sound the same: ᴱQ. malo ‘moth’ from ᴱ√MALA¹ and malo ‘rust’ from ᴱ√MALA²."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3622629383",
+    "3064046597"
+   ],
+   "ru": "О мёртвом — только доброе, и звучат они почти одинаково: ᴱQ. mána «мёртвый» от ᴱ√MAKA¹ и mane «добрый (в нравственном смысле)» от ᴱ√MANA.",
+   "en": "Of the dead, nothing but good, and the two sound almost alike: ᴱQ. mána ‘dead’ from ᴱ√MAKA¹ and mane ‘good (moral)’ from ᴱ√MANA."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1596561341",
+    "2747551943"
+   ],
+   "ru": "Благо и ад различаются лишь последней гласной: ᴱQ. mande «хорошо» от ᴱ√MANA и mandu «ад; бездна» от ᴱ√M(B)ṆÐṆ.",
+   "en": "Weal and hell differ only in the final vowel: ᴱQ. mande ‘well’ from ᴱ√MANA and mandu ‘hell; abyss’ from ᴱ√M(B)ṆÐṆ."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1778091047",
+    "2010811701"
+   ],
+   "ru": "Страх и бег звучат одинаково: Q. nor- «страх» от √GOR/NGUR/ÑGOR и nor- «бежать (или прыгать — о зверях и людях)» от √NOR/NORO.",
+   "en": "Fear and running sound the same: Q. nor- ‘fear’ from √GOR/NGUR/ÑGOR and nor- ‘to run (or leap, of animals or men)’ from √NOR/NORO."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "161299911",
+    "3080672679"
+   ],
+   "ru": "Речь и замкнутость звучат одинаково: Q. pahta «речь» от √PAKAT/PAKATA и pahta «закрытый, запертый, частный» от √PAK/PAKA.",
+   "en": "Speech and closure sound the same: Q. pahta ‘speech’ from √PAKAT/PAKATA and pahta ‘closed, shut, private’ from √PAK/PAKA."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "558214335",
+    "1871977009"
+   ],
+   "ru": "Гибель и источник различаются лишь последней гласной: ᴱQ. qele- «погибать; увядать» от ᴱ√QELE и qelu- «бить ключом» от ᴱ√QEL+U.",
+   "en": "Perishing and welling up differ only in the final vowel: ᴱQ. qele- ‘to perish; to fade’ from ᴱ√QELE and qelu- ‘to well up’ from ᴱ√QEL+U."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "834790547",
+    "2874967613"
+   ],
+   "ru": "Дикий зверь и покой звучат почти одинаково: ᴱQ. roa «дикий зверь» от ᴱ√RAVA и rua «устойчивый, неподвижный, спокойный» от ᴱ√RU’U.",
+   "en": "The wild beast and tranquillity sound almost alike: ᴱQ. roa ‘wild beast’ from ᴱ√RAVA and rua ‘steady, still, tranquil’ from ᴱ√RU’U."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3834296117",
+    "3764279093"
+   ],
+   "ru": "Изгородь и её преодоление звучат почти одинаково: ᴱQ. tar «изгородь, ограда» от ᴱ√TAÐA/TAŘA и tara- «пересекать, идти поперёк, переправляться через реки» от ᴱ√TARA¹.",
+   "en": "The fence and the crossing of it sound almost alike: ᴱQ. tar ‘hedge, fence’ from ᴱ√TAÐA/TAŘA and tara- ‘to cross, go athwart, cross rivers’ from ᴱ√TARA¹."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "2356533171",
+    "3769968199"
+   ],
+   "ru": "Холм и яма — одно слово: ᴹQ. tundo «холм, насыпь» от ᴹ√TUN и tundo «дыра» от ᴹ√TUM(B)U.",
+   "en": "Hill and hole are one word: ᴹQ. tundo ‘hill, mound’ from ᴹ√TUN and tundo ‘hole’ from ᴹ√TUM(B)U."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3365423095",
+    "739714241"
+   ],
+   "ru": "Волк и зло звучат почти одинаково, хотя корни у них разные: ᴱQ. ulku «волк» от ᴱ√ULUKU и ulka «злой; дурной, нечестивый, неправый» от ᴱ√ULU².",
+   "en": "Wolf and evil sound almost alike, though their roots differ: ᴱQ. ulku ‘wolf’ from ᴱ√ULUKU and ulka ‘evil; bad, wicked, wrong’ from ᴱ√ULU²."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3958536915",
+    "1630806239"
+   ],
+   "ru": "Красота и мимолётность звучат почти одинаково: Q. vanië «красота» от √BAN/VANA/WANA и vanya- «проходить» от √VAHA/WAN.",
+   "en": "Beauty and passing away sound almost alike: Q. vanië ‘beauty’ from √BAN/VANA/WANA and vanya- ‘to pass’ from √VAHA/WAN."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "193161609",
+    "499403991"
+   ],
+   "ru": "Договор и брак звучат одинаково, хотя корни у них разные: ᴹQ. vesta «договор» от ᴹ√FEDE/WED и vesta «супружество» от ᴹ√BES/BEÐE/VEÐE.",
+   "en": "Contract and marriage sound the same, though their roots differ: ᴹQ. vesta ‘contract’ from ᴹ√FEDE/WED and vesta ‘matrimony’ from ᴹ√BES/BEÐE/VEÐE."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "292730367",
+    "4288145183"
+   ],
+   "ru": "Страсть и старость звучат почти одинаково: ᴹQ. yére «*половое влечение» от ᴹ√YER и yerya- «изнашиваться, стареть» от ᴹ√GYER.",
+   "en": "Desire and ageing sound almost alike: ᴹQ. yére ‘*sexual desire’ from ᴹ√YER and yerya- ‘to wear (out), get old’ from ᴹ√GYER."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1541508311",
+    "2917102839"
+   ],
+   "ru": "Тесное и просторное — одно слово: Q. yonda «огороженный» от √YOD и yonda «широкий, просторный, обширный» от √YON².",
+   "en": "Confined and spacious are one word: Q. yonda ‘enclosed’ from √YOD and yonda ‘wide, roomy, extensive’ from √YON²."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "2196448331",
+    "3680717023"
+   ],
+   "ru": "Зло и достоинство различаются лишь долготой гласной: G. bal «мука, боль; зло» от ᴱ√MBALA и bâl «достойный, важный; великий, могучий» от ᴱ√VḶÐḶ/VḶŘḶ.",
+   "en": "Evil and worth differ only in vowel length: G. bal ‘anguish, pain; evilness’ from ᴱ√MBALA and bâl ‘worthy, important; great, mighty’ from ᴱ√VḶÐḶ/VḶŘḶ."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1328205345",
+    "4247578113"
+   ],
+   "ru": "Твердыня и обречённость звучат одинаково: N. barad «обречённый, *роковой» от ᴹ√MBARAT и barad «крепость, башня, твердыня» от ᴹ√BARAT.",
+   "en": "Fortress and doom sound the same: N. barad ‘doomed, *fated’ from ᴹ√MBARAT and barad ‘fort, tower, fortress’ from ᴹ√BARAT."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "2520265131",
+    "3950740861"
+   ],
+   "ru": "Владыка и его земля различаются лишь долготой гласной: S. -dor «*король, владыка» от √TUR/TĀ/TAƷ и dôr «земля» от √DOR/DORON/NDOR.",
+   "en": "The lord and his land differ only in vowel length: S. -dor ‘*king, lord’ from √TUR/TĀ/TAƷ and dôr ‘land’ from √DOR/DORON/NDOR."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "2425112697",
+    "2731355079"
+   ],
+   "ru": "Помочь и уязвить — одно слово: S. eitha- «облегчать, помогать» от √ATHA/THA/THĀ/ATHA и eitha- «колоть острием, пронзать; выказывать презрение, оскорблять» от √EHE/EK/EKE.",
+   "en": "To help and to wound are one word: S. eitha- ‘to ease, assist’ from √ATHA/THA/THĀ/ATHA and eitha- ‘to prick with a sharp point, stab; to treat with scorn, insult’ from √EHE/EK/EKE."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "2918129261",
+    "743789241"
+   ],
+   "ru": "Покой и полёт различаются лишь долготой гласной: G. gwîl «прекращение, затишье; тишина, отдых, мир» от ᴱ√GWILI² и gwil- «плыть под парусом, парить, летать» от ᴱ√GWILI¹.",
+   "en": "Rest and flight differ only in vowel length: G. gwîl ‘cessation, quiescence, leaving off; quiet, rest, peace’ from ᴱ√GWILI² and gwil- ‘to sail, float, fly’ from ᴱ√GWILI¹."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1136805279",
+    "904084415"
+   ],
+   "ru": "Юность и вечер звучат одинаково: N. gwîn «юный» от ᴹ√WIN и gwîn «вечер» от ᴹ√GLINDI/WIN(I)D.",
+   "en": "Youth and evening sound the same: N. gwîn ‘young’ from ᴹ√WIN and gwîn ‘evening’ from ᴹ√GLINDI/WIN(I)D."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3956910229",
+    "4189630883"
+   ],
+   "ru": "Вознесённое и сокрытое — одно слово: N. hall «возвышенный, высокий» от ᴹ√KHAL² и hall «завешенный, скрытый, затенённый, тенистый» от ᴹ√SKAL¹.",
+   "en": "The exalted and the hidden are one word: N. hall ‘exalted, high’ from ᴹ√KHAL² and hall ‘veiled, hidden, shadowed, shady’ from ᴹ√SKAL¹."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1372171285",
+    "3859684119"
+   ],
+   "ru": "Рана и шлем звучат одинаково: N. harn «раненый» от ᴹ√SKAR¹ и harn «шлем» от ᴹ√KHAR/KHARAN/KHARAP.",
+   "en": "Wound and helmet sound the same: N. harn ‘wounded’ from ᴹ√SKAR¹ and harn ‘helmet’ from ᴹ√KHAR/KHARAN/KHARAP."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "867310271",
+    "907083839"
+   ],
+   "ru": "Видеть — значит понимать, и звучат они почти одинаково: N. hên «глаз» от ᴹ√KHEN(DE) и henia- «понимать» от ᴹ√KHAN.",
+   "en": "To see is to understand, and the two sound almost alike: N. hên ‘eye’ from ᴹ√KHEN(DE) and henia- ‘to understand’ from ᴹ√KHAN."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3738278997",
+    "3750711103"
+   ],
+   "ru": "Язык и его эхо — одно слово: S. lam «язык (телесный); язык (речь)» от √LAB/LAVA и lam «эхо» от √LAM/LAMA.",
+   "en": "Tongue and its echo are one word: S. lam ‘(physical) tongue; language’ from √LAB/LAVA and lam ‘echo’ from √LAM/LAMA."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1605641327",
+    "3964653423"
+   ],
+   "ru": "Плач и зубы, как в «плаче и скрежете зубовном», звучат почти одинаково: G. naith «зуб» от ᴱ√NAKA и naitha- «оплакивать, плакать, рыдать, стенать» от ᴱ√NYE(NE)/NYEHE.",
+   "en": "Weeping and teeth, as in ‘weeping and gnashing of teeth’, sound almost alike: G. naith ‘tooth’ from ᴱ√NAKA and naitha- ‘to lament, weep, wail for, make moan for’ from ᴱ√NYE(NE)/NYEHE."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "149008853",
+    "885066997"
+   ],
+   "ru": "Стоять на месте и карабкаться вверх — одно слово: S. reth- «оставаться на одном месте» от √RES/RETH и reth «*лазающий, восходитель» от √RET.",
+   "en": "Staying put and climbing are one word: S. reth- ‘to remain in same place’ from √RES/RETH and reth ‘*climber’ from √RET."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3455359857",
+    "3954757913"
+   ],
+   "ru": "Граница и свобода звучат одинаково: N. rhain «граница» от ᴹ√REG и rhain «свободный» от ᴹ√RAN.",
+   "en": "Border and freedom sound the same: N. rhain ‘border’ from ᴹ√REG and rhain ‘free’ from ᴹ√RAN."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "2304583973",
+    "2545112087"
+   ],
+   "ru": "Дышать и смрад звучат почти одинаково: N. thû «смрад» от ᴹ√THUS и thuia- «дышать» от ᴹ√THŪ.",
+   "en": "Breathing and stench sound almost alike: N. thû ‘stench’ from ᴹ√THUS and thuia- ‘to breathe’ from ᴹ√THŪ."
+  },
+  {
    "kind": "check",
    "ids": [
     "2108335185",

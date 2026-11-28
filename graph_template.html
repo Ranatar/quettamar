@@ -338,6 +338,7 @@ a.ext { color: var(--accent); font-size: 12.5px; }
           <option value="shift" data-i18n="ux.kind.shift">сдвиги значения: корень и далёкие от него производные</option>
           <option value="named" data-i18n="ux.kind.named">названия-образы: буквальный смысл слова или имени</option>
           <option value="converge" data-i18n="ux.kind.converge">сближения: похожие слова из разных корней</option>
+          <option value="homophone" data-i18n="ux.kind.homophone">созвучия: похожие слова с контрастными значениями</option>
           <option value="check" data-i18n="ux.kind.check">связи, которые стоит проверить</option>
         </select>
       </label>
@@ -1999,7 +2000,7 @@ $('card').addEventListener('click', ev => {
 // ---------------------------------------------------------------- unexpected etymologies
 // A list picked by hand (data/unexpected.json, embedded as G.unexpected): shifts of meaning (a root and
 // derivatives far from it), names that are pictures (their literal sense), convergences (words alike in
-// form and meaning from different roots) and links worth checking. Each entry: kind, page ids, a note in
+// form and meaning from different roots), near-homophones of contrasting meaning and links worth checking. Each entry: kind, page ids, a note in
 // both languages. An entry shows while one of its words (not its roots) passes the filters.
 const UX = (G.unexpected && G.unexpected.entries || []).map(e => ({ kind: e.kind, nodes: e.ids.filter(x => indexOf.has(x)).map(x => indexOf.get(x)), ru: e.ru, en: e.en }))
   .filter(e => e.nodes.length);

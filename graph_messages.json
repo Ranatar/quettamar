@@ -1194,5 +1194,13 @@
  "ux.neo": {
   "ru": "нео-эльдарин",
   "en": "Neo-Eldarin"
+ },
+ "ux.kind.homophone": {
+  "ru": "созвучия: похожие слова с контрастными значениями",
+  "en": "near-homophones: alike words of contrasting meaning"
+ },
+ "ux.about.homophone": {
+  "ru": "Слова одного языка, звучащие почти одинаково, но из разных корней и с противоположными или контрастными значениями: ᴹQ. lin- «петь» и lína- «молчать».",
+  "en": "Words of one language that sound almost alike but come from different roots and mean opposite or contrasting things: ᴹQ. lin- “to sing” and lína- “to be silent”."
  }
 }

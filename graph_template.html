@@ -2115,7 +2115,8 @@ function unexpected() {
   UX = { unusual, explained, converge, rows, exRows, conv, rootsOf };
   return UX;
 }
-const uxGroup = i => `<span class="ux-grp">${esc(has('cat.' + G.nodes[i].c) ? t('cat.' + G.nodes[i].c) : G.nodes[i].c)}</span>`;
+// the semantic group by Eldamo's own name (<cat-group label>, in English as in Eldamo)
+const uxGroup = i => `<span class="ux-grp">${esc((G.cats || {})[G.nodes[i].c] || G.nodes[i].c)}</span>`;
 function uxCard(i) {
   const n = G.nodes[i];
   if (!G.nodes.some(x => x.c)) return '';
@@ -3016,6 +3017,7 @@ function applyLanguage() {
   if (!$('results').hidden) search();
   if (visible.size) render(false);
   if (ovBuilt) buildOverview();
+  uxList();
 }
 // the theme: the system's (or the host's) by default, or chosen here: auto -> light -> dark;
 // the choice is kept in this browser and set as data-theme, which the colour tokens follow

@@ -109,7 +109,7 @@ it is its own root.
   search a cognate is a loose link (weight 2) and a change of branch. Before, the graph showed a cognate only when a
   way to a root went through it, so S. Edhelharn (its roots by the elements Edhel + sarn) had no Q. Elessar.
 - `cat` — Eldamo's semantic category (`PW_SUN`, `BP_HEA`…; the first two letters are Buck's group: world, body,
-  emotion…), on 19 thousand entries; `explained: true` — Eldamo's notes explain why the word is so called
+  emotion…), on 19 thousand entries (the names of the groups are in `categories` at the top of the file, as in Eldamo); `explained: true` — Eldamo's notes explain why the word is so called
   ("so named because…": Q. formen, S. thond). Both serve the unexpected etymologies of the graph.
 - `warnings` — why Eldamo puts ⚠️ before the word on its vocabulary and deprecation pages: `deprecated` (its own
   `<deprecated>`, or that of the word its `<see>` names), `deleted` (`|`), `rejected` (`-`), `doubtful` (`‽`),

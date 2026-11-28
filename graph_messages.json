@@ -1164,8 +1164,8 @@
   "en": "convergences: alike in form and meaning, no common source"
  },
  "ux.about.unusual": {
-  "ru": "Производные корня по одним деривациям (без элементов и слияний), чья смысловая группа Eldamo (по Баку: мир, тело, чувства…) реже всего встречается под одним корнем с группами остальных его производных. Сверху — самые неожиданные.",
-  "en": "Derivatives of a root along derivations only (no elements or merges) whose Eldamo semantic group (after Buck: world, body, emotion…) least often meets the groups of its other derivatives under one root. The most unexpected first."
+  "ru": "Производные корня по одним деривациям (без элементов и слияний), чья смысловая группа Eldamo (группы Бака: Physical World, Body Parts and Functions, Emotion…) реже всего встречается под одним корнем с группами остальных его производных. Сверху — самые неожиданные.",
+  "en": "Derivatives of a root along derivations only (no elements or merges) whose Eldamo semantic group (Buck’s groups: Physical World, Body Parts and Functions, Emotion…) least often meets the groups of its other derivatives under one root. The most unexpected first."
  },
  "ux.about.explained": {
   "ru": "Производные корня, чьи заметки в Eldamo объясняют, почему слово так названо, или чья глосса даёт буквальное значение. Имена видны при включённой галочке «имена».",
@@ -1202,93 +1202,5 @@
  "ux.converge.title": {
   "ru": "похожие формой и значением слова без общего источника и без связи-сравнения",
   "en": "words alike in form and meaning without a common source or a link of comparison"
- },
- "cat.PW": {
-  "ru": "мир",
-  "en": "physical world"
- },
- "cat.MK": {
-  "ru": "человек",
-  "en": "mankind"
- },
- "cat.AN": {
-  "ru": "животные",
-  "en": "animals"
- },
- "cat.BP": {
-  "ru": "тело",
-  "en": "body"
- },
- "cat.FD": {
-  "ru": "еда и питьё",
-  "en": "food and drink"
- },
- "cat.CA": {
-  "ru": "одежда и украшения",
-  "en": "clothing and adornment"
- },
- "cat.DF": {
-  "ru": "жилище",
-  "en": "dwelling and furniture"
- },
- "cat.AV": {
-  "ru": "земледелие и растения",
-  "en": "agriculture and vegetation"
- },
- "cat.PA": {
-  "ru": "действия и материалы",
-  "en": "physical acts and materials"
- },
- "cat.MO": {
-  "ru": "движение",
-  "en": "motion and transportation"
- },
- "cat.PT": {
-  "ru": "владение и торговля",
-  "en": "possession and trade"
- },
- "cat.SR": {
-  "ru": "пространство",
-  "en": "spatial relations"
- },
- "cat.QN": {
-  "ru": "количество и число",
-  "en": "quantity and number"
- },
- "cat.TM": {
-  "ru": "время",
-  "en": "time"
- },
- "cat.SP": {
-  "ru": "восприятие",
-  "en": "sense perception"
- },
- "cat.EM": {
-  "ru": "чувства",
-  "en": "emotion"
- },
- "cat.MT": {
-  "ru": "ум и мысль",
-  "en": "mind and thought"
- },
- "cat.LM": {
-  "ru": "язык и музыка",
-  "en": "language and music"
- },
- "cat.SO": {
-  "ru": "общество",
-  "en": "social relations"
- },
- "cat.WH": {
-  "ru": "война и охота",
-  "en": "warfare and hunting"
- },
- "cat.LJ": {
-  "ru": "закон и суд",
-  "en": "law and judgment"
- },
- "cat.RB": {
-  "ru": "вера",
-  "en": "religion and beliefs"
  }
 }

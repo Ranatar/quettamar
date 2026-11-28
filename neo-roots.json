@@ -3,6 +3,31 @@
   "eldamo_version": "0.8.14",
   "site": "https://eldamo.org"
  },
+ "categories": {
+  "PW": "Physical World",
+  "MK": "Mankind",
+  "AN": "Animals",
+  "BP": "Body Parts and Functions",
+  "FD": "Food and Drink",
+  "CA": "Clothing and Adornment",
+  "DF": "Dwelling and Furniture",
+  "AV": "Agriculture and Vegetation",
+  "PA": "Physical Acts and Materials",
+  "MO": "Motion and Transportation",
+  "PT": "Possession and Trade",
+  "SR": "Spatial Relations",
+  "QN": "Quantity and Number",
+  "TM": "Time",
+  "SP": "Sense Perception",
+  "EM": "Emotion",
+  "MT": "Mind and Thought",
+  "LM": "Language and Music",
+  "SO": "Social Relations",
+  "WH": "Warfare and Hunting",
+  "LJ": "Law and Judgment",
+  "RB": "Religion and Beliefs",
+  "GR": "Grammar"
+ },
  "groups": {
   "nq": {
    "name": "Neo-Quenya",

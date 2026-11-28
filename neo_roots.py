@@ -1505,6 +1505,8 @@ def main(argv):
         print('roots:', info['roots'])
     doc = {
         'source': {'eldamo_version': d.root.get('version'), 'site': 'https://eldamo.org'},
+        # Eldamo's semantic groups (<cat-group id label>), the first two letters of a word's `cat`
+        'categories': {g.get('id'): g.get('label') for g in d.root.iter('cat-group')},
         'groups': info,
         'words': words,
         'roots': roots,

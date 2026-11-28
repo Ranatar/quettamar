@@ -246,6 +246,7 @@ def main(src, template, out, standalone=False):
         'rels': RELS,
         'kinds': KINDS,
         'warn': WARN,
+        'cats': doc.get('categories', {}),     # Eldamo's names of the semantic groups (n.c)
         'ids': ids,
         'nodes': [nodes[x] for x in ids],
         'edges': [[index[a], index[b], RELS.index(rel)] + ([e] if e else [])

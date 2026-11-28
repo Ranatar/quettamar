@@ -486,3 +486,8 @@ Words left without a root are mostly suffixes, pronouns, particles and words for
 neither of their own nor through merged forms (S. rhîw “winter”, Q. fúmë “breath”; the primitive forms ✶tulku,
 ✶dankĭnā, ✶stama- have only a reference to a source — the root is obvious from the form, but Eldamo does not link
 it, and it is not guessed here).
+
+Comparison with Quettamin 3.26 (2026-11-28, Eldamo 0.8.14): the roots agree for 24,384 entries of 24,386 (without
+ᴱN. and rejected words, which Quettamin does not have); N√GAWAK (rule `self` here) and ᴱQ. Mar (ᴱ√MARA² through Ôla
+Mar here) differ. The fixes for an inflected form and the second part from a derivation (rules 1 and 3) and the
+choice of a neo word's base are the same in both projects.

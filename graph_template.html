@@ -201,13 +201,28 @@ a.ext { color: var(--accent); font-size: 12.5px; }
 /* the path between two words */
 .pathbox { margin: 10px 0 4px; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px 8px; background: var(--panel); }
 .pathbox > summary { cursor: pointer; font-weight: 600; font-size: 13px; padding: 2px 0; }
-.ux-out { max-height: 52vh; overflow: auto; margin-top: 6px; }
-.ux-out ul.links { margin: 0; }
-.ux-out li.ux-row { padding: 6px 0; border-top: 1px solid var(--line); }
-.ux-out li.ux-row:first-child { border-top: 0; }
-.ux-note { font-size: 12.5px; color: var(--muted); margin-top: 3px; line-height: 1.4; }
+.ux-view {
+  position: absolute; inset: 0; z-index: 3; overflow: auto; background: var(--bg);
+  padding: 64px max(24px, env(safe-area-inset-right, 0px)) 48px 24px;
+}
+.ux-head { max-width: 1100px; margin: 0 auto 10px; }
+.ux-filters { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: flex-end; font-size: 12.5px; }
+.ux-filters label { display: flex; flex-direction: column; gap: 3px; color: var(--muted); }
+.ux-filters input[type=search] { min-width: 200px; flex: 1; }
+.ux-out { max-width: 1100px; margin: 0 auto; }
+.ux-out h3 { margin: 18px 0 6px; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.ux-out h3 .cnt { font-weight: 400; margin-left: 6px; }
+.ux-out ul.links { margin: 0; padding: 0; display: block; columns: 2 420px; column-gap: 28px; }
+.ux-out li.ux-row, .card .ux-out li.ux-row { display: block; }
+.ux-out li.ux-row > button { margin-right: 2px; }
+.stage-bar { z-index: 4; }
+.ux-out li.ux-row { break-inside: avoid; padding: 7px 0; border-top: 1px solid var(--line); list-style: none; }
+.card .ux-out li.ux-row { padding: 5px 0; }
+.card ul.ux-out { columns: auto; }
+.ux-note { font-size: 12.5px; color: var(--muted); margin-top: 3px; line-height: 1.45; }
 .ux-sep { color: var(--muted); margin: 0 2px; }
 .ux-neo { font-size: 11px; color: var(--muted); margin-left: 4px; }
+.ux-kindtag { font-size: 11px; color: var(--muted); margin-left: 6px; }
 .pathbox[open] > summary { margin-bottom: 8px; }
 .path-ends { display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto; gap: 6px; align-items: center; }
 .path-ends .path-end:first-child { grid-column: 1; grid-row: 1; }
@@ -331,21 +346,6 @@ a.ext { color: var(--accent); font-size: 12.5px; }
       <div id="path-out" aria-live="polite"></div>
     </details>
 
-    <details class="pathbox" id="ux-box">
-      <summary data-i18n="ux.title">Неожиданные этимологии</summary>
-      <label class="par-mode"><span data-i18n="ux.kind">Что показать</span>
-        <select id="ux-kind">
-          <option value="shift" data-i18n="ux.kind.shift">сдвиги значения: корень и далёкие от него производные</option>
-          <option value="named" data-i18n="ux.kind.named">названия-образы: буквальный смысл слова или имени</option>
-          <option value="converge" data-i18n="ux.kind.converge">сближения: похожие слова из разных корней</option>
-          <option value="homophone" data-i18n="ux.kind.homophone">созвучия: похожие слова с контрастными значениями</option>
-          <option value="check" data-i18n="ux.kind.check">связи, которые стоит проверить</option>
-        </select>
-      </label>
-      <p class="hint" id="ux-about"></p>
-      <div id="ux-out" class="ux-out"></div>
-    </details>
-
     <section class="card" id="card" aria-live="polite"></section>
 
     <section class="legend">
@@ -397,11 +397,48 @@ a.ext { color: var(--accent); font-size: 12.5px; }
     <canvas id="gr-canvas"></canvas>
     <canvas id="ov-canvas" hidden></canvas>
     <div class="ov-tip" id="ov-tip" role="tooltip" hidden></div>
+    <section class="ux-view" id="ux-view" hidden>
+      <div class="ux-head">
+        <div class="ux-filters">
+          <label><span data-i18n="ux.kind">Раздел</span>
+            <select id="ux-kind">
+              <option value="" data-i18n="ux.all">все</option>
+              <option value="shift" data-i18n="ux.kind.shift">сдвиги значения</option>
+              <option value="named" data-i18n="ux.kind.named">названия-образы</option>
+              <option value="converge" data-i18n="ux.kind.converge">сближения</option>
+              <option value="homophone" data-i18n="ux.kind.homophone">созвучия</option>
+              <option value="check" data-i18n="ux.kind.check">стоит проверить</option>
+            </select>
+          </label>
+          <label><span data-i18n="ux.conc">Концепция</span>
+            <select id="ux-conc">
+              <option value="" data-i18n="ux.all">все</option>
+              <option value="2" data-i18n="conc.2">поздняя</option>
+              <option value="1" data-i18n="conc.1">средняя</option>
+              <option value="0" data-i18n="conc.0">ранняя</option>
+              <option value="3" data-i18n="conc.3">нео-эльдарин</option>
+            </select>
+          </label>
+          <label><span data-i18n="ux.order">Порядок</span>
+            <select id="ux-order">
+              <option value="kind" data-i18n="ux.order.kind">по разделам</option>
+              <option value="conc" data-i18n="ux.order.conc">по концепциям</option>
+              <option value="lang" data-i18n="ux.order.lang">по языкам</option>
+              <option value="alpha" data-i18n="ux.order.alpha">по алфавиту</option>
+            </select>
+          </label>
+          <input type="search" id="ux-q" autocomplete="off" spellcheck="false" data-i18n-attr="placeholder:ux.search;aria-label:ux.search" placeholder="слово, корень, значение">
+        </div>
+        <p class="hint" id="ux-about"></p>
+      </div>
+      <div id="ux-out" class="ux-out"></div>
+    </section>
     <div class="stage-bar">
       <div class="stage-left">
       <div class="seg" role="group" data-i18n-attr="aria-label:mode.label" aria-label="Вид">
         <button class="btn" id="mode-graph" type="button" data-i18n="mode.graph" aria-pressed="true">Граф</button>
         <button class="btn" id="mode-roots" type="button" data-i18n="mode.roots" aria-pressed="false">Все корни</button>
+        <button class="btn" id="mode-ux" type="button" data-i18n="mode.ux" aria-pressed="false">Неожиданные этимологии</button>
       </div>
       <div class="ov-tools" id="ov-tools" hidden>
         <div class="ov-head" data-i18n="ov.show">Показать</div>
@@ -2006,29 +2043,61 @@ const UX = (G.unexpected && G.unexpected.entries || []).map(e => ({ kind: e.kind
   .filter(e => e.nodes.length);
 const uxShown = e => e.nodes.some(i => G.nodes[i].k !== 'root' && passes(i));
 const uxNeo = e => e.nodes.some(i => NEO.has(G.nodes[i].l));
-function uxRow(e) {
+function uxRow(e, tag) {
   const parts = e.nodes.map(nodeButton).join('<span class="ux-sep"> · </span>');
-  return `<li class="ux-row">${parts}${uxNeo(e) ? `<span class="ux-neo">${esc(t('ux.neo'))}</span>` : ''}<div class="ux-note">${esc(uiLang === 'en' ? e.en : e.ru)}</div></li>`;
+  return `<li class="ux-row">${parts}${uxNeo(e) ? `<span class="ux-neo">${esc(t('ux.neo'))}</span>` : ''}${tag ? `<span class="ux-kindtag">${esc(t('ux.kindShort.' + e.kind))}</span>` : ''}<div class="ux-note">${esc(uiLang === 'en' ? e.en : e.ru)}</div></li>`;
 }
 function uxCard(i) {
   const es = UX.filter(e => e.nodes.includes(i) && uxShown(e));
   return es.length ? `<div class="sec"><h3>${esc(t('ux.title'))}</h3><ul class="links ux-out">${es.map(uxRow).join('')}</ul></div>` : '';
 }
-function uxList() {
-  if (!$('ux-box').open) return;
-  const kind = $('ux-kind').value;
-  $('ux-about').textContent = t('ux.about.' + kind);
+// the view of the list (mode 'ux', #unexpected): filters by section, conception and text, grouped by section,
+// conception or language of the entry (its first word that is not a root), or alphabetically
+const UX_KINDS = ['shift', 'named', 'converge', 'homophone', 'check'];
+const UX_CONCS = [2, 1, 0, 3];
+// the word an entry is filed under: its first word that is not a root, of the chosen conception if one is chosen
+const uxWord = e => { const c = $('ux-conc').value; const ws = e.nodes.filter(i => G.nodes[i].k !== 'root');
+  return (c !== '' && ws.find(i => eraOf(G.nodes[i].l) === +c)) ?? ws[0] ?? e.nodes[0]; };
+const uxConcs = e => new Set(e.nodes.filter(i => G.nodes[i].k !== 'root').map(i => eraOf(G.nodes[i].l)));
+function uxRender() {
+  if (mode !== 'ux') return;
+  const kind = $('ux-kind').value, conc = $('ux-conc').value, order = $('ux-order').value;
+  const q = fold($('ux-q').value.trim());
+  $('ux-about').textContent = t(kind ? 'ux.about.' + kind : 'ux.about.all');
   if (!UX.length) { $('ux-out').innerHTML = `<p class="more">${esc(t('ux.none'))}</p>`; return; }
-  const rows = UX.filter(e => e.kind === kind && uxShown(e)).map(uxRow);
-  $('ux-out').innerHTML = rows.length ? `<ul class="links">${rows.join('')}</ul>` : `<p class="more">${esc(t('ux.empty'))}</p>`;
+  let es = UX.filter(e => (!kind || e.kind === kind) && (conc === '' || uxConcs(e).has(+conc)) && uxShown(e)
+    && (!q || e.nodes.some(i => fold(G.nodes[i].f).includes(q) || fold(G.nodes[i].sp).includes(q) || (G.nodes[i].g || '').toLowerCase().includes(q))
+      || (uiLang === 'en' ? e.en : e.ru).toLowerCase().includes(q)));
+  const groups = new Map();
+  const put = (k, label, e) => { if (!groups.has(k)) groups.set(k, { label, es: [] }); groups.get(k).es.push(e); };
+  if (order === 'alpha') {
+    es = es.slice().sort((a, b) => fold(G.nodes[uxWord(a)].f).localeCompare(fold(G.nodes[uxWord(b)].f)));
+    put('', '', null); groups.get('').es = es;
+  } else if (order === 'kind') {
+    for (const k of UX_KINDS) for (const e of es) if (e.kind === k) put(k, t('ux.kindShort.' + k), e);
+  } else if (order === 'conc') {
+    for (const c of UX_CONCS) for (const e of es) if (eraOf(G.nodes[uxWord(e)].l) === c) put(c, CONC_NAME(c), e);
+  } else {
+    for (const e of es) { const l = G.nodes[uxWord(e)].l; put(l, langName(l), e); }
+    const sorted = [...groups.entries()].sort((a, b) => b[1].es.length - a[1].es.length);
+    groups.clear(); for (const [k, v] of sorted) groups.set(k, v);
+  }
+  const tag = order !== 'kind' && !kind;
+  const html = [`<p class="more">${esc(t('ux.count', { n: es.length }))}</p>`];
+  for (const g of groups.values()) {
+    if (!g.es.length) continue;
+    if (g.label) html.push(`<h3>${esc(g.label)}<span class="cnt">${g.es.length}</span></h3>`);
+    html.push(`<ul class="links">${g.es.map(e => uxRow(e, tag)).join('')}</ul>`);
+  }
+  $('ux-out').innerHTML = es.length ? html.join('') : `<p class="more">${esc(t('ux.empty'))}</p>`;
 }
-$('ux-box').addEventListener('toggle', uxList);
-$('ux-kind').addEventListener('change', uxList);
+for (const id of ['ux-kind', 'ux-conc', 'ux-order']) $(id).addEventListener('change', uxRender);
+$('ux-q').addEventListener('input', uxRender);
 $('ux-out').addEventListener('click', ev => {
   const b = ev.target.closest('[data-node]');
   if (!b) return;
-  const i = +b.dataset.node;
-  if (visible.has(i)) select(i); else focus(i);
+  focus(+b.dataset.node);
+  select(+b.dataset.node);
 });
 
 // ---------------------------------------------------------------- search
@@ -2291,13 +2360,20 @@ function setMode(m) {
   mode = m;
   grCanvas.hidden = m !== 'graph';
   ovCanvas.hidden = m !== 'roots';
+  $('ux-view').hidden = m !== 'ux';
+  $('note').hidden = m === 'ux';
+  $('mode-ux').setAttribute('aria-pressed', String(m === 'ux'));
+  for (const id of ['fit', 'export']) $(id).hidden = m === 'ux';
   hideTip();
   svg.classed('hover', false);
   $('mode-graph').setAttribute('aria-pressed', String(m === 'graph'));
   $('mode-roots').setAttribute('aria-pressed', String(m === 'roots'));
   $('ov-tools').hidden = m !== 'roots';
   $('relayout').hidden = m !== 'graph';
-  if (m === 'roots') {
+  if (m === 'ux') {
+    uxRender();
+    try { history.replaceState(null, '', '#unexpected'); } catch (e) { /* the frame may refuse */ }
+  } else if (m === 'roots') {
     if (!ovBuilt) buildOverview();
     if (views.roots) svg.call(zoom.transform, views.roots); else ovFit(false);
     try { history.replaceState(null, '', '#all-roots'); } catch (e) { /* the frame may refuse */ }
@@ -2310,6 +2386,7 @@ function setMode(m) {
 }
 $('mode-graph').addEventListener('click', () => setMode('graph'));
 $('mode-roots').addEventListener('click', () => setMode('roots'));
+$('mode-ux').addEventListener('click', () => setMode('ux'));
 for (const id of ['ov-roots', 'ov-proto', 'ov-words', 'ov-rec', 'ov-free']) $(id).addEventListener('change', () => { buildOverview(); ovFit(!reduced); });
 
 // ---------------------------------------------------------------- paths between two words
@@ -2786,7 +2863,7 @@ function refilter() {
   if (selected >= 0) select(selected);
   if (ovBuilt) buildOverview();
   if (!$('results').hidden) search();
-  uxList();
+  uxRender();
 }
 $('legend-langs').addEventListener('change', ev => {
   const c = ev.target;
@@ -2882,7 +2959,7 @@ function applyLanguage() {
   if (!$('results').hidden) search();
   if (visible.size) render(false);
   if (ovBuilt) buildOverview();
-  uxList();
+  uxRender();
 }
 // the theme: the system's (or the host's) by default, or chosen here: auto -> light -> dark;
 // the choice is kept in this browser and set as data-theme, which the colour tokens follow
@@ -2919,6 +2996,7 @@ function fromHash() {
 }
 window.addEventListener('hashchange', () => {
   if (location.hash === '#all-roots') { setMode('roots'); return; }
+  if (location.hash === '#unexpected') { setMode('ux'); return; }
   if (location.hash.startsWith('#path-')) { pathFromHash(location.hash); return; }
   const i = fromHash(); if (i >= 0 && i !== focusNode) focus(i);
   else if (i < 0) {
@@ -2940,6 +3018,7 @@ const pathStart = startPath ? /^#path-(\w+)-/.exec(startHash) : null;
 focus(start >= 0 ? start : pathStart && indexOf.has(pathStart[1]) ? indexOf.get(pathStart[1])
   : indexOf.get('3583944535'));     // Q. Elda
 if (wantRoots) setMode('roots');
+if (startHash === '#unexpected') setMode('ux');
 if (startPath) pathFromHash(startHash);
 else if (start < 0) unknownNode(startHash);
 })();

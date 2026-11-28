@@ -1148,24 +1148,24 @@
   "en": "Unexpected etymologies"
  },
  "ux.kind": {
-  "ru": "Что показать",
-  "en": "Show"
+  "ru": "Раздел",
+  "en": "Section"
  },
  "ux.kind.shift": {
-  "ru": "сдвиги значения: корень и далёкие от него производные",
-  "en": "shifts of meaning: a root and derivatives far from it"
+  "ru": "сдвиги значения",
+  "en": "shifts of meaning"
  },
  "ux.kind.named": {
-  "ru": "названия-образы: буквальный смысл слова или имени",
-  "en": "names as pictures: the literal sense of a word or name"
+  "ru": "названия-образы",
+  "en": "names as pictures"
  },
  "ux.kind.converge": {
-  "ru": "сближения: похожие слова из разных корней",
-  "en": "convergences: alike words from different roots"
+  "ru": "сближения",
+  "en": "convergences"
  },
  "ux.kind.check": {
-  "ru": "связи, которые стоит проверить",
-  "en": "links worth checking"
+  "ru": "стоит проверить",
+  "en": "worth checking"
  },
  "ux.about.shift": {
   "ru": "Корень и производные, чьё значение ушло от него далеко: животное — «издающее звуки», остров — «торчащее». Отобрано вручную; заметка объясняет мостик между значениями.",
@@ -1196,11 +1196,75 @@
   "en": "Neo-Eldarin"
  },
  "ux.kind.homophone": {
-  "ru": "созвучия: похожие слова с контрастными значениями",
-  "en": "near-homophones: alike words of contrasting meaning"
+  "ru": "созвучия",
+  "en": "near-homophones"
  },
  "ux.about.homophone": {
   "ru": "Слова одного языка, звучащие почти одинаково, но из разных корней и с противоположными или контрастными значениями: ᴹQ. lin- «петь» и lína- «молчать».",
   "en": "Words of one language that sound almost alike but come from different roots and mean opposite or contrasting things: ᴹQ. lin- “to sing” and lína- “to be silent”."
+ },
+ "mode.ux": {
+  "ru": "Неожиданные этимологии",
+  "en": "Unexpected etymologies"
+ },
+ "ux.all": {
+  "ru": "все",
+  "en": "all"
+ },
+ "ux.conc": {
+  "ru": "Концепция",
+  "en": "Conception"
+ },
+ "ux.order": {
+  "ru": "Порядок",
+  "en": "Order"
+ },
+ "ux.order.kind": {
+  "ru": "по разделам",
+  "en": "by section"
+ },
+ "ux.order.conc": {
+  "ru": "по концепциям",
+  "en": "by conception"
+ },
+ "ux.order.lang": {
+  "ru": "по языкам",
+  "en": "by language"
+ },
+ "ux.order.alpha": {
+  "ru": "по алфавиту",
+  "en": "alphabetically"
+ },
+ "ux.search": {
+  "ru": "слово, корень, значение",
+  "en": "word, root, meaning"
+ },
+ "ux.count": {
+  "ru": "Записей: {n}",
+  "en": "Entries: {n}"
+ },
+ "ux.about.all": {
+  "ru": "Отобранные вручную этимологии, которые удивляют: сдвиги значения, названия-образы, сближения, созвучия и связи, которые стоит проверить. Щелчок по слову открывает его на графе; в карточке узла те же записи.",
+  "en": "Hand-picked etymologies that surprise: shifts of meaning, names as pictures, convergences, near-homophones and links worth checking. A click on a word opens it on the graph; the card of a node shows the same entries."
+ },
+ "ux.kindShort.shift": {
+  "ru": "сдвиги значения",
+  "en": "shifts of meaning"
+ },
+ "ux.kindShort.named": {
+  "ru": "названия-образы",
+  "en": "names as pictures"
+ },
+ "ux.kindShort.converge": {
+  "ru": "сближения",
+  "en": "convergences"
+ },
+ "ux.kindShort.homophone": {
+  "ru": "созвучия",
+  "en": "near-homophones"
+ },
+ "ux.kindShort.check": {
+  "ru": "стоит проверить",
+  "en": "worth checking"
  }
 }

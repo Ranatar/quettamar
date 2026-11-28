@@ -1142,5 +1142,153 @@
  "path.base.title": {
   "ru": "слово Толкина, из которого сделано это нео-слово (язык в скобках у его маркера); форма у него другая",
   "en": "Tolkien's word this neo word is made from (the language in brackets by its marker); its form differs"
+ },
+ "ux.title": {
+  "ru": "Неожиданные этимологии",
+  "en": "Unexpected etymologies"
+ },
+ "ux.kind": {
+  "ru": "Что показать",
+  "en": "Show"
+ },
+ "ux.kind.unusual": {
+  "ru": "производные корня из редко сходящихся смысловых групп",
+  "en": "derivatives of a root from semantic groups that seldom meet"
+ },
+ "ux.kind.explained": {
+  "ru": "названия, объяснённые в заметках Eldamo",
+  "en": "names explained in Eldamo’s notes"
+ },
+ "ux.kind.converge": {
+  "ru": "сближения: похожи формой и значением, общего источника нет",
+  "en": "convergences: alike in form and meaning, no common source"
+ },
+ "ux.about.unusual": {
+  "ru": "Производные корня по одним деривациям (без элементов и слияний), чья смысловая группа Eldamo (по Баку: мир, тело, чувства…) реже всего встречается под одним корнем с группами остальных его производных. Сверху — самые неожиданные.",
+  "en": "Derivatives of a root along derivations only (no elements or merges) whose Eldamo semantic group (after Buck: world, body, emotion…) least often meets the groups of its other derivatives under one root. The most unexpected first."
+ },
+ "ux.about.explained": {
+  "ru": "Производные корня, чьи заметки в Eldamo объясняют, почему слово так названо, или чья глосса даёт буквальное значение. Имена видны при включённой галочке «имена».",
+  "en": "Derivatives of a root whose Eldamo notes explain why the word is so called, or whose gloss gives its literal meaning. Names show when the “names” switch is on."
+ },
+ "ux.about.converge": {
+  "ru": "Пары поздних слов (Q., S.), похожих и формой, и словом глоссы, у которых нет общего источника по связям происхождения и нет связи-сравнения: кандидаты в народную этимологию или в забытое родство. Рядом — их корни.",
+  "en": "Pairs of later words (Q., S.) alike both in form and in a word of the gloss that have no common source along links of origin and no link of comparison: candidates for folk etymology or a forgotten kinship. Their roots beside them."
+ },
+ "ux.none": {
+  "ru": "В данных графа нет смысловых групп Eldamo.",
+  "en": "The graph data has no Eldamo semantic groups."
+ },
+ "ux.empty": {
+  "ru": "Ничего — при нынешних фильтрах языков и слов.",
+  "en": "Nothing with the current filters of languages and words."
+ },
+ "ux.card.unusual": {
+  "ru": "Неожиданные производные",
+  "en": "Unexpected derivatives"
+ },
+ "ux.card.explained": {
+  "ru": "Объяснённые названия",
+  "en": "Explained names"
+ },
+ "ux.card.converge": {
+  "ru": "Сближения без общего источника",
+  "en": "Convergences without a common source"
+ },
+ "ux.unusual.title": {
+  "ru": "производные, чья смысловая группа редко сходится под одним корнем с группами других производных",
+  "en": "derivatives whose semantic group seldom meets those of the other derivatives under one root"
+ },
+ "ux.converge.title": {
+  "ru": "похожие формой и значением слова без общего источника и без связи-сравнения",
+  "en": "words alike in form and meaning without a common source or a link of comparison"
+ },
+ "cat.PW": {
+  "ru": "мир",
+  "en": "physical world"
+ },
+ "cat.MK": {
+  "ru": "человек",
+  "en": "mankind"
+ },
+ "cat.AN": {
+  "ru": "животные",
+  "en": "animals"
+ },
+ "cat.BP": {
+  "ru": "тело",
+  "en": "body"
+ },
+ "cat.FD": {
+  "ru": "еда и питьё",
+  "en": "food and drink"
+ },
+ "cat.CA": {
+  "ru": "одежда и украшения",
+  "en": "clothing and adornment"
+ },
+ "cat.DF": {
+  "ru": "жилище",
+  "en": "dwelling and furniture"
+ },
+ "cat.AV": {
+  "ru": "земледелие и растения",
+  "en": "agriculture and vegetation"
+ },
+ "cat.PA": {
+  "ru": "действия и материалы",
+  "en": "physical acts and materials"
+ },
+ "cat.MO": {
+  "ru": "движение",
+  "en": "motion and transportation"
+ },
+ "cat.PT": {
+  "ru": "владение и торговля",
+  "en": "possession and trade"
+ },
+ "cat.SR": {
+  "ru": "пространство",
+  "en": "spatial relations"
+ },
+ "cat.QN": {
+  "ru": "количество и число",
+  "en": "quantity and number"
+ },
+ "cat.TM": {
+  "ru": "время",
+  "en": "time"
+ },
+ "cat.SP": {
+  "ru": "восприятие",
+  "en": "sense perception"
+ },
+ "cat.EM": {
+  "ru": "чувства",
+  "en": "emotion"
+ },
+ "cat.MT": {
+  "ru": "ум и мысль",
+  "en": "mind and thought"
+ },
+ "cat.LM": {
+  "ru": "язык и музыка",
+  "en": "language and music"
+ },
+ "cat.SO": {
+  "ru": "общество",
+  "en": "social relations"
+ },
+ "cat.WH": {
+  "ru": "война и охота",
+  "en": "warfare and hunting"
+ },
+ "cat.LJ": {
+  "ru": "закон и суд",
+  "en": "law and judgment"
+ },
+ "cat.RB": {
+  "ru": "вера",
+  "en": "religion and beliefs"
  }
 }

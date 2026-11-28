@@ -30,7 +30,9 @@ carry the etymology of the same word in another period:
 Priority, per word (as quettamin shared/lexicon.py _root_groups):
  1. two or more elements with roots -> the roots by element (compound);
  2. roots named by the word's derivations -> alternatives of one part;
- 3. one element with roots -> it, the other elements as gaps;
+ 3. one element with roots -> it, the other elements as gaps; when the word derives through a
+    form with roots of another shape, those are its other part (S. edraith = et + ✶rekti, √ET + √REK),
+    or variants of the element's roots when they begin alike (Q. Utumno: √TUB/√TUP);
  4. roots of intermediate forms the word derives from;
  5. roots of words merged into it (combine);
  6. a "see" target;
@@ -71,6 +73,8 @@ LANG_NAMES = {'nq': 'Neo-Quenya', 'q': 'Quenya', 'mq': 'Middle Quenya', 'eq': 'E
               'np': 'Neo-Primitive Elvish', 'p': 'Primitive Elvish', 'mp': 'Middle Primitive Elvish',
               'ep': 'Early Primitive Elvish'}
 MAX_DEPTH = 9
+# notes that explain a name or a meaning: the "unexpected etymologies" of the graph
+EXPLAINS = re.compile(r'\bso[ -]named\b|\bso[ -]called\W{0,3}(?:probably |perhaps |presumably )?because\b|\bnamed (?:for|because)\b|\bcalled (?:so )?because\b', re.I)
 WEAK_RULES = ('deprecated', 'cognate', 'struck')
 
 
@@ -255,10 +259,23 @@ class Resolver:
         refs = [r for r in self.valid_refs(w) if r.findall('element') and not self.names_itself(r, w)]
         if not refs:
             return [], None
-        own = [r for r in refs if _loose(r.get('v')) == _loose(w.get('v'))]
+        key = _loose(w.get('v'))
+        own = [r for r in refs if _loose(r.get('v')) == key]
+
+        # an inflected form (<inflect>) of another shape analyses that form when its first prefix is
+        # not at the start of the word or its last suffix not at the end (ᴹQ. tára: antara
+        # [intensive] = an-); hondoringe [plural] = hondo + ringe still gives Q. hondoringa its elements
+        def at_edge(r):
+            els = r.findall('element')
+            first, last = els[0].get('v') or '', els[-1].get('v') or ''
+            if first.endswith('-') and not first.startswith('-') and not key.startswith(_loose(first)):
+                return False
+            return not (last.startswith('-') and not last.endswith('-') and not key.endswith(_loose(last)))
         # the fullest analysis: the reference with the most elements (G. Tol Erethrin: tol + erethrin
         # in LT1A, tol alone in GL), the first of those
-        pool = own or refs
+        pool = own or [r for r in refs if r.find('inflect') is None or at_edge(r)]
+        if not pool:
+            return [], None
         most = max(len(r.findall('element')) for r in pool)
         for el in next(r for r in pool if len(r.findall('element')) == most).findall('element'):
             if el.get('v') in (None, '?') or not self.live(el, w):
@@ -432,6 +449,22 @@ class Resolver:
                 filled.append([dict(a, via=[('element', g[0]['gap'])]) for a in fit] or g)
             if sum(1 for g in filled if _real(g)) >= 2:
                 parts, real = filled, [g for g in filled if _real(g)]
+        if len(real) == 1 and not direct and len(inter) == 1:
+            # one element with roots, and the word's derivation through a form gives roots of another
+            # shape: that is the other part of the word (S. edraith = et + ✶rekti < √REK, edlen(n) =
+            # ed- + ✶et-lendā < √LED); roots beginning like the element's are its variants instead
+            # (Q. Utumno: tumbo √TUB, < ✶utupnū √TUP)
+            mine = _real(real[0])
+            form = lambda a: d.by_id[a['id']].get('v') or ''
+            have = {a['id'] for a in mine} | {form(a) for a in mine}
+            got = _real(inter[0])
+            if got and not any(a['id'] in have or form(a) in have for a in got):
+                if any(same_first_consonant(form(a), form(b)) for a in mine for b in got):
+                    parts = [real[0] + got if g is real[0] else g for g in parts]
+                    real = [real[0] + got]
+                else:
+                    parts = [g for g in parts if _real(g)] + [got]
+                    real = parts
         if len(real) >= 2:
             out.append(('elements', parts))
         if direct:
@@ -844,6 +877,19 @@ def alt_word(d: Data, w):
     return None
 
 
+def alt_base(d: Data, w):
+    """Tolkien's word a neo word is made from: alt_word, except when another nested word of another
+    language with references is closer in form (ᴺQ.[ᴱQ.] yaxë: ᴱQ. yaksi, not ᴱQ. mui, which yaxë
+    replaced and Eldamo's rule picks as the first nested word). A word marked ^ keeps its merged word."""
+    a = alt_word(d, w)
+    if a is None or d.is_root(w) or w.get('mark') == '^':
+        return a
+    import difflib
+    lang, key = w.get('l'), _loose(w.get('v'))
+    cands = [x for x in w.iter('word') if x is not w and x.find('ref') is not None and x.get('l') and x.get('l') != lang]
+    return max(cands, key=lambda x: (difflib.SequenceMatcher(None, _loose(x.get('v')), key).ratio(), x is a), default=a)
+
+
 def alt_lang(d: Data, w):
     """The language in brackets (see alt_word)."""
     x = alt_word(d, w)
@@ -1150,6 +1196,10 @@ def build(d: Data, group: str, R=None):
         }
         if w.get('mark'):
             e['mark'] = w.get('mark')
+        if w.get('cat'):
+            e['cat'] = w.get('cat')          # Eldamo's semantic category (Buck's groups: PW_, BP_, EM_...)
+        if EXPLAINS.search(w.findtext('notes') or ''):
+            e['explained'] = True            # its notes explain why it is so called (ᴱQ. telumbe, "fairy-canopy")
         # see_instead -- what Eldamo suggests instead (its <deprecated l v>); a form of another
         # conception merged into a word can carry it too (ᴹQ. ... inside a Q. word)
         # (as deprecation-index.xq: the word's own <deprecated>, else that of the word its <see> names:
@@ -1181,8 +1231,10 @@ def build(d: Data, group: str, R=None):
         aw = alt_word(d, w)
         if aw is not None:
             e['alt_lang'] = aw.get('l')
-            # that word itself: the form of Tolkien's a neo word is made from (ᴱQ. aiko for ᴺQ.[ᴱQ.] aico)
-            e['alt_source'] = {'form': aw.get('v'), 'id': aw.get('page-id')}
+            # the form of Tolkien's a neo word is made from (ᴱQ. aiko for ᴺQ.[ᴱQ.] aico): the nested word
+            # closest in form (ᴺQ.[ᴱQ.] yaxë: ᴱQ. yaksi, not ᴱQ. mui, which it replaced)
+            base = alt_base(d, w)
+            e['alt_source'] = {'form': base.get('v'), 'id': base.get('page-id')}
         # the Cognates section of Eldamo's page (allReferenceCognates + allWordCognates): words of
         # other languages, a relation of comparison, not of origin (S. Edhelharn ~ Q. Elessar)
         cogs = [o.word(x.get('page-id')) for x in d.cognates(w) if x.get('page-id')]

@@ -112,6 +112,10 @@ def main(src, template, out, standalone=False):
             n['as'] = [src.get('id') or '', src['form']]   # its base: ᴱQ. aiko for ᴺQ.[ᴱQ.] aico
         if e.get('warnings'):
             n['wn'] = [WARN.index(x) for x in e['warnings']]   # Eldamo's ⚠️ and why
+        if e.get('cat'):
+            n['c'] = e['cat'][:2]       # the semantic group (Buck's: PW, BP, EM...): unexpected etymologies
+        if e.get('explained'):
+            n['ex'] = 1                 # Eldamo's notes explain why it is so called
 
     gap_seq = [0]
     in_tree = set()     # nodes some word's tree passes through

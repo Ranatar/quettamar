@@ -201,6 +201,13 @@ a.ext { color: var(--accent); font-size: 12.5px; }
 /* the path between two words */
 .pathbox { margin: 10px 0 4px; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px 8px; background: var(--panel); }
 .pathbox > summary { cursor: pointer; font-weight: 600; font-size: 13px; padding: 2px 0; }
+.ux-out { max-height: 46vh; overflow: auto; margin-top: 6px; }
+.ux-out ul.links { margin: 0; }
+.ux-out li.ux-row { padding: 4px 0; border-top: 1px solid var(--line); }
+.ux-out li.ux-row:first-child { border-top: 0; }
+.ux-out .ux-root { font-size: 12px; color: var(--muted); }
+.ux-grp { font-size: 11px; color: var(--muted); margin-left: 4px; }
+.ux-vs { color: var(--muted); margin: 0 4px; }
 .pathbox[open] > summary { margin-bottom: 8px; }
 .path-ends { display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto; gap: 6px; align-items: center; }
 .path-ends .path-end:first-child { grid-column: 1; grid-row: 1; }
@@ -322,6 +329,19 @@ a.ext { color: var(--accent); font-size: 12.5px; }
         <button class="btn" id="path-clear" type="button" data-i18n="path.clear">Сбросить</button>
       </div>
       <div id="path-out" aria-live="polite"></div>
+    </details>
+
+    <details class="pathbox" id="ux-box">
+      <summary data-i18n="ux.title">Неожиданные этимологии</summary>
+      <label class="par-mode"><span data-i18n="ux.kind">Что показать</span>
+        <select id="ux-kind">
+          <option value="unusual" data-i18n="ux.kind.unusual">производные корня из редко сходящихся смысловых групп</option>
+          <option value="explained" data-i18n="ux.kind.explained">названия, объяснённые в заметках Eldamo</option>
+          <option value="converge" data-i18n="ux.kind.converge">сближения: похожи формой и значением, общего источника нет</option>
+        </select>
+      </label>
+      <p class="hint" id="ux-about"></p>
+      <div id="ux-out" class="ux-out"></div>
     </details>
 
     <section class="card" id="card" aria-live="polite"></section>
@@ -1942,6 +1962,7 @@ function select(i) {
   if (cogs.length) {
     html += `<div class="sec"><h3>${esc(t('card.cognates', { n: cogs.length }))}</h3><ul class="links">${cogs.map(x => `<li>${nodeButton(x)}</li>`).join('')}</ul></div>`;
   }
+  html += uxCard(i);
   const to = outE[i].filter(k => cardEdge(k, G.edges[k][1])).map(k => G.edges[k]).filter(e => relName(e[2]) !== 'instead' && relName(e[2]) !== 'cognates');
   if (to.length) {
     const LIM = 60;
@@ -1972,6 +1993,176 @@ $('card').addEventListener('click', ev => {
   else if (a.dataset.act === 'remove') removeNode(selected);
   else if (a.dataset.act === 'path-a' || a.dataset.act === 'path-b') setPathEnd(a.dataset.act.slice(-1), selected);
   else if (a.dataset.act === 'fold') { collapseDerivatives(selected); select(selected); }
+});
+
+// ---------------------------------------------------------------- unexpected etymologies
+// Three kinds, apart. unusual: the derivatives of a root (along derivations only, no elements or merges)
+// whose semantic group (Eldamo's cat, Buck's groups) seldom meets the groups of its other derivatives
+// under one root -- the mean PMI of the pair of groups over all roots, below zero. explained: those of its
+// derivatives whose notes (n.ex) or gloss ("lit.") say why they are so called. converge: two later words
+// (Q., S.) alike in form and in a word of the gloss that have no common source along links of origin
+// and no link of comparison between them.
+let UX = null;
+const UX_SKIP = new Set(['d', 'm', 'n', 'o']);
+const uxItem = i => { const n = G.nodes[i]; return n.c && n.c !== 'GR' && !UX_SKIP.has(n.x) && !PRIM.has(n.l); };
+const UX_LIT = /\((?:lit|orig)\.\)|literally|so called/i;
+function uxLcs(a, b) {
+  if (!a || !b) return 0;
+  let prev = new Array(b.length + 1).fill(0);
+  for (let x = 1; x <= a.length; x++) {
+    const cur = [0];
+    for (let y = 1; y <= b.length; y++) cur[y] = a[x - 1] === b[y - 1] ? prev[y - 1] + 1 : Math.max(prev[y], cur[y - 1]);
+    prev = cur;
+  }
+  return 2 * prev[b.length] / (a.length + b.length);
+}
+function unexpected() {
+  if (UX) return UX;
+  const DER = G.rels.indexOf('deriv');
+  const byRoot = new Map(), explainedOf = new Map();
+  for (let r = 0; r < N; r++) {
+    if (G.nodes[r].k !== 'root') continue;
+    const seen = new Set([r]), todo = [r], items = [], told = [];
+    while (todo.length) {
+      const v = todo.pop();
+      for (const k of outE[v]) {
+        const e = G.edges[k];
+        if (e[2] !== DER || (e[3] && (e[3].nm || e[3].st)) || seen.has(e[1])) continue;
+        seen.add(e[1]); todo.push(e[1]);
+        if (uxItem(e[1])) items.push(e[1]);
+        const m = G.nodes[e[1]];
+        if (!PRIM.has(m.l) && m.x !== 'd' && m.x !== 'm' && m.x !== 'o' && (m.ex || UX_LIT.test(m.g || ''))) told.push(e[1]);
+      }
+    }
+    if (items.length >= 2) byRoot.set(r, items);
+    if (told.length) explainedOf.set(r, told);
+  }
+  const cnt = new Map(), pair = new Map();
+  for (const items of byRoot.values()) {
+    const gs = [...new Set(items.map(i => G.nodes[i].c))].sort();
+    for (const g of gs) cnt.set(g, (cnt.get(g) || 0) + 1);
+    for (let a = 0; a < gs.length; a++) for (let b = a + 1; b < gs.length; b++) {
+      const key = gs[a] + gs[b]; pair.set(key, (pair.get(key) || 0) + 1);
+    }
+  }
+  const R = byRoot.size;
+  const pmi = (a, b) => {
+    if (a === b) return 1;
+    const key = a < b ? a + b : b + a;
+    return Math.log(Math.max(pair.get(key) || 0, 0.5) / R / ((cnt.get(a) / R) * (cnt.get(b) / R)));
+  };
+  const unusual = new Map(), explained = new Map(), rows = [], exRows = [];
+  for (const [r, items] of byRoot) {
+    if (items.length >= 3 && new Set(items.map(i => G.nodes[i].c)).size >= 2) {
+      const un = [];
+      for (const x of items) {
+        const others = items.filter(y => y !== x);
+        const sc = others.reduce((s, y) => s + pmi(G.nodes[x].c, G.nodes[y].c), 0) / others.length;
+        if (sc < 0) un.push([x, sc]);
+      }
+      un.sort((a, b) => a[1] - b[1]);
+      if (un.length) { unusual.set(r, un.slice(0, 6)); for (const [x, sc] of un.slice(0, 2)) rows.push([sc, r, x]); }
+    }
+  }
+  for (const [r, ex] of explainedOf) { explained.set(r, ex.slice(0, 8)); for (const x of ex) exRows.push([r, x]); }
+  rows.sort((a, b) => a[0] - b[0]);
+  exRows.sort((a, b) => (G.nodes[a[1]].ex ? 0 : 1) - (G.nodes[b[1]].ex ? 0 : 1));
+  // converge: ancestors along strict links of origin
+  const STRICT = new Set(['deriv', 'element', 'combine', 'merged', 'filed', 'rootderiv'].map(r => G.rels.indexOf(r)));
+  const LOOSE = new Set(['cognates', 'cognate', 'see', 'instead'].map(r => G.rels.indexOf(r)));
+  const anc = new Map();
+  const ancestors = i => {
+    if (anc.has(i)) return anc.get(i);
+    const s = new Set([i]), todo = [i];
+    while (todo.length) for (const k of inE[todo.pop()]) {
+      const e = G.edges[k];
+      if (STRICT.has(e[2]) && !(e[3] && e[3].nm) && !s.has(e[0])) { s.add(e[0]); todo.push(e[0]); }
+    }
+    anc.set(i, s); return s;
+  };
+  const hasRoot = i => { for (const y of ancestors(i)) if (G.nodes[y].k === 'root') return true; return false; };
+  const STOP = new Set('the of to in on for with by from as at or and be lit thing one that which make cause made not orig'.split(' '));
+  const late = [];
+  for (let i = 0; i < N; i++) {
+    const n = G.nodes[i];
+    if ((n.l === 'q' || n.l === 's') && n.k === 'word' && !n.x && n.g && hasRoot(i)) late.push(i);
+  }
+  const ff = i => fold(G.nodes[i].f).replace(/[^a-zþðŋ]/g, '');
+  const byW = new Map();
+  for (const i of late) for (const w of new Set((G.nodes[i].g.toLowerCase().match(/[a-z]+/g) || []).filter(w => w.length > 2 && !STOP.has(w)))) {
+    if (!byW.has(w)) byW.set(w, []); byW.get(w).push(i);
+  }
+  const linked = (a, b) => [...inE[a], ...outE[a]].some(k => LOOSE.has(G.edges[k][2]) && (G.edges[k][0] === b || G.edges[k][1] === b));
+  const done = new Set(), conv = [], converge = new Map();
+  for (const ids of byW.values()) {
+    if (ids.length > 60) continue;
+    for (let x = 0; x < ids.length; x++) for (let y = x + 1; y < ids.length; y++) {
+      const a = ids[x], b = ids[y], key = a < b ? a * N + b : b * N + a;
+      if (done.has(key)) continue;
+      done.add(key);
+      const fa = ff(a), fb = ff(b);
+      if (Math.min(fa.length, fb.length) < 3 || fa === fb) continue;
+      const sim = uxLcs(fa, fb);
+      if (sim < 0.75) continue;
+      const A = ancestors(a), B = ancestors(b);
+      if ([...A].some(v => B.has(v)) || linked(a, b)) continue;
+      conv.push([sim, a, b]);
+      for (const [u, v] of [[a, b], [b, a]]) { if (!converge.has(u)) converge.set(u, []); converge.get(u).push(v); }
+    }
+  }
+  conv.sort((p, q) => q[0] - p[0]);
+  const rootsOf = i => [...ancestors(i)].filter(y => G.nodes[y].k === 'root');
+  UX = { unusual, explained, converge, rows, exRows, conv, rootsOf };
+  return UX;
+}
+const uxGroup = i => `<span class="ux-grp">${esc(has('cat.' + G.nodes[i].c) ? t('cat.' + G.nodes[i].c) : G.nodes[i].c)}</span>`;
+function uxCard(i) {
+  const n = G.nodes[i];
+  if (!G.nodes.some(x => x.c)) return '';
+  const U = unexpected();
+  let html = '';
+  if (n.k === 'root' && U.unusual.has(i)) {
+    const xs = U.unusual.get(i).filter(([x]) => passes(x));
+    if (xs.length) html += `<div class="sec"><h3 title="${esc(t('ux.unusual.title'))}">${esc(t('ux.card.unusual'))}</h3><ul class="links">${xs.map(([x]) => `<li>${nodeButton(x)}${uxGroup(x)}</li>`).join('')}</ul></div>`;
+  }
+  if (n.k === 'root' && U.explained.has(i)) {
+    const xs = U.explained.get(i).filter(passes);
+    if (xs.length) html += `<div class="sec"><h3>${esc(t('ux.card.explained'))}</h3><ul class="links">${xs.map(x => `<li>${nodeButton(x)}</li>`).join('')}</ul></div>`;
+  }
+  if (U.converge.has(i)) {
+    const xs = U.converge.get(i).filter(passes);
+    if (xs.length) html += `<div class="sec"><h3 title="${esc(t('ux.converge.title'))}">${esc(t('ux.card.converge'))}</h3><ul class="links">${xs.map(x => `<li>${nodeButton(x)} ${uxRoots(x)}</li>`).join('')}</ul></div>`;
+  }
+  return html;
+}
+function uxRoots(i) {
+  const rs = unexpected().rootsOf(i);
+  const fs = [...new Set(rs.map(shown))];
+  return fs.length ? `<span class="ux-grp">${fs.slice(0, 4).map(esc).join(', ')}${fs.length > 4 ? '…' : ''}</span>` : '';
+}
+function uxList() {
+  const box = $('ux-box');
+  if (!box.open) return;
+  const kind = $('ux-kind').value;
+  $('ux-about').textContent = t('ux.about.' + kind);
+  if (!G.nodes.some(x => x.c)) { $('ux-out').innerHTML = `<p class="more">${esc(t('ux.none'))}</p>`; return; }
+  const U = unexpected(), LIM = 120;
+  let rows = [];
+  if (kind === 'unusual') rows = U.rows.filter(([, r, x]) => passes(r) && passes(x)).slice(0, LIM).map(([, r, x]) =>
+    `<li class="ux-row"><div class="ux-root">${nodeButton(r)}</div>${nodeButton(x)}${uxGroup(x)}</li>`);
+  else if (kind === 'explained') rows = U.exRows.filter(([r, x]) => passes(r) && passes(x)).slice(0, LIM).map(([r, x]) =>
+    `<li class="ux-row"><div class="ux-root">${nodeButton(r)}</div>${nodeButton(x)}</li>`);
+  else rows = U.conv.filter(([, a, b]) => passes(a) && passes(b)).slice(0, LIM).map(([, a, b]) =>
+    `<li class="ux-row">${nodeButton(a)} ${uxRoots(a)}<span class="ux-vs">~</span>${nodeButton(b)} ${uxRoots(b)}</li>`);
+  $('ux-out').innerHTML = rows.length ? `<ul class="links">${rows.join('')}</ul>` : `<p class="more">${esc(t('ux.empty'))}</p>`;
+}
+$('ux-box').addEventListener('toggle', uxList);
+$('ux-kind').addEventListener('change', uxList);
+$('ux-out').addEventListener('click', ev => {
+  const b = ev.target.closest('[data-node]');
+  if (!b) return;
+  const i = +b.dataset.node;
+  if (visible.has(i)) select(i); else focus(i);
 });
 
 // ---------------------------------------------------------------- search
@@ -2729,6 +2920,7 @@ function refilter() {
   if (selected >= 0) select(selected);
   if (ovBuilt) buildOverview();
   if (!$('results').hidden) search();
+  uxList();
 }
 $('legend-langs').addEventListener('change', ev => {
   const c = ev.target;

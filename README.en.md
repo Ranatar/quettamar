@@ -336,7 +336,7 @@ the “form of another conception” mark, the card names neither their merge no
 they stand on their own. The marker ᴺQ.[ᴱQ.] belongs to the neologism and is hidden with it. The choice is remembered
 in the browser.
 
-**Unexpected etymologies** (a third view beside the graph and the origins map, address `#unexpected`) — a list of 839 entries picked by hand, in
+**Unexpected etymologies** (a third view beside the graph and the origins map, address `#unexpected`) — a list of 1050 entries picked by hand, in
 `data/unexpected.json`; `make_graph.py` embeds it in the graph. Six sections: *shifts of meaning* — a root and
 derivatives far from it (√LAM “inarticulate sound” → Q. laman “animal”; √TOL “stick up” → Q. tollë “island”),
 *meaning across conceptions* — one form in an Eldamo nest whose meaning changed unexpectedly (ᴱQ. liante “tendril,
@@ -350,7 +350,7 @@ an entry shows while one of its words (a root, for an entry of roots only) passe
 the browser. There is also a text search and an order: by section, conception, language or alphabetically. A click on
 a word opens it on the graph, switching on in the side panel its language and kind of words if they were off. The list comes from a full pass over candidates (derivatives
 whose gloss shares nothing with that of the root and of the derivatives close to it; glosses with “(lit.)” and
-“(orig.)”; pairs of alike words without a common source), checked against Eldamo's notes, and from reading through 2373 Eldamo notes that explain an origin (because, so called, literally, originally, connected to…), and of compounds whose gloss shares nothing or little with their elements' (a literal picture: ᴱQ. Ungoliante, “cloud-spider”). Derivatives of roots, Eldamo nests, compounds and near-homophones were gone through twice: first with no word shared by the glosses, then with a partial overlap (at most a third of the words shared) where the rest is unexpected.
+“(orig.)”; pairs of alike words without a common source), checked against Eldamo's notes, and from reading through 2373 Eldamo notes that explain an origin (because, so called, literally, originally, connected to…), and of compounds whose gloss shares nothing or little with their elements' (a literal picture: ᴱQ. Ungoliante, “cloud-spider”). Derivatives of roots, Eldamo nests, compounds and near-homophones were gone through twice: first with no word shared by the glosses, then with a partial overlap (at most a third of the words shared) where the rest is unexpected; all the agents passed over (the notes too) was looked through once more.
 
 **Path between words** (a panel under the search; the ends are picked in the fields or with “path from here” / “path
 to here” in a card; address `#path-<A>-<B>-<kind>-<crossings>`). Three kinds:

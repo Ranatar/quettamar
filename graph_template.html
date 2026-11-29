@@ -2039,10 +2039,12 @@ $('card').addEventListener('click', ev => {
 // A list picked by hand (data/unexpected.json, embedded as G.unexpected): shifts of meaning (a root and
 // derivatives far from it), names that are pictures (their literal sense), convergences (words alike in
 // form and meaning from different roots), near-homophones of contrasting meaning and links worth checking. Each entry: kind, page ids, a note in
-// both languages. An entry shows while one of its words (not its roots) passes the filters.
+// both languages. An entry shows while one of its words (not its roots, unless it has only roots) passes the filters.
 const UX = (G.unexpected && G.unexpected.entries || []).map(e => ({ kind: e.kind, nodes: e.ids.filter(x => indexOf.has(x)).map(x => indexOf.get(x)), ru: e.ru, en: e.en }))
   .filter(e => e.nodes.length);
-const uxShown = e => e.nodes.some(i => G.nodes[i].k !== 'root' && passes(i));
+// the words an entry is filed under: its words that are not roots, or its roots when it has only roots
+const uxHeads = e => { const ws = e.nodes.filter(i => G.nodes[i].k !== 'root'); return ws.length ? ws : e.nodes; };
+const uxShown = e => uxHeads(e).some(passes);
 const uxNeo = e => e.nodes.some(i => NEO.has(G.nodes[i].l));
 function uxRow(e, tag) {
   const parts = e.nodes.map(nodeButton).join('<span class="ux-sep"> · </span>');
@@ -2057,9 +2059,9 @@ function uxCard(i) {
 const UX_KINDS = ['shift', 'drift', 'named', 'converge', 'homophone', 'check'];
 const UX_CONCS = [2, 1, 0, 3];
 // the word an entry is filed under: its first word that is not a root, of the chosen conception if one is chosen
-const uxWord = e => { const c = $('ux-conc').value; const ws = e.nodes.filter(i => G.nodes[i].k !== 'root');
-  return (c !== '' ? ws.find(i => eraOf(G.nodes[i].l) === +c) : undefined) ?? ws[0] ?? e.nodes[0]; };
-const uxConcs = e => new Set(e.nodes.filter(i => G.nodes[i].k !== 'root').map(i => eraOf(G.nodes[i].l)));
+const uxWord = e => { const c = $('ux-conc').value; const ws = uxHeads(e);
+  return (c !== '' ? ws.find(i => eraOf(G.nodes[i].l) === +c) : undefined) ?? ws[0]; };
+const uxConcs = e => new Set(uxHeads(e).map(i => eraOf(G.nodes[i].l)));
 function uxRender() {
   if (mode !== 'ux') return;
   const kind = $('ux-kind').value, conc = $('ux-conc').value, order = $('ux-order').value;

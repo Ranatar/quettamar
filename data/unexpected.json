@@ -8900,6 +8900,15 @@
    "en": "S. dîr “difficult” (✶dērā from √DER) clashes with dîr “man” but differs in origin and mutation: “man” goes back to nd-, “difficult” to d-; i nîr dhîr is “the difficult man” (PE17/154)."
   },
   {
+   "kind": "converge",
+   "ids": [
+    "1834861941",
+    "744600383"
+   ],
+   "ru": "Время течёт и на слух: ᴱQ. lúta- «о проходящем времени» от ᴱ√LUHU почти совпадает с lutu- «течь, плыть» от ᴱ√LUTU.",
+   "en": "Time flows even to the ear: ᴱQ. lúta- ‘to have time pass’ from ᴱ√LUHU almost matches lutu- ‘to flow, float, sail’ from ᴱ√LUTU."
+  },
+  {
    "kind": "homophone",
    "ids": [
     "88706815",
@@ -9933,6 +9942,42 @@
    ],
    "ru": "Судить и казаться — почти один корень: √NAM «судить» и √NEM «казаться, представляться».",
    "en": "Judging and seeming are almost one root: √NAM “judge” and √NEM “seem, appear”."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3366026929",
+    "919056721"
+   ],
+   "ru": "Бог и машина почти одно слово, как в deus ex machina: ᴱQ. Enu «Бог Всемогущий, Всемогущий Творец» от ᴱ√ENU и enya «устройство (уловка), машина, механизм» от ᴱ√ENE¹.",
+   "en": "God and machine are almost one word, as in deus ex machina: ᴱQ. Enu ‘God Almighty, Almighty Creator’ from ᴱ√ENU and enya ‘device (method, trick), machine, engine’ from ᴱ√ENE¹."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3280071433",
+    "915947711"
+   ],
+   "ru": "Война и обладание почти одно слово: G. goth «война, распря» от ᴱ√GOÞO/KOSO и gôtha- «обладать, иметь, держать» от ᴱ√YAYA.",
+   "en": "War and possession are almost one word: G. goth ‘war, strife’ from ᴱ√GOÞO/KOSO and gôtha- ‘to possess, have, hold’ from ᴱ√YAYA."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "2506117305",
+    "1532702043"
+   ],
+   "ru": "Кривое и правящее звучат почти одинаково: Q. cúna «согнутый, кривой» от √KU(H)/KU(Ʒ)/KUB² и cunya- «править» от √KON/KUN(DU)/KUNDU.",
+   "en": "The crooked and the ruling sound almost alike: Q. cúna ‘bent, curved’ from √KU(H)/KU(Ʒ)/KUB² and cunya- ‘to rule’ from √KON/KUN(DU)/KUNDU."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3294375263",
+    "742218303"
+   ],
+   "ru": "«Сегодня» и река разнятся лишь долготой гласной, как будто в напоминание о реке, в которую нельзя войти дважды: S. sír «*этот день, сегодня» от √HYA/KI/SI и sîr «река, поток» от √SIR/SIÐI/SIŘI.",
+   "en": "‘Today’ and the river differ only in vowel length, as if recalling the river one cannot step into twice: S. sír ‘*this day, today’ from √HYA/KI/SI and sîr ‘river, stream’ from √SIR/SIÐI/SIŘI."
   },
   {
    "kind": "check",

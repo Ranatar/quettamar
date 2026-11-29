@@ -2279,6 +2279,53 @@
    "en": "ᴺQ. yosta “content, (lit.) something contained, enclosed”: from √YOD “fence, enclose”, the fence gives its name to what lies within."
   },
   {
+   "kind": "shift",
+   "ids": [
+    "2218388755",
+    "660115895"
+   ],
+   "ru": "Q. canwa «лицо» (kanwarya «его лицо» в черновике «Фразы об обоеруких») Патрик Винн предложил выводить из √KAT «форма, облик», по образцу латинского faciēs, тоже исходно значившего «облик» (VT49/6, 21).",
+   "en": "Q. canwa “face” (kanwarya “his face” in a draft of the Ambidexters Sentence) was derived by Patrick Wynne from √KAT “shape”, on the pattern of Latin faciēs, which also first meant “shape” (VT49/6, 21)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2381740323",
+    "42748923"
+   ],
+   "ru": "Сова в раннем квенья, hô, названа от корня ᴱ√HO «кричать, вопить» — птица, которую узнают по ночному крику (QL/40).",
+   "en": "The owl of Early Qenya, hô, is named from the root ᴱ√HO “shout, scream” — the bird known by its cry in the night (QL/40)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "693843001",
+    "3489400895",
+    "744097953"
+   ],
+   "ru": "Жемчуг — от «молоть»: гномское brithla «жемчужина» соответствует ᴱQ. marilla и выводится из раннего корня ᴱ√MṚÐṚ «молоть, растирать» (GL/24; QL/63); позднее его, видимо, сменило brith «гравий».",
+   "en": "The pearl from “grind”: Gnomish brithla “pearl” is the equivalent of ᴱQ. marilla, derived from the early root ᴱ√MṚÐṚ “grind” (GL/24; QL/63); later it seems to have been replaced by brith “gravel”."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2825888791",
+    "2091514811"
+   ],
+   "ru": "ᴺS. lúda- — «проходить (о времени)», а затем «совершаться, случаться»: от корня ᴹ√LU «время» мысль идёт от течения времени к тому, что в нём происходит.",
+   "en": "ᴺS. lúda- “to pass (of time)” and then “to come to pass, occur, happen”: from ᴹ√LU “time” the sense moves from the passing of time to what comes to pass in it."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3229840027",
+    "4099895445",
+    "633702661"
+   ],
+   "ru": "Q. linda — «благозвучный, мелодичный», но также «мягкий, нежный, лёгкий»: от √LIN² «петь» через ✶lindā «сладкозвучный» звучание переходит в лёгкость и мягкость вообще.",
+   "en": "Q. linda “beautiful (of sound), melodious”, but also “soft, gentle, light”: from √LIN² “sing” via ✶lindā “sweet sounding”, a quality of sound widens into softness and lightness in general."
+  },
+  {
    "kind": "drift",
    "ids": [
     "270459911",
@@ -3853,6 +3900,16 @@
    "en": "From craft to muddle: early ᴱ√KANGA and ᴱ√KAŊA mean “weave, twine”, while the Neo-Eldarin √KANGA means “tangle”, so weaving turned into a snarl."
   },
   {
+   "kind": "drift",
+   "ids": [
+    "2886353991",
+    "1649581733",
+    "667014213"
+   ],
+   "ru": "Родительный предлог превратился в направительный: G. a и N. a(n) «(принадлежащий) чему-л., из» в ранних концепциях — и S. an «к, для» в поздней.",
+   "en": "A genitive preposition became a directional one: G. a and N. a(n) “of” in the earlier conceptions, and S. an “to, for” in the late one."
+  },
+  {
    "kind": "named",
    "ids": [
     "1223050479",
@@ -4768,10 +4825,12 @@
    "ids": [
     "2934163905",
     "1714601705",
-    "2738177801"
+    "2738177801",
+    "2415876711",
+    "2288213181"
    ],
-   "ru": "Мак по-гномски hum(i)los — по-видимому, hûm «сон» + lôs «цветок», «цветок сна»; квэнийское fumella Толкин описывал как «красный мак, что рос толпами в садах Лориэна» (GL/49; PE15/14).",
-   "en": "The poppy in Gnomish is hum(i)los, apparently hûm “sleep” + lôs “flower”, a “sleep-flower”; its Qenya cognate fumella Tolkien described as “the red poppy that grew in hosts in Lorien’s gardens” (GL/49; PE15/14)."
+   "ru": "Мак в ранних языках — «цветок сна»: гномское hum(i)los — по-видимому, hûm «сон» + lôs «цветок», ранний квенийский fumella — от fúme «(глубокий) сон»; так звались красные маки, росшие во множестве в садах Лориэна (GL/49; QL/39; PE15/14).",
+   "en": "The poppy of the early languages is the “flower of sleep”: Gnomish hum(i)los, apparently hûm “sleep” + lôs “flower”, and Early Qenya fumella, from fúme “(deep) sleep”: the red poppy that grew in hosts in Lórien’s gardens (GL/49; QL/39; PE15/14)."
   },
   {
    "kind": "named",
@@ -7980,6 +8039,55 @@
    "en": "Sindarin ýneg “twelve” is from ✶yūnekē, “twelve = two sixes” (VT47/41; VT48/6)."
   },
   {
+   "kind": "named",
+   "ids": [
+    "89929341",
+    "2396615049",
+    "1230532329"
+   ],
+   "ru": "Имя дракона Ancalagon значит «кусачая буря» — «челюсть-ураган»: anc «челюсть, ряд зубов» + alagos «буря».",
+   "en": "The dragon’s name Ancalagon means ‘Biting-Storm’, a ‘jaw-gale’: anc ‘jaw, row of teeth’ + alagos ‘storm of wind’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1928292827",
+    "1387000543",
+    "1493600633"
+   ],
+   "ru": "Малиновка — «рыжая грудь»: russambos = russa «рыжий» + ambos «грудь».",
+   "en": "The robin is a ‘red-haired breast’: russambos = russa ‘red-haired’ + ambos ‘breast’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1051868245",
+    "670684409",
+    "1729612063"
+   ],
+   "ru": "Ранний квенийский aryúlima «равный, равноценный» (родственный гномскому argulthion) построен на yulu- «нести»: равное — то, что «можно нести рядом», «рядом-носимое» (GL/20, 38).",
+   "en": "Early Qenya aryúlima “equal, equivalent” (cognate of Gnomish argulthion) is built on yulu- “carry”: the equal is what “can be borne beside”, “beside-bear-able” (GL/20, 38)."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3628581097",
+    "1116063649"
+   ],
+   "ru": "Гномское goloth «лес» — из ᴱ✶ŋgua-aloþ-, по-видимому ✶ŋu̯a «вместе» и производное ᴱ√ALA² «простираться», основы «древесных» слов, то есть изначально «вместе раскинувшиеся» (GL/41).",
+   "en": "Gnomish goloth “forest” is from ᴱ✶ŋgua-aloþ-, apparently ✶ŋu̯a “together” plus an elaboration of ᴱ√ALA² “spread”, the basis of “tree” words, so originally “together spreading” (GL/41)."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3645783233",
+    "1431869793",
+    "3250945375"
+   ],
+   "ru": "S. estolad «стоянка, лагерь» (имя края, где осели беоринги) похоже на отглагольное имя от *estola- «становиться лагерем»: √ET «наружу» + √TOL «торчать вверх», то есть установка шатров; Страк оговаривает, что это догадка.",
+   "en": "S. estolad “encampment” (the region where the Bëorians settled) resembles the verbal noun of *estola- “to encamp”: √ET “out” + √TOL “stick up”, referring to the erection of tents; Strack notes this is speculative."
+  },
+  {
    "kind": "converge",
    "ids": [
     "3445738619",
@@ -8744,6 +8852,52 @@
    ],
    "ru": "Maetha- поздних заметок — «обращаться с чем-то, управляться» от √MAH «рука», а в Этимологиях то же слово значило «сражаться» от ᴹ√MAK «меч»; Пол Стрэк сливает оба значения (Ety/MAK; VT47/6).",
    "en": "Late maetha- is “handle, wield, manage” from √MAH “hand”, but in The Etymologies the same form meant “to fight” under ᴹ√MAK “sword”; Paul Strack blends the two senses (Ety/MAK; VT47/6)."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "3544385121",
+    "1915354207"
+   ],
+   "ru": "Красота рукотворного дважды названа созвучно и от разных корней: Q. mairëa «прекрасный (о вещах, созданных искусством)» от √MAY и mirya «прекрасный (только о произведениях искусства)» от √MIR.",
+   "en": "The beauty of things made is named twice, alike in sound and from different roots: Q. mairëa ‘beautiful (of things made by art)’ from √MAY and mirya ‘beautiful (of works of art only)’ from √MIR."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "2872739089",
+    "4021156137"
+   ],
+   "ru": "Смерть названа созвучно от двух разных корней: ᴺQ. qualmëa «смертоносный, смертный» от √KWAL и quelmë «гибель, конец, смерть» от √KWEL.",
+   "en": "Death is named alike from two different roots: ᴺQ. qualmëa ‘deadly, deathly’ from √KWAL and quelmë ‘ruin, utter end, perdition, death’ from √KWEL."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "2910622609",
+    "619862727"
+   ],
+   "ru": "Течение времени названо созвучно от разных корней: G. laith «время, ход времени; (собственно) протекание» от ᴱ√LIÞI и lûtha- «проходить (о времени); случаться» от ᴱ√LUHU.",
+   "en": "The passing of time is named alike from different roots: G. laith ‘time, the course of time; (properly) lapse’ from ᴱ√LIÞI and lûtha- ‘to pass (of time); to come to pass’ from ᴱ√LUHU."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "1134987525",
+    "2667204883"
+   ],
+   "ru": "Оставаться и обитать сошлись в созвучии от разных корней: N. dartha- «ждать, оставаться, длиться» от √DAR и dortha- «жить, пребывать» от √NDOR/ÐORO.",
+   "en": "To stay and to dwell converge from different roots: N. dartha- ‘to wait, stay, remain, endure’ from √DAR and dortha- ‘to dwell, stay’ from √NDOR/ÐORO."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "2853268099",
+    "2887018335",
+    "1438395967"
+   ],
+   "ru": "S. dîr «трудный» (✶dērā от √DER) совпало по форме с dîr «мужчина», но различается происхождением и мутациями: «мужчина» восходит к nd-, «трудный» — к d-; i nîr dhîr — «трудный человек» (PE17/154).",
+   "en": "S. dîr “difficult” (✶dērā from √DER) clashes with dîr “man” but differs in origin and mutation: “man” goes back to nd-, “difficult” to d-; i nîr dhîr is “the difficult man” (PE17/154)."
   },
   {
    "kind": "homophone",
@@ -9725,6 +9879,60 @@
    ],
    "ru": "Сердце и половина звучат одинаково: ᴱ√LEFE «сердце» и ᴱ√LEFE «половина».",
    "en": "Heart and half sound exactly alike: ᴱ√LEFE “heart” and ᴱ√LEFE “half”."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "2657320935",
+    "1158794081"
+   ],
+   "ru": "Народ и бег сходятся в английском слове race: Q. nórë «земля, страна; †народ, племя» от √NŌ/NDOR и norië «бег» от √NOR.",
+   "en": "A race of people and a race of runners meet in one sound: Q. nórë ‘land, country; †people, race, tribe’ from √NŌ/NDOR and norië ‘race, running’ from √NOR."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "963306847",
+    "2804093811"
+   ],
+   "ru": "Что «под рукой», то почти созвучно правой руке: Q. férima «готовый, (быстро) доступный» от √PHER и forma «правая [сторона]» от √PHOR.",
+   "en": "What is ‘ready to hand’ sounds almost like the right hand: Q. férima ‘ready to hand, (quickly) available’ from √PHER and forma ‘right-hand [side]’ from √PHOR."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3905168877",
+    "125580269"
+   ],
+   "ru": "Свет и лёгкость сходятся в английском light: ᴺS. celia- «освещать, озарять» от √KAL и colui «лёгкий (для ноши), нетяжёлый» от √KOL.",
+   "en": "Two kinds of light sound almost alike: ᴺS. celia- ‘to illuminate, light up’ from √KAL and colui ‘light (to carry), not heavy’ from √KOL."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3430491871",
+    "3241596991"
+   ],
+   "ru": "Прекрасное лицо и глагол «быть обращённым лицом» звучат почти одинаково: G. gwanthi «красота; прекрасное лицо» от ᴱ√WANA и gwintha- «быть обращённым к» от ᴱ√DYĒ¹.",
+   "en": "A fair face and the verb ‘to face’ sound almost alike: G. gwanthi ‘fairness, beauty; a fair face’ from ᴱ√VANA/WANA and gwintha- ‘to face’ from ᴱ√DYĒ¹."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "2213590697",
+    "3584371159"
+   ],
+   "ru": "Умереть своей смертью и дойти до конца звучат почти одинаково: ᴹ√PHIR «умереть естественной смертью» и ᴹ√PHAR «достигать, пройти весь путь, хватать».",
+   "en": "Dying a natural death and going all the way sound almost alike: ᴹ√PHIR “die of natural causes” and ᴹ√PHAR “reach, go all the way, suffice”."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3468403223",
+    "1733254515"
+   ],
+   "ru": "Судить и казаться — почти один корень: √NAM «судить» и √NEM «казаться, представляться».",
+   "en": "Judging and seeming are almost one root: √NAM “judge” and √NEM “seem, appear”."
   },
   {
    "kind": "check",

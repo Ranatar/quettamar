@@ -2450,6 +2450,257 @@
    "en": "A spider became gloom and a spider again: early ᴱ√GUŊU is “*spider”, ᴹ√UÑG “*gloom”, late √UÑG “spider”."
   },
   {
+   "kind": "drift",
+   "ids": [
+    "908735179",
+    "218341765"
+   ],
+   "ru": "Из ярости в быстроту: N. bregol «неистовый, внезапный, *свирепый» в «Этимологиях» становится S. bregol «быстрый, внезапный» в поздней концепции.",
+   "en": "From fury to speed: N. bregol “violent, sudden, *fierce” in the Etymologies becomes S. bregol “quick, sudden” in the late conception."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1631820519",
+    "3235629885"
+   ],
+   "ru": "Лебедь уступает место альбатросу: G. alfuil(in) «лебедь» в ранней концепции превращается в ᴱN. alfuilin «большая белая морская птица, альбатрос», а «лебедь» остаётся лишь устаревшим значением.",
+   "en": "The swan gives way to the albatross: G. alfuil(in) “swan” in the early conception turns into ᴱN. alfuilin “large white sea-bird, albatross”, with “swan” kept only as an archaic sense."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2977331131",
+    "3205438299"
+   ],
+   "ru": "Остриё становится скалой: G. esc «острый кончик, острый край» в ранней концепции оборачивается ᴱN. esg «острая скала, торчащая из воды».",
+   "en": "A point becomes a rock: G. esc “sharp point, sharp edge” in the early conception turns into ᴱN. esg “sharp upstanding rock in water”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3703747121",
+    "3914447759",
+    "3583944535"
+   ],
+   "ru": "Эльф берега и эльф звёзд: ранее ᴱQ. Elda — «эльф; береговая фея», в «Этимологиях» ᴹQ. Elda — просто «эльф», а в поздней концепции Q. Elda — «эльф, (букв.) один из Звёздного народа».",
+   "en": "Elf of the beach and elf of the stars: early ᴱQ. Elda is “Elf; beach-fay”, ᴹQ. Elda in the Etymologies is simply “Elf”, and late Q. Elda is “Elf, (lit.) one of the Star-folk”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "4293525453",
+    "2981298747"
+   ],
+   "ru": "Сияние становится призраком: ᴹQ. faire «сияние» в «Этимологиях» в поздней концепции превращается в Q. fairë «бесплотный дух, призрак», а «сияние» уходит в устаревшее значение.",
+   "en": "Radiance becomes a phantom: ᴹQ. faire “radiance” in the Etymologies turns in the late conception into Q. fairë “(disembodied) spirit, phantom”, with “radiance” left as an archaic sense."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2459428965",
+    "3073916791",
+    "1526784729"
+   ],
+   "ru": "Облако, небо и снова облако: ранее ᴱQ. fanya — «облако», в «Этимологиях» ᴹQ. fanya — «небо; белый», а в поздней концепции Q. fanya — опять «(белое) облако, белое и сияющее».",
+   "en": "Cloud, sky and cloud again: early ᴱQ. fanya is “cloud”, ᴹQ. fanya in the Etymologies is “sky; white”, and late Q. fanya is once more “(white) cloud, white and shining [thing]”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "250225841",
+    "223790599"
+   ],
+   "ru": "Магия становится наукой: ᴹQ. ingole «глубокое знание, магия» в «Этимологиях» превращается в поздней концепции в Q. ingolë «знание, наука, философия».",
+   "en": "Magic becomes science: ᴹQ. ingole “deep lore, magic” in the Etymologies turns in the late conception into Q. ingolë “lore, science, philosophy”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3119779921",
+    "3850452647"
+   ],
+   "ru": "Напиток переходит от фей к Валар: ранее ᴱQ. limpe — «напиток фей, эльфийское вино», а в «Этимологиях» ᴹQ. limpë — «вино, напиток Валар».",
+   "en": "The drink passes from the fairies to the Valar: early ᴱQ. limpe is “drink of the fairies, elfwine”, while ᴹQ. limpë in the Etymologies is “wine, drink of the Valar”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2559352927",
+    "3291161231"
+   ],
+   "ru": "И обратный ход: ранее ᴱQ. miruvóre — «нектар, напиток Валар, сладкий напиток», а в поздней концепции Q. miruvórë — «мёд, нектар, особое вино или настойка, напиток эльфов».",
+   "en": "And the reverse move: early ᴱQ. miruvóre is “nectar, drink of the Valar, sweet drink”, while late Q. miruvórë is “mead, nectar, special wine or cordial, drink of the Elves”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1319390463",
+    "1964807933"
+   ],
+   "ru": "То же у синдарского слова: N. bár «дом; земля» в «Этимологиях» в поздней концепции становится S. bâr «дом, жилище», без земли.",
+   "en": "The same with the Sindarin word: N. bár “home; earth” in the Etymologies becomes late S. bâr “house, dwelling, home”, without the earth."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "722049287",
+    "3054660325",
+    "3694760767"
+   ],
+   "ru": "Мощь уступает добру: ранее ᴱQ. mára — «могучий, сильный, доблестный; хороший, превосходный», в «Этимологиях» ᴹQ. mára — «хороший (о вещах), полезный, годный», а в поздней концепции Q. mára — «хороший, надлежащий».",
+   "en": "Might yields to goodness: early ᴱQ. mára is “mighty, power[ful], doughty; good, excellent, useful”, ᴹQ. mára in the Etymologies is “good (of things), useful, fit”, and late Q. mára is “good, proper”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2657479959",
+    "3234085465"
+   ],
+   "ru": "Из «тому назад» в «да»: ᴹQ. né «тому назад» в «Этимологиях» в поздней концепции становится Q. né «тому назад, позади; да (так было)».",
+   "en": "From “ago” to “yes”: ᴹQ. né “ago” in the Etymologies becomes late Q. né “ago, behind (earlier time); yes (it was so)”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2303931167",
+    "2924675103",
+    "2353256327"
+   ],
+   "ru": "Книга из коры: ранее ᴱQ. parma — «кожа, кора; пергамент; книга», в «Этимологиях» ᴹQ. parma — уже просто «книга», а в поздней концепции Q. parma — «книга, сочинение, письменный документ».",
+   "en": "A book made of bark: early ᴱQ. parma is “skin, bark; parchment; book”, ᴹQ. parma in the Etymologies is simply “book”, and late Q. parma is “book, writing, composition, written document”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "833099149",
+    "3140790847"
+   ],
+   "ru": "Пещера становится залом: ᴹQ. rondo «крыша; пещера» в «Этимологиях» в поздней концепции превращается в Q. rondo «сводчатая или арочная крыша, сводчатый зал».",
+   "en": "A cave becomes a hall: ᴹQ. rondo “roof; cave, cavern” in the Etymologies turns in the late conception into Q. rondo “vaulted or arched roof, vaulted hall”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3147670915",
+    "692699735"
+   ],
+   "ru": "Роса становится пеной: ᴹQ. rosse «мелкий дождь, роса» в «Этимологиях» в поздней концепции оборачивается Q. rossë «дождь; пена».",
+   "en": "Dew becomes foam: ᴹQ. rosse “fine rain, dew” in the Etymologies turns in the late conception into Q. rossë “rain; foam”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2809352959",
+    "409870819"
+   ],
+   "ru": "Серебро становится кристаллом: ᴹQ. silma «серебро, сияющий белым» в «Этимологиях» в поздней концепции превращается в Q. silma «кристалл (белый)».",
+   "en": "Silver becomes crystal: ᴹQ. silma “silver, shining white” in the Etymologies turns in the late conception into Q. silma “crystal (white)”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3177899281",
+    "625228551"
+   ],
+   "ru": "Тот же сдвиг в синдарине: N. silef «серебро, сияющий белым» в «Этимологиях» становится S. silef «кристалл (белый)» в поздней концепции.",
+   "en": "The same shift in Sindarin: N. silef “silver, shining white” in the Etymologies becomes S. silef “crystal (white)” in the late conception."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2622831779",
+    "2143028627",
+    "1923205941"
+   ],
+   "ru": "Город на холме сжимается до дозорной башни: ранее ᴱQ. tirion — «(великая или могучая) башня; город на холме», в «Этимологиях» ᴹQ. tirion — «дозорная башня, башня», а в поздней концепции Q. tirion — только «дозорная башня».",
+   "en": "A city on a hill shrinks to a watch-tower: early ᴱQ. tirion is “(great or mighty) tower; city on a hill”, ᴹQ. tirion in the Etymologies is “watch-tower, tower”, and late Q. tirion is only “watch-tower”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3731599749",
+    "3144942559"
+   ],
+   "ru": "Год длиной в полтора века: ᴹQ. yén «год» в «Этимологиях» в поздней концепции становится Q. yén «долгий эльфийский год (144 солнечных года)».",
+   "en": "A year a century and a half long: ᴹQ. yén “year” in the Etymologies becomes late Q. yén “Elvish long year (144 solar years)”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1594107359",
+    "3361285405"
+   ],
+   "ru": "Рудная жила становится руслом: N. rant «рудная жила, жила» в «Этимологиях» в поздней концепции превращается в S. rant «течение, водный канал; жила».",
+   "en": "A lode becomes a riverbed: N. rant “lode, vein” in the Etymologies turns in the late conception into S. rant “course, water-channel; lode”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "4113302611",
+    "1202836337"
+   ],
+   "ru": "Звезда как восклицание: в «Этимологиях» корень ᴹ√EL значит «звезда, звёздное небо», а в поздней концепции √EL — «вот, узри!; звезда».",
+   "en": "A star as an exclamation: in the Etymologies the root ᴹ√EL means “star, starry sky”, while late √EL is “lo, behold; star”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3500494921",
+    "1769475899"
+   ],
+   "ru": "Зелень становится красотой: в «Этимологиях» корень ᴹ√GWEN — «*свежий, зелёный», а в поздней концепции √GWEN — «прекрасный, красивый; (изначально) свежий, безупречный».",
+   "en": "Greenness becomes beauty: in the Etymologies the root ᴹ√GWEN is “*fresh, green”, while late √GWEN is “fair, beautiful; (probably originally) fresh, fair, unblemished”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3644285285",
+    "1975727905",
+    "4215286223"
+   ],
+   "ru": "Вкус становится выбором: ранний корень ᴱ√TYAVA значил «смаковать, пробовать на вкус», поздний √KYAB — «вкус», а итоговый √KYAW — «пробовать, отбирать, выбирать».",
+   "en": "Taste becomes choice: the early root ᴱ√TYAVA meant “to savour, taste”, the late √KYAB “taste”, and the final √KYAW “taste, select, choose”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "780907869",
+    "2814326125",
+    "1868394071"
+   ],
+   "ru": "Святой дух между двумя «добрыми»: ранний корень ᴱ√MANA значил «*добрый (нравственно)», в «Этимологиях» ᴹ√MAN — «святой дух», а в поздней концепции √MAN — снова «добрый (нравственно), благословенный, святой, свободный от зла».",
+   "en": "A holy spirit between two “goods”: the early root ᴱ√MANA meant “*good (moral)”, ᴹ√MAN in the Etymologies is “holy spirit”, and late √MAN is again “good (morally), blessed, holy, unmarred, free from evil”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3922502849",
+    "1088298769",
+    "721831795"
+   ],
+   "ru": "Жить — значит решать: ранний корень ᴱ√MBARA — «обитать, жить», в «Этимологиях» ᴹ√MBAR — «обитать, населять», а в поздней концепции √MBAR — «селиться, обитать; утверждать, определять, принимать решение».",
+   "en": "To dwell is to decide: the early root ᴱ√MBARA is “dwell, live”, ᴹ√MBAR in the Etymologies is “dwell, inhabit”, and late √MBAR is “settle, dwell; establish, fix, decide, determine, make a decision”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "110130219",
+    "3184130133"
+   ],
+   "ru": "Вой становится обманом: в «Этимологиях» корень ᴹ√ÑGAW — «выть», а в поздней концепции √ÑGAW — «выть; искажать, уродовать, маскировать».",
+   "en": "Howling becomes deceit: in the Etymologies the root ᴹ√ÑGAW is “howl”, while late √ÑGAW is “howl; falsify, deform, disguise”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1918297081",
+    "2231699231"
+   ],
+   "ru": "Раздумье становится угрозой: в «Этимологиях» корень ᴹ√UB — «обдумывать, иметь в виду», а в поздней концепции √UB — «иметь в виду, обдумывать; нависать, быть неминуемым, приближаться».",
+   "en": "Pondering becomes impending: in the Etymologies the root ᴹ√UB is “ponder, have in mind”, while late √UB is “have in mind, consider, ponder; impend, be imminent, approach, draw near”."
+  },
+  {
    "kind": "named",
    "ids": [
     "1223050479",
@@ -4602,6 +4853,817 @@
    "en": "Twilight is ‘sparkle-dusk’: tinnu = TIN ‘sparkle, spark’ + dû ‘night, dimness’."
   },
   {
+   "kind": "named",
+   "ids": [
+    "1448379769",
+    "160049701",
+    "1215477393"
+   ],
+   "ru": "Гагара по-квенийски — «певица озера»: ailindo = ailin «большое озеро» + lindo «певец, певчая птица».",
+   "en": "The loon is the ‘lake-singer’: ailindo = ailin ‘large lake’ + lindo ‘singer, singing bird’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "119626257",
+    "146778379",
+    "2033537777"
+   ],
+   "ru": "Ласка, хорёк и горностай названы «длинной крысой»: andanyarro = anda «длинный» + nyarro «крыса».",
+   "en": "The weasel, ferret or stoat is a ‘long rat’: andanyarro = anda ‘long’ + nyarro ‘rat’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2174566107",
+    "4290710469",
+    "3910325795"
+   ],
+   "ru": "Помидор — «яблоко Амана», плод Благословенного края: amanorva = Aman «Благословенное царство» + orva «яблоко».",
+   "en": "The tomato is the ‘apple of Aman’, fruit of the Blessed Realm: amanorva = Aman ‘Blessed Realm’ + orva ‘apple’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "4027903239",
+    "3914937863",
+    "67209083"
+   ],
+   "ru": "Возраст человека — «счёт дней», будто зарубки на бирке: árasar = ára «день» + sár «зарубка, метка, счёт».",
+   "en": "A person’s age is a ‘day-tally’, as if notched on a stick: árasar = ára ‘day’ + sár ‘incised mark, notch, tally’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "781631749",
+    "3521740537",
+    "1388922597"
+   ],
+   "ru": "Одуванчик — «око дня»: aurehen = aurë «день, дневной свет» + hen «глаз».",
+   "en": "The dandelion is the ‘eye of day’: aurehen = aurë ‘day, daylight’ + hen ‘eye’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2187563979",
+    "3837352769",
+    "164411103"
+   ],
+   "ru": "Застёжка-молния — «клыкастая застёжка»: carcatangwa = carca «клык» + tangwa «застёжка, пряжка».",
+   "en": "The zipper is a ‘fang-clasp’: carcatangwa = carca ‘fang’ + tangwa ‘hasp, clasp’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "7590397",
+    "3431724583",
+    "586770569"
+   ],
+   "ru": "Дух, обитающий в теле, — «свет дома»: cöacalina = cöa «дом» + calina «светлый, озарённый».",
+   "en": "The indwelling spirit is the ‘light of the house’: cöacalina = cöa ‘house’ + calina ‘light, bright, illumined’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1083124557",
+    "1709219635",
+    "3191380133"
+   ],
+   "ru": "Жемчужина — «отблеск моря»: ëarsil = ëar «море» + √SIL «сиять белым или серебряным светом».",
+   "en": "The pearl is ‘sea-sheen’: ëarsil = ëar ‘sea’ + √SIL ‘shine white or silver’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1405291929",
+    "1483846143",
+    "2186439619"
+   ],
+   "ru": "Дикобраз — «копейная свинья»: ehtipolca = ehtë «копьё» + polca «свинья».",
+   "en": "The porcupine is a ‘spear-pig’: ehtipolca = ehtë ‘spear’ + polca ‘pig’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1879691667",
+    "3583944535",
+    "2161244609"
+   ],
+   "ru": "Папоротник венерин волос — «эльфийская коса»: eldafindë = Elda «эльф» + findë «волосы, коса».",
+   "en": "The maidenhair fern is an ‘elf-tress’: eldafindë = Elda ‘Elf’ + findë ‘hair, tress or plait’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2578332185",
+    "1319998893",
+    "3140790847"
+   ],
+   "ru": "Имя Элронда, Elerondo, значит «звёздный купол»: elen «звезда» + rondo «сводчатая крыша, сводчатый зал».",
+   "en": "Elrond’s name, Elerondo, means ‘star-dome’: elen ‘star’ + rondo ‘vaulted or arched roof’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3780764917",
+    "3183880157",
+    "90512793"
+   ],
+   "ru": "Волнистый попугайчик — «птичка-волна»: falmafilit = falma «гребень волны» + filit «птичка, воробей».",
+   "en": "The budgie is a ‘wave-bird’: falmafilit = falma ‘crested wave, breaker’ + filit ‘small bird, sparrow’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2123843091",
+    "785386149",
+    "4245165573"
+   ],
+   "ru": "Хелкараксэ, «Скрежещущий лёд», буквально — «ледяная ограда из зазубренных шипов»: Helcaraxë = helca «ледяной» + caraxë «зазубренная ограда из шипов».",
+   "en": "The Helcaraxë, the ‘Grinding Ice’, is literally an ‘icy hedge of jagged spikes’: helca ‘icy, ice-cold’ + caraxë ‘jagged hedge of spikes’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2995328557",
+    "4215180893",
+    "4061512729"
+   ],
+   "ru": "Серая эльфийская верёвка — «нить из тумана»: hísilanya = hísë «туман» + lanya «нить».",
+   "en": "The grey Elvish rope is a ‘mist-thread’: hísilanya = hísë ‘mist’ + lanya ‘thread’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3283463983",
+    "4054949657",
+    "2846883185"
+   ],
+   "ru": "Белладонна — «губительница сердца»: hondacil = hón «сердце» + -ndacil «победитель, убийца».",
+   "en": "Belladonna is ‘heartsbane’, the heart-slayer: hondacil = hón ‘heart’ + -ndacil ‘-victor, -slayer’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1614359929",
+    "2396408367",
+    "1447470591",
+    "1318233561"
+   ],
+   "ru": "«Облик Земли» в раннем квенья — I Vene Kemen, «ладья Земли»: vene «лодочка, сосуд, чаша» + kemen «земля».",
+   "en": "The ‘Shape of the Earth’ in early Qenya is I Vene Kemen, the ‘vessel of the Earth’: vene ‘small boat, vessel, dish’ + kemen ‘earth’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "114999551",
+    "1913521285",
+    "1132989829"
+   ],
+   "ru": "Луна — «серебряная ладья»: Ilsaluntë = ilsa «серебро» + lunte «корабль, лодка».",
+   "en": "The Moon is the ‘Silver Boat’: Ilsaluntë = ilsa ‘silver’ + lunte ‘ship, boat’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1022335245",
+    "2097938569",
+    "1337462501"
+   ],
+   "ru": "Маргаритка — «самоцвет луга»: lairemírë = lairë «луг» + mírë «самоцвет».",
+   "en": "The daisy is a ‘meadow-jewel’: lairemírë = lairë ‘meadow’ + mírë ‘jewel’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2194523427",
+    "3774770873",
+    "1704597773"
+   ],
+   "ru": "Лютня или гитара — «арфа с шеей»: langandë = lango «шея» + nandë «арфа».",
+   "en": "A lute or guitar is a ‘neck-harp’: langandë = lango ‘neck’ + nandë ‘harp’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "4150253729",
+    "4266875615",
+    "3007800759"
+   ],
+   "ru": "Золотое Древо Лаурелин зовётся «песнью золота»: Laurelin = laure «золото» + linde «напев, мелодия».",
+   "en": "The golden Tree Laurelin is the ‘Song of Gold’: laure ‘gold’ + linde ‘air, tune’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "4121138377",
+    "403686503",
+    "1262772319"
+   ],
+   "ru": "Золотой дождь (лабурнум) — «поющая гроздь»: lindelos = lindë «пение, песня» + lós «соцветие».",
+   "en": "The laburnum is a ‘singing cluster’: lindelos = lindë ‘singing, song’ + lós ‘inflorescence’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "534097",
+    "1954409315",
+    "2634469607"
+   ],
+   "ru": "Мак — «цветок сна»: lórelot = lórë «сон, сновидение» + lótë «цветок».",
+   "en": "The poppy is the ‘flower of dream’: lórelot = lórë ‘dream’ + lótë ‘flower’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3052649277",
+    "2503579977",
+    "3649744603"
+   ],
+   "ru": "Гладиолус — «лилия-меч»: macilindil = macil «меч» + indil «лилия».",
+   "en": "The gladiolus is a ‘sword-lily’: macilindil = macil ‘sword’ + indil ‘lily’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1973844179",
+    "1735939767",
+    "1786261383"
+   ],
+   "ru": "Перемирие — «отдых клинка»: maicahausta = maica «клинок» + khaustā «отдых».",
+   "en": "A truce is a ‘blade-resting’: maicahausta = maica ‘blade’ + khaustā ‘resting’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1071794153",
+    "93385717",
+    "4097811923"
+   ],
+   "ru": "Банан — «жёлтая дуга»: malcúnë = √MAL «золото» + cúnë «полумесяц, дуга».",
+   "en": "The banana is a ‘yellow arch’: malcúnë = √MAL ‘gold’ + cúnë ‘crescent, arch’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "800845615",
+    "2117547607",
+    "3260957013"
+   ],
+   "ru": "Платан назван «плоской ладонью» по форме листа: mapalin = má «рука» + √PAL «широкий, плоский».",
+   "en": "The plane tree is ‘hand-flat’: mapalin = má ‘hand’ + √PAL ‘wide, broad’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1151478447",
+    "752585143",
+    "2355375457"
+   ],
+   "ru": "Льстец — тот, кто «говорит мёдом»: meluquetya = melu «мёд» + quet- «говорить».",
+   "en": "A flatterer is a ‘honey-speaker’: meluquetya = melu ‘honey’ + quet- ‘to say, speak’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "382766823",
+    "1337462501",
+    "1093184423"
+   ],
+   "ru": "Стрекоза — «муха-самоцвет»: míritsettë = mírë «самоцвет» + tsettë «муха».",
+   "en": "The dragonfly is a ‘jewel-fly’: míritsettë = mírë ‘jewel’ + tsettë ‘fly’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2342452421",
+    "1869636427",
+    "1337462501"
+   ],
+   "ru": "Аметист — «винный самоцвет»: mirumírë = miru «вино» + mírë «самоцвет».",
+   "en": "The amethyst is a ‘wine-jewel’: mirumírë = miru ‘wine’ + mírë ‘jewel’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3940061521",
+    "1039187959",
+    "1267535895"
+   ],
+   "ru": "Вилка — «трёхшип»: nelecco = nel- «три-» + ecco «шип, колючка, остриё».",
+   "en": "The fork is a ‘three-thorn’: nelecco = nel- ‘tri-’ + ecco ‘spine, thorn, point’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2935725215",
+    "1563607161",
+    "2994039227"
+   ],
+   "ru": "Сириус — «лазурная пчела»: Nielluin = nier «пчела» + lúne «синий, тёмно-синий».",
+   "en": "Sirius is the ‘Blue Bee’: Nielluin = nier ‘honey-bee’ + lúne ‘blue, deep blue’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1705763297",
+    "1267609903",
+    "3417752301"
+   ],
+   "ru": "Липа — «любимица пчёл»: niermelda = nier «пчела» + melda «милый, любимый».",
+   "en": "The linden is ‘beloved of the bee’: niermelda = nier ‘honey-bee’ + melda ‘dear, beloved’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3468979017",
+    "1829806943",
+    "1831883167"
+   ],
+   "ru": "Капор от солнца — «колокольчиков капюшон»: niltelmë = nil «колокольчик» + telmë «капюшон, покров».",
+   "en": "A sunbonnet is a ‘harebell-hood’: niltelmë = nil ‘bluebell, harebell’ + telmë ‘hood, covering’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1399601573",
+    "76180967",
+    "2519438269"
+   ],
+   "ru": "Чертополох — «растение-копьё»: nastalaima = nasta «наконечник копья» + laima «растение».",
+   "en": "The thistle is a ‘spear-plant’: nastalaima = nasta ‘spear-head, spear-point’ + laima ‘plant’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2938586293",
+    "3686939787",
+    "2864436961"
+   ],
+   "ru": "Безжалостный — значит «с каменным сердцем»: ondórëa = ondo «камень» + órë «сердце».",
+   "en": "Pitiless means ‘stone-hearted’: ondórëa = ondo ‘stone’ + órë ‘heart (inner mind)’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "92698913",
+    "3686939787",
+    "3694974161"
+   ],
+   "ru": "Очиток с красными цветами — «кровь камня»: ondosercë = ondo «камень» + sercë «кровь».",
+   "en": "Stonecrop with its red flowers is the ‘blood of stone’: ondosercë = ondo ‘stone’ + sercë ‘blood’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3645316595",
+    "3691149531",
+    "555010773"
+   ],
+   "ru": "Трудная, пугающая задача — «переход через гору»: orolahtalë = oro «гора» + lahta- «переходить, пересекать».",
+   "en": "A daunting challenge is a ‘mountain-crossing’: orolahtalë = oro ‘mountain’ + lahta- ‘to cross, pass over’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2483481099",
+    "3169405565",
+    "539805327"
+   ],
+   "ru": "Пальма — «дерево-ладонь»: paltalda = palta «ладонь, плоскость кисти» + alda «дерево».",
+   "en": "The palm tree is a ‘palm-of-the-hand tree’: paltalda = palta ‘flat of the hand’ + alda ‘tree’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2401729981",
+    "2353256327",
+    "446669823"
+   ],
+   "ru": "Корешок книги — её «шея»: parmaxë = parma «книга» + axë «шея, шейные позвонки».",
+   "en": "The spine of a book is its ‘neck’: parmaxë = parma ‘book’ + axë ‘neck (vertebrae)’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "510964299",
+    "276566343",
+    "2335167883"
+   ],
+   "ru": "Пастушья свирель — «овсяная дудка»: polisimpë = pole «овёс» + simpa «дудка, флейта».",
+   "en": "The shepherd’s pipe is an ‘oat-pipe’: polisimpë = pole ‘oats’ + simpa ‘pipe, flute’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1652307005",
+    "23535743",
+    "332736933"
+   ],
+   "ru": "Бархат — «перьевой шёлк»: quessamin = quessë «перо» + samin «шёлк».",
+   "en": "Velvet is ‘feather-silk’: quessamin = quessë ‘feather’ + samin ‘silk’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3888819409",
+    "106071007",
+    "2464648865"
+   ],
+   "ru": "Слава — «сияние слова»: quettalcar = quetta «слово» + alcar «слава, сияние».",
+   "en": "Renown is ‘word-glory’: quettalcar = quetta ‘word’ + alcar ‘glory, radiance’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3050729387",
+    "3209945999",
+    "2164291533"
+   ],
+   "ru": "Загадка — «изречение-силок»: renquenna = √REM «опутывать, ловить в силки» + quenna «изречение».",
+   "en": "A riddle is a ‘snare-saying’: renquenna = √REM ‘entangle, snare’ + quenna ‘saying’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "496156019",
+    "3870440295",
+    "3623768543"
+   ],
+   "ru": "Фанфик — «повесть верного спутника»: sartoquenta = satar «верный спутник, последователь» + quenta «повесть».",
+   "en": "Fan-fiction is a ‘follower-story’: sartoquenta = satar ‘trusty follower’ + quenta ‘story’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "29187097",
+    "3689681447",
+    "252063879"
+   ],
+   "ru": "Скунс — «вонючий барсук»: sauroryat = saura «зловонный» + oryat «барсук».",
+   "en": "The skunk is a ‘stink-badger’: sauroryat = saura ‘stinking, foul’ + oryat ‘badger’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "330164279",
+    "3694974161",
+    "703867269"
+   ],
+   "ru": "Рубин — «блеск крови»: serciril = sercë «кровь» + √RIL «сверкающий свет».",
+   "en": "The ruby is ‘blood-glitter’: serciril = sercë ‘blood’ + √RIL ‘brilliant light’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2058172923",
+    "1083124557",
+    "3092365337"
+   ],
+   "ru": "Перламутр — «чрево жемчуга»: silmóna = ëarsil «жемчуг» + móna «чрево».",
+   "en": "Nacre is the “pearl-womb”: silmóna = ëarsil “pearl” + móna “womb”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2438085985",
+    "2920256133",
+    "472269279"
+   ],
+   "ru": "Коралл — «ветвь прибоя»: solba = √SOL «прибой» + olba «ветвь».",
+   "en": "Coral is the “tide-branch”: solba = √SOL “surf” + olba “branch”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3734340939",
+    "3139850309",
+    "3404386397"
+   ],
+   "ru": "Воздушный змей — «друг ветра»: súlendil = súlë «дыхание, дуновение» + -(n)dil «друг».",
+   "en": "A kite is the “friend of the wind”: súlendil = súlë “breath” + -(n)dil “friend”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3906142873",
+    "1179645293",
+    "3686939787"
+   ],
+   "ru": "Базальт — «столбовой камень»: tarmon = tarma «столп» + ondo «камень».",
+   "en": "Basalt is “pillar-rock”: tarmon = tarma “pillar” + ondo “stone, rock”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3405238123",
+    "2745979143",
+    "828644061"
+   ],
+   "ru": "Божья коровка — «мошка в точках»: tixipi = tixë «точка» + pí «мошка».",
+   "en": "The ladybug is the “insect of dots”: tixipi = tixë “dot” + pí “small insect”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1759398153",
+    "2873775549",
+    "2979650437"
+   ],
+   "ru": "Корабль Turuphanto — «деревянный кит»: turu «дерево» + fanto «кит».",
+   "en": "The ship Turuphanto is the “Wooden-whale”: turu “wood” + fanto “whale”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3060422491",
+    "2369863497",
+    "210033215"
+   ],
+   "ru": "Сирена тревоги — «рог угрозы»: umberóma = umbë «угроза, предчувствие беды» + róma «рог».",
+   "en": "An alarm is “threat-trumpeting”: umberóma = umbë “threat, premonition” + róma “horn”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3884459329",
+    "1946106111",
+    "131359355"
+   ],
+   "ru": "Музей — «чертог прошлого»: vanwiémar = vanwië «прошлое» + mar(da) «дом, чертог».",
+   "en": "A museum is the “hall of the past”: vanwiémar = vanwië “the past” + mar(da) “mansion”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3078561477",
+    "3791653951",
+    "621911321"
+   ],
+   "ru": "Сосулька — «снежное остриё», «снежный шип»: aeglos = aeg «острый, остриё» + loss «снег».",
+   "en": "An icicle is a “snow-point”, a “snowthorn”: aeglos = aeg “sharp, point” + loss “snow”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "424963071",
+    "2396615049",
+    "1230532329"
+   ],
+   "ru": "Дракон Анкалагон — «кусающая буря»: anc «челюсть» + alagos «буря».",
+   "en": "The dragon Ancalagon is the “Biting-Storm”: anc “jaw” + alagos “storm of wind”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1020001677",
+    "2180077731",
+    "4233299743"
+   ],
+   "ru": "Ладонь — «ширь руки»: camland = cam «рука» + lhann «широкий; край».",
+   "en": "The palm is the hand’s “wide land”: camland = cam “hand” + lhann “wide; shire”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "4276855603",
+    "446650111",
+    "3181152897"
+   ],
+   "ru": "Тоска — «ноша духа»: gumlaith = gûm «ноша» + blaith «дух».",
+   "en": "Grief is a “burden of spirit”: gumlaith = gûm “burden” + blaith “spirit”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2600656249",
+    "2183766783",
+    "3190034375"
+   ],
+   "ru": "Скрипка — «арфа со смычком-луком»: cungan(d) = cû «лук» + √ÑGAN «играть на струнах».",
+   "en": "The violin is a “bow-harp”: cungan(d) = cû “bow” + √ÑGAN “play a stringed instrument”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "970123127",
+    "2183766783",
+    "3380703333"
+   ],
+   "ru": "Молодой месяц — «лук луны»: cúron = cû «лук» + Raun «Луна».",
+   "en": "The crescent moon is the “Moon-bow”: cúron = cû “bow” + Raun “Moon”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1581851055",
+    "2168038773",
+    "4070124067"
+   ],
+   "ru": "Боевой клин — «наконечник копья из людей»: dírnaith = dîr «муж» + naith «наконечник, клин».",
+   "en": "A wedge-shaped battle formation is a “man-spearhead”: dírnaith = dîr “man” + naith “spearhead, wedge”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "8842237",
+    "1828052933",
+    "3061781529"
+   ],
+   "ru": "Ель — «дерево-остриё копья»: ecthelorn = ecthel «остриё копья» + orn «дерево».",
+   "en": "The spruce is the “spear-point tree”: ecthelorn = ecthel “point of spear” + orn “tree”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3494665183",
+    "1938686765",
+    "1930217087"
+   ],
+   "ru": "Эланор, золотой звёздчатый цветок, — «солнце-звезда»: êl «звезда» + Anor «Солнце».",
+   "en": "The elanor, a small golden star-shaped flower, is the “sun-star”: êl “star” + Anor “Sun”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "424646239",
+    "1978574935",
+    "2470996447"
+   ],
+   "ru": "Эфель Дуат, Горы Тени, — буквально «ограда тени»: ephel «внешняя ограда» + dúath «ночная тень».",
+   "en": "Ephel Dúath, the Mountains of Shadow, is literally the “Fence of Shadow”: ephel “outer fence” + dúath “night shadow”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1023341435",
+    "3184215935",
+    "839465513"
+   ],
+   "ru": "Табак — «лист, что тлеет»: fuglas = fug- «тлеть» + lass «лист».",
+   "en": "Tobacco is “smoke-leaf”: fuglas = fug- “to smoulder” + lass “leaf”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "191761657",
+    "3259339243",
+    "1057523367"
+   ],
+   "ru": "Жемчужина — «морской камешек»: gaessarn = gaear «море» + sarn «камешек».",
+   "en": "A pearl is a “sea-pebble”: gaessarn = gaear “sea” + sarn “pebble”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3296842573",
+    "3647577459",
+    "3417204217"
+   ],
+   "ru": "Лотос — «золотое сиденье»: glorchadhu = glaur «золото» + hadhu «сиденье».",
+   "en": "The lotus is the “golden seat”: glorchadhu = glaur “gold” + hadhu “seat”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2393361429",
+    "396945603",
+    "2620420863"
+   ],
+   "ru": "Лютик — «золото луга»: glo(r)nethlin = glôr «золото» + nethli «луговая трава».",
+   "en": "The buttercup is “meadowgold”: glo(r)nethlin = glôr “gold” + nethli “little meadow”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "204741555",
+    "1476151343",
+    "4133314395"
+   ],
+   "ru": "Контекст — «сплетение нитей»: golain = go- «вместе» + lain «нить».",
+   "en": "Context is “threadage”: golain = go- “together” + lain “thread”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "238344177",
+    "2455697573",
+    "185562829"
+   ],
+   "ru": "Волчок — «завей-развей»: gwerb(e)lin = gwer- «вить, крутить» + belin «развёрнутый».",
+   "en": "A spinning top is a “wind-unwind”: gwerb(e)lin = gwer- “to wind, turn” + belin “unrolled”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3098432903",
+    "3531217223",
+    "634195295"
+   ],
+   "ru": "Кит — «овца волн»: gwimmaf = gwing «пена, брызги» + maf «овца».",
+   "en": "The whale is the “sheep of the waves”: gwimmaf = gwing “foam, spindrift” + maf “sheep”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3026321019",
+    "1067628213",
+    "563996887"
+   ],
+   "ru": "Русалка — «пенная дева»: gwingil = gwing «гребень волны, пена» + -(r)il «женский суффикс».",
+   "en": "A mermaid is a “foam maiden”: gwingil = gwing “wave-crest, foam” + -(r)il feminine agent."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3974489697",
+    "524936671",
+    "4133314395"
+   ],
+   "ru": "Эльфийская серая верёвка — «нить тумана»: hithlain = hîth «туман» + lain «нить».",
+   "en": "Grey elvish rope is “mist thread”: hithlain = hîth “mist” + lain “thread”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "4050223721",
+    "4264854549",
+    "3340588543"
+   ],
+   "ru": "Небо — буквально «лик бога»: ilwint = √ILU «эфир, тонкие воздухи меж звёзд» + gwint «лицо».",
+   "en": "The sky is literally the “face of god”: ilwint = √ILU “ether, the slender airs among the stars” + gwint “face”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3425376043",
+    "2354893653",
+    "347895109"
+   ],
+   "ru": "Потрясение — «удар по разуму»: indram = ind «сердце, намерение» + dram «тяжкий удар».",
+   "en": "Shock is a “mind-blow”: indram = ind “heart, intention” + dram “heavy blow”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3720174187",
+    "535385615",
+    "3974564575"
+   ],
+   "ru": "Итильдин, сплав, светящийся под луной, — «луна-звезда»: Ithil «Луна» + tîn «искра, мерцание звёзд».",
+   "en": "Ithildin, the alloy that glows in moonlight, is “moon-star”: Ithil “Moon” + tîn “twinkle of stars”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3095906831",
+    "1104885433",
+    "1114592353"
+   ],
+   "ru": "Мак — «цветок сна»: lurloth = lûr «сон» + loth «цветок».",
+   "en": "The poppy is the “flower of sleep”: lurloth = lûr “slumber” + loth “flower”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3248907499",
+    "2215571959",
+    "3855995391"
+   ],
+   "ru": "Нарцисс — «жёлтая песнь»: melillin = malen «жёлтый» + lind «песнь».",
+   "en": "The daffodil is, at root, a “yellow song”: melillin = malen “yellow” + lind “song”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3789478639",
+    "2871412533",
+    "795622623"
+   ],
+   "ru": "Аллитерация — «эхо начала»: minlamad = min «один, первый» + lammad «отзвук».",
+   "en": "Alliteration is “first-echoing”: minlamad = min “one” + lammad “echoing”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2342896965",
+    "3879038761",
+    "1976802333"
+   ],
+   "ru": "Помидор — «яблоко Амана»: orf Avon = orf «яблоко» + Avon «Неискажённое состояние».",
+   "en": "The tomato is the “Aman-apple”: orf Avon = orf “apple” + Avon “Unmarred State”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3527752535",
+    "403659609",
+    "1084088573"
+   ],
+   "ru": "Очиток с красными цветами — «кровь камня»: seregon = sereg «кровь» + gond «камень».",
+   "en": "Stonecrop, a plant with red flowers, is the “blood of stone”: seregon = sereg “blood” + gond “stone”."
+  },
+  {
    "kind": "converge",
    "ids": [
     "3445738619",
@@ -5177,6 +6239,60 @@
    "en": "The Sindarin name suffix -we only looks like Quenya -wë: the true cognate is -u (Elu from Elwë), while S -we is “of distinct origin”, from WEG “live, be active”, used to render Quenya names, as Voronwë > Bronweg (PE17/189)."
   },
   {
+   "kind": "converge",
+   "ids": [
+    "352306137",
+    "2728708833"
+   ],
+   "ru": "Две смерти от разных корней сошлись почти в одно слово: ᴱQ. qalme «смерть, агония» от ᴱ√QALA и qelme «гибель, конец, смерть» от ᴱ√QELE.",
+   "en": "Two deaths from different roots have come to nearly one word: ᴱQ. qalme ‘death, agony’ from ᴱ√QALA and qelme ‘ruin, utter end, death’ from ᴱ√QELE."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "2324509083",
+    "3654874761"
+   ],
+   "ru": "Пар и тьма, похожая на пар, почти неотличимы: ✶phaini «пар» от √PHAY и phuinē «глубокая тень, тёмная, подобная пару субстанция» от √PHUY.",
+   "en": "Vapour and vapour-like darkness are nearly indistinguishable: ✶phaini ‘vapour’ from √PHAY and phuinē ‘deep shadow, vapour-like darkness’ from √PHUY."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "3395122701",
+    "3980329759"
+   ],
+   "ru": "Отвага и пыл сошлись в созвучии: N. Huor «сила сердца, мужество» от ᴹ√KHO(N) и hûr «готовность к действию, сила, пламенный дух» от ᴹ√KHOR.",
+   "en": "Courage and ardour have met in sound: N. Huor ‘heart-vigour, courage’ from ᴹ√KHO(N) and hûr ‘readiness for action, vigour, fiery spirit’ from ᴹ√KHOR."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "2792018777",
+    "2625205439"
+   ],
+   "ru": "Вассал оказался вассалом дважды: N. beor «последователь, вассал» от ᴹ√BEW и bôr «стойкий; верный человек, преданный вассал» от ᴹ√BOR(ON).",
+   "en": "The vassal turns up twice: N. beor ‘follower, vassal’ from ᴹ√BEW and bôr ‘steadfast; trusty man, faithful vassal’ from ᴹ√BOR(ON)."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "1888380063",
+    "2259602343"
+   ],
+   "ru": "Уходящее и ушедшее выглядят как одно слово, но корни у них разные: ᴱQ. avanwa «уходящий, почти ушедший» от ᴱ√AVA и vanwa «ушедший, минувший, утраченный» от ᴱ√VAHA.",
+   "en": "The going and the gone look like one word, yet their roots differ: ᴱQ. avanwa ‘going, passing, nearly gone’ from ᴱ√AVA and vanwa ‘gone, past, lost’ from ᴱ√VAHA."
+  },
+  {
+   "kind": "converge",
+   "ids": [
+    "1489616061",
+    "1813525743"
+   ],
+   "ru": "Солнце названо дважды почти одинаково: ᴹQ. Árien «Дева Солнца» от ᴹ√AR¹ и Úrin «Солнце, (букв.) Огненное» от ᴹ√UR¹.",
+   "en": "The Sun is named twice almost alike: ᴹQ. Árien ‘Sun-maiden’ from ᴹ√AR¹ and Úrin ‘Sun, (lit.) Fiery’ from ᴹ√UR¹."
+  },
+  {
    "kind": "homophone",
    "ids": [
     "88706815",
@@ -5553,6 +6669,51 @@
    ],
    "ru": "Дышать и смрад звучат почти одинаково: N. thû «смрад» от ᴹ√THUS и thuia- «дышать» от ᴹ√THŪ.",
    "en": "Breathing and stench sound almost alike: N. thû ‘stench’ from ᴹ√THUS and thuia- ‘to breathe’ from ᴹ√THŪ."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "4063999805",
+    "1649496695"
+   ],
+   "ru": "Свет и лёгкость в квэнья совпадают почти так же, как в английском «light»: Q. calma «светильник, свет» от √KAL и cólima «лёгкий, сносный (о бремени и трудах)» от √KOL.",
+   "en": "Quenya echoes the English pun on “light”: Q. calma ‘lamp, light’ from √KAL and cólima ‘bearable, light (of burdens)’ from √KOL."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "575080693",
+    "3298118757"
+   ],
+   "ru": "Солнце и Луна разведены здесь лишь одной гласной: G. gal- «сиять золотом, как Солнце» от ᴱ√KALA и gil- «мерцать бледным серебром, как Луна» от ᴱ√GILI.",
+   "en": "Sun and Moon are parted by a single vowel: G. gal- ‘to shine golden, as the Sun’ from ᴱ√KALA and gil- ‘to gleam pale and silver, as the moon’ from ᴱ√GILI."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1272131327",
+    "1459843839"
+   ],
+   "ru": "Дать и дать жизнь звучат почти одинаково: S. anna- «давать» от √ANA и onna- «*родить» от √ONO.",
+   "en": "To give and to give birth sound almost alike: S. anna- ‘to give’ from √ANA and onna- ‘*to give birth to’ from √ONO."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3110633141",
+    "2078555491"
+   ],
+   "ru": "Нападение и преданность различаются одной гласной: ᴺQ. nalanta- «нападать, (букв.) обрушиваться на» от √ANA и √DAT и nílanta- «посвятить себя, сильно привязаться» от √N(D)IL.",
+   "en": "Attack and devotion differ by one vowel: ᴺQ. nalanta- ‘to attack, (lit.) fall upon’ from √ANA and √DAT and nílanta- ‘to become devoted, strongly attached’ from √N(D)IL."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3074436229",
+    "1227777285"
+   ],
+   "ru": "Удочерить и усыновить различаются лишь гласной, как дочь и сын: ᴺQ. yenta- «удочерить» от √YEN² и yonta- «усыновить» от √YON¹.",
+   "en": "To adopt a daughter and to adopt a son differ only in a vowel, like daughter and son: ᴺQ. yenta- ‘to adopt (a daughter)’ from √YEN² and yonta- ‘to adopt (a son)’ from √YON¹."
   },
   {
    "kind": "check",

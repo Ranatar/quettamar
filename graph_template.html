@@ -209,6 +209,17 @@ a.ext { color: var(--accent); font-size: 12.5px; }
 .ux-filters { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: flex-end; font-size: 12.5px; }
 .ux-filters label { display: flex; flex-direction: column; gap: 3px; color: var(--muted); }
 .ux-filters input[type=search] { min-width: 200px; flex: 1; }
+.ux-filters + .ux-filters { margin-top: 8px; }
+.ux-set { border: 1px solid var(--line); border-radius: 6px; padding: 4px 8px 6px; margin: 0; }
+.ux-set legend, .ux-set summary { color: var(--muted); padding: 0 3px; cursor: default; }
+.ux-set summary { cursor: pointer; }
+.ux-set > div { display: flex; flex-wrap: wrap; gap: 2px 12px; }
+.ux-set label { display: inline-flex; flex-direction: row; gap: 4px; align-items: center; color: var(--ink, inherit); white-space: nowrap; }
+.ux-set .cnt { color: var(--muted); font-size: 11px; }
+.ux-langs[open] { flex-basis: 100%; }
+.ux-langs .ux-branch { margin-top: 4px; }
+.ux-langs .ux-branch > label:first-child { font-weight: 600; }
+.ux-langs .ux-branch > div { display: flex; flex-wrap: wrap; gap: 2px 12px; padding-left: 18px; }
 .ux-out { max-width: 1100px; margin: 0 auto; }
 .ux-out h3 { margin: 18px 0 6px; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .ux-out h3 .cnt { font-weight: 400; margin-left: 6px; }
@@ -400,26 +411,12 @@ a.ext { color: var(--accent); font-size: 12.5px; }
     <section class="ux-view" id="ux-view" hidden>
       <div class="ux-head">
         <div class="ux-filters">
-          <label><span data-i18n="ux.kind">Раздел</span>
-            <select id="ux-kind">
-              <option value="" data-i18n="ux.all">все</option>
-              <option value="shift" data-i18n="ux.kind.shift">сдвиги значения</option>
-              <option value="drift" data-i18n="ux.kind.drift">смена значения между концепциями</option>
-              <option value="named" data-i18n="ux.kind.named">названия-образы</option>
-              <option value="converge" data-i18n="ux.kind.converge">сближения</option>
-              <option value="homophone" data-i18n="ux.kind.homophone">созвучия</option>
-              <option value="check" data-i18n="ux.kind.check">стоит проверить</option>
-            </select>
-          </label>
-          <label><span data-i18n="ux.conc">Концепция</span>
-            <select id="ux-conc">
-              <option value="" data-i18n="ux.all">все</option>
-              <option value="2" data-i18n="conc.2">поздняя</option>
-              <option value="1" data-i18n="conc.1">средняя</option>
-              <option value="0" data-i18n="conc.0">ранняя</option>
-              <option value="3" data-i18n="conc.3">нео-эльдарин</option>
-            </select>
-          </label>
+          <fieldset class="ux-set" id="ux-kinds"><legend data-i18n="ux.kind">Раздел</legend><div></div></fieldset>
+          <fieldset class="ux-set" id="ux-concs"><legend data-i18n="ux.conc">Концепция</legend><div></div></fieldset>
+          <fieldset class="ux-set" id="ux-sts"><legend data-i18n="ux.st">Слова</legend><div></div></fieldset>
+          <details class="ux-set ux-langs" id="ux-langs-box"><summary><span data-i18n="ux.langs">Языки</span> <span class="cnt" id="ux-langs-n"></span></summary><div id="ux-langs"></div></details>
+        </div>
+        <div class="ux-filters">
           <label><span data-i18n="ux.order">Порядок</span>
             <select id="ux-order">
               <option value="kind" data-i18n="ux.order.kind">по разделам</option>
@@ -2044,31 +2041,90 @@ const UX = (G.unexpected && G.unexpected.entries || []).map(e => ({ kind: e.kind
   .filter(e => e.nodes.length);
 // the words an entry is filed under: its words that are not roots, or its roots when it has only roots
 const uxHeads = e => { const ws = e.nodes.filter(i => G.nodes[i].k !== 'root'); return ws.length ? ws : e.nodes; };
-const uxShown = e => uxHeads(e).some(passes);
 const uxNeo = e => e.nodes.some(i => NEO.has(G.nodes[i].l));
 function uxRow(e, tag) {
   const parts = e.nodes.map(nodeButton).join('<span class="ux-sep"> · </span>');
   return `<li class="ux-row">${parts}${uxNeo(e) ? `<span class="ux-neo">${esc(t('ux.neo'))}</span>` : ''}${tag ? `<span class="ux-kindtag">${esc(t('ux.kindShort.' + e.kind))}</span>` : ''}<div class="ux-note">${esc(uiLang === 'en' ? e.en : e.ru)}</div></li>`;
 }
 function uxCard(i) {
-  const es = UX.filter(e => e.nodes.includes(i) && uxShown(e));
+  const es = UX.filter(e => e.nodes.includes(i));
   return es.length ? `<div class="sec"><h3>${esc(t('ux.title'))}</h3><ul class="links ux-out">${es.map(uxRow).join('')}</ul></div>` : '';
 }
-// the view of the list (mode 'ux', #unexpected): filters by section, conception and text, grouped by section,
-// conception or language of the entry (its first word that is not a root), or alphabetically
+// the view of the list (mode 'ux', #unexpected): its own switches, apart from the legend's (they govern the
+// graph, which the list hides): sections, conceptions, kinds of words (Eldamo's deprecated, other words with
+// ⚠️, names) and languages; grouped by section, conception or language of the entry (its first word passing
+// the switches), or alphabetically. What is switched off is kept in this browser
 const UX_KINDS = ['shift', 'drift', 'named', 'converge', 'homophone', 'check'];
 const UX_CONCS = [2, 1, 0, 3];
-// the word an entry is filed under: its first word that is not a root, of the chosen conception if one is chosen
-const uxWord = e => { const c = $('ux-conc').value; const ws = uxHeads(e);
-  return (c !== '' ? ws.find(i => eraOf(G.nodes[i].l) === +c) : undefined) ?? ws[0]; };
-const uxConcs = e => new Set(uxHeads(e).map(i => eraOf(G.nodes[i].l)));
+const UX_STS = ['plain', 'd', 'o', 'n'];
+const UX_KEY = 'neo-roots-ux';
+const uxOff = (() => {
+  let o = {};
+  try { o = JSON.parse(localStorage.getItem(UX_KEY) || '{}') || {}; } catch (e) { o = {}; }
+  const set = k => new Set(Array.isArray(o[k]) ? o[k].map(String) : []);
+  return { kind: set('kind'), conc: set('conc'), st: set('st'), lang: set('lang') };
+})();
+const uxSave = () => {
+  try { localStorage.setItem(UX_KEY, JSON.stringify(Object.fromEntries(Object.entries(uxOff).map(([k, v]) => [k, [...v]])))); }
+  catch (e) { /* storage may be refused */ }
+};
+const uxSt = n => (n.x === 'd' || n.x === 'o' || n.x === 'n' ? n.x : 'plain');
+// a word of an entry passes the switches of the view
+const uxPass = i => { const n = G.nodes[i];
+  return !uxOff.conc.has(String(eraOf(n.l))) && !uxOff.st.has(uxSt(n)) && !uxOff.lang.has(n.l); };
+const uxShown = e => !uxOff.kind.has(e.kind) && uxHeads(e).some(uxPass);
+// the word an entry is filed under: its first word passing the switches
+const uxWord = e => { const ws = uxHeads(e); return ws.find(uxPass) ?? ws[0]; };
+// the languages of the words entries are filed under, by branch
+const UX_LANGS = (() => {
+  const c = new Map();
+  for (const e of UX) for (const i of new Set(uxHeads(e).map(i => G.nodes[i].l))) c.set(i, (c.get(i) || 0) + 1);
+  return c;
+})();
+const uxCount = f => UX.filter(e => uxHeads(e).some(i => f(G.nodes[i]))).length;
+const UX_CNT = {
+  kind: Object.fromEntries(UX_KINDS.map(k => [k, UX.filter(e => e.kind === k).length])),
+  conc: Object.fromEntries(UX_CONCS.map(c => [c, uxCount(n => eraOf(n.l) === c)])),
+  st: Object.fromEntries(UX_STS.map(k => [k, uxCount(n => uxSt(n) === k)])),
+};
+const uxBox = (group, v, label, n) =>
+  `<label><input type="checkbox" data-ux="${group}" value="${esc(String(v))}"${uxOff[group].has(String(v)) ? '' : ' checked'}>${label} <span class="cnt">${num(n)}</span></label>`;
+function uxFilters() {
+  document.querySelector('#ux-kinds > div').innerHTML = UX_KINDS.filter(k => UX_CNT.kind[k])
+    .map(k => uxBox('kind', k, esc(t('ux.kindShort.' + k)), UX_CNT.kind[k])).join('');
+  document.querySelector('#ux-concs > div').innerHTML = UX_CONCS.filter(c => UX_CNT.conc[c])
+    .map(c => uxBox('conc', c, esc(CONC_NAME(c)), UX_CNT.conc[c])).join('');
+  document.querySelector('#ux-sts > div').innerHTML = UX_STS.filter(k => UX_CNT.st[k])
+    .map(k => uxBox('st', k, esc(t('ux.st.' + k)), UX_CNT.st[k])).join('');
+  const groups = new Map(BRANCH_ORDER.map(b => [b, []]));
+  for (const code of UX_LANGS.keys()) groups.get(branchOf(code)).push(code);
+  $('ux-langs').innerHTML = BRANCH_ORDER.filter(b => groups.get(b).length).map(b => {
+    const codes = groups.get(b).sort((x, y) => eraOf(y) - eraOf(x) || x.localeCompare(y));
+    const all = codes.every(c => !uxOff.lang.has(c));
+    return `<div class="ux-branch"><label><input type="checkbox" data-ux-branch="${b}"${all ? ' checked' : ''}> ${esc(t('branch.' + b))}</label><div>`
+      + codes.map(c => uxBox('lang', c, `<span class="mk" style="color:${langColor(c, false)}">${esc(codeMarker(c, false))}</span>${esc(langName(c))}`, UX_LANGS.get(c))).join('')
+      + '</div></div>';
+  }).join('');
+  const on = [...UX_LANGS.keys()].filter(c => !uxOff.lang.has(c)).length;
+  $('ux-langs-n').textContent = on === UX_LANGS.size ? t('ux.all') : `${on} / ${UX_LANGS.size}`;
+}
+$('ux-view').addEventListener('change', ev => {
+  const c = ev.target;
+  if (c.dataset.ux) { if (c.checked) uxOff[c.dataset.ux].delete(c.value); else uxOff[c.dataset.ux].add(c.value); }
+  else if (c.dataset.uxBranch) { for (const code of UX_LANGS.keys()) if (branchOf(code) === c.dataset.uxBranch) { if (c.checked) uxOff.lang.delete(code); else uxOff.lang.add(code); } }
+  else return;
+  uxSave();
+  uxFilters();
+  uxRender();
+});
 function uxRender() {
   if (mode !== 'ux') return;
-  const kind = $('ux-kind').value, conc = $('ux-conc').value, order = $('ux-order').value;
+  const order = $('ux-order').value;
   const q = fold($('ux-q').value.trim());
-  $('ux-about').textContent = t(kind ? 'ux.about.' + kind : 'ux.about.all');
+  const kinds = UX_KINDS.filter(k => !uxOff.kind.has(k) && UX_CNT.kind[k]);
+  $('ux-about').textContent = t(kinds.length === 1 ? 'ux.about.' + kinds[0] : 'ux.about.all');
   if (!UX.length) { $('ux-out').innerHTML = `<p class="more">${esc(t('ux.none'))}</p>`; return; }
-  let es = UX.filter(e => (!kind || e.kind === kind) && (conc === '' || uxConcs(e).has(+conc)) && uxShown(e)
+  let es = UX.filter(e => uxShown(e)
     && (!q || e.nodes.some(i => fold(G.nodes[i].f).includes(q) || fold(G.nodes[i].sp).includes(q) || (G.nodes[i].g || '').toLowerCase().includes(q))
       || (uiLang === 'en' ? e.en : e.ru).toLowerCase().includes(q)));
   const groups = new Map();
@@ -2085,7 +2141,7 @@ function uxRender() {
     const sorted = [...groups.entries()].sort((a, b) => b[1].es.length - a[1].es.length);
     groups.clear(); for (const [k, v] of sorted) groups.set(k, v);
   }
-  const tag = order !== 'kind' && !kind;
+  const tag = order !== 'kind' && kinds.length !== 1;
   const html = [`<p class="more">${esc(t('ux.count', { n: es.length }))}</p>`];
   for (const g of groups.values()) {
     if (!g.es.length) continue;
@@ -2094,14 +2150,23 @@ function uxRender() {
   }
   $('ux-out').innerHTML = es.length ? html.join('') : `<p class="more">${esc(t('ux.empty'))}</p>`;
 }
-for (const id of ['ux-kind', 'ux-conc', 'ux-order']) $(id).addEventListener('change', uxRender);
+$('ux-order').addEventListener('change', uxRender);
 $('ux-q').addEventListener('input', uxRender);
 $('ux-out').addEventListener('click', ev => {
   const b = ev.target.closest('[data-node]');
   if (!b) return;
+  uxReveal(+b.dataset.node);
   focus(+b.dataset.node);
   select(+b.dataset.node);
 });
+// a word chosen in the list is shown on the graph even if the legend hides it: its switch is turned on
+function uxReveal(i) {
+  const n = G.nodes[i];
+  if (langOn[n.l] === false) { langOn[n.l] = true; legendLangs(); }
+  if (kindShown(n)) return;
+  const id = n.x === 'd' ? 'show-dep' : n.x === 'o' ? 'show-oth' : n.x === 'n' ? 'show-nam' : '';
+  if (id && !$(id).checked) { $(id).checked = true; $(id).dispatchEvent(new Event('change')); }
+}
 
 // ---------------------------------------------------------------- search
 const fold = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '')
@@ -2374,6 +2439,7 @@ function setMode(m) {
   $('ov-tools').hidden = m !== 'roots';
   $('relayout').hidden = m !== 'graph';
   if (m === 'ux') {
+    uxFilters();
     uxRender();
     try { history.replaceState(null, '', '#unexpected'); } catch (e) { /* the frame may refuse */ }
   } else if (m === 'roots') {
@@ -2962,6 +3028,7 @@ function applyLanguage() {
   if (!$('results').hidden) search();
   if (visible.size) render(false);
   if (ovBuilt) buildOverview();
+  if (mode === 'ux') uxFilters();
   uxRender();
 }
 // the theme: the system's (or the host's) by default, or chosen here: auto -> light -> dark;

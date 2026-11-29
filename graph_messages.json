@@ -1244,8 +1244,8 @@
   "en": "Entries: {n}"
  },
  "ux.about.all": {
-  "ru": "Отобранные вручную этимологии, которые удивляют: сдвиги значения, названия-образы, сближения, созвучия и связи, которые стоит проверить. Щелчок по слову открывает его на графе; в карточке узла те же записи.",
-  "en": "Hand-picked etymologies that surprise: shifts of meaning, names as pictures, convergences, near-homophones and links worth checking. A click on a word opens it on the graph; the card of a node shows the same entries."
+  "ru": "Отобранные вручную этимологии, которые удивляют: сдвиги значения, смена значения между концепциями, названия-образы, сближения, созвучия и связи, которые стоит проверить. Щелчок по слову открывает его на графе; в карточке узла те же записи.",
+  "en": "Hand-picked etymologies that surprise: shifts of meaning, meaning across conceptions, names as pictures, convergences, near-homophones and links worth checking. A click on a word opens it on the graph; the card of a node shows the same entries."
  },
  "ux.kindShort.shift": {
   "ru": "сдвиги значения",
@@ -1266,5 +1266,17 @@
  "ux.kindShort.check": {
   "ru": "стоит проверить",
   "en": "worth checking"
+ },
+ "ux.kind.drift": {
+  "ru": "смена значения между концепциями",
+  "en": "meaning across conceptions"
+ },
+ "ux.kindShort.drift": {
+  "ru": "смена значения между концепциями",
+  "en": "meaning across conceptions"
+ },
+ "ux.about.drift": {
+  "ru": "Одна форма в разных концепциях Толкина — ранней, «Этимологий» и поздней — с неожиданно сменившимся значением: Eldamo собирает такие формы в одно гнездо.",
+  "en": "One form in Tolkien’s different conceptions — early, the Etymologies and late — whose meaning changed unexpectedly: Eldamo gathers such forms into one nest."
  }
 }

@@ -404,6 +404,7 @@ a.ext { color: var(--accent); font-size: 12.5px; }
             <select id="ux-kind">
               <option value="" data-i18n="ux.all">все</option>
               <option value="shift" data-i18n="ux.kind.shift">сдвиги значения</option>
+              <option value="drift" data-i18n="ux.kind.drift">смена значения между концепциями</option>
               <option value="named" data-i18n="ux.kind.named">названия-образы</option>
               <option value="converge" data-i18n="ux.kind.converge">сближения</option>
               <option value="homophone" data-i18n="ux.kind.homophone">созвучия</option>
@@ -2053,7 +2054,7 @@ function uxCard(i) {
 }
 // the view of the list (mode 'ux', #unexpected): filters by section, conception and text, grouped by section,
 // conception or language of the entry (its first word that is not a root), or alphabetically
-const UX_KINDS = ['shift', 'named', 'converge', 'homophone', 'check'];
+const UX_KINDS = ['shift', 'drift', 'named', 'converge', 'homophone', 'check'];
 const UX_CONCS = [2, 1, 0, 3];
 // the word an entry is filed under: its first word that is not a root, of the chosen conception if one is chosen
 const uxWord = e => { const c = $('ux-conc').value; const ws = e.nodes.filter(i => G.nodes[i].k !== 'root');

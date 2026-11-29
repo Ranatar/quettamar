@@ -1534,6 +1534,922 @@
    "en": "Sindarin tol- “to come” is from TUL; but Gnomish tul- meant “bring; come to”, and its original meaning, Tolkien said, was “to support”: the early root TULU was “fetch, bear, bring; move, come; (originally) uphold, support” (GL/69, 71; QL/95)."
   },
   {
+   "kind": "drift",
+   "ids": [
+    "270459911",
+    "1432619851",
+    "70664935"
+   ],
+   "ru": "Измерение повернулось на девяносто градусов: ранняя ᴱQ. halda значила «широкий, просторный», а уже ᴹQ. halda и поздняя Q. halda — «высокий».",
+   "en": "The dimension turned ninety degrees: early ᴱQ. halda meant “wide, broad”, while ᴹQ. halda and late Q. halda mean “tall”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1909682107",
+    "2565363801",
+    "3938607967"
+   ],
+   "ru": "Смысл перевернулся: ранняя ᴱQ. nó — «после, позади», ᴹQ. nó — «вчера-, *после», а поздняя Q. nó — «до (о времени); сзади (о месте)».",
+   "en": "The sense flipped: early ᴱQ. nó is “after, behind”, ᴹQ. nó “yester-, *after”, and late Q. nó “before (of time); at back (of place)”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1752260445",
+    "3574601937",
+    "2938382153"
+   ],
+   "ru": "Вечность обернулась верностью: ᴱQ. vorima «вечный», ᴹQ. vórima «непрерывный, длительный, повторяющийся», Q. vórima «верный».",
+   "en": "Eternity turned into fidelity: ᴱQ. vorima “everlasting”, ᴹQ. vórima “continuous, enduring, repeated”, Q. vórima “faithful”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1703939373",
+    "3221094975",
+    "2708240287",
+    "4227170687"
+   ],
+   "ru": "Ад сменился темницей: G. band и ᴱN. band значили «ад», N. bann — «принуждение, тюрьма», а поздняя S. band — «тюрьма, заточение, неволя».",
+   "en": "Hell became a prison: G. band and ᴱN. band meant “hell”, N. bann “duress, prison”, and late S. band “prison, custody, duress”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "737529881",
+    "3950605749"
+   ],
+   "ru": "Кровля легла на землю: G. teloth «кровля, навес, укрытие» превратилось в ᴱN. teloth «равнина».",
+   "en": "The roof came down to the ground: G. teloth “roofing, canopy, shelter” became ᴱN. teloth “plain”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "418152327",
+    "632659455",
+    "2369702793"
+   ],
+   "ru": "Языческий бог стал ангельским духом: ранняя ᴱQ. Ainu — «(языческий) бог», ᴹQ. Ainu — «святой, ангельский дух», Q. Ainu — «святой, дух».",
+   "en": "A pagan god became an angelic spirit: early ᴱQ. Ainu is “a (pagan) God”, ᴹQ. Ainu “holy one, angelic spirit”, Q. Ainu “holy one, spirit”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1330376823",
+    "1901624241",
+    "2694536069"
+   ],
+   "ru": "Указание превратилось в счёт: ранние ᴱQ. en «то, что у тебя; затем» и ᴱQ. enta «вон то (усилительное)» дали позднюю Q. enta «ещё один, другой».",
+   "en": "Pointing turned into counting: early ᴱQ. en “that by you; thereupon” and ᴱQ. enta “that there (emphatic)” gave late Q. enta “another, one more”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2363046263",
+    "315092493"
+   ],
+   "ru": "Пространство перешло во время: ᴹQ. en «там, вдали; вон то» стала поздней Q. en «вскоре затем».",
+   "en": "Space passed into time: ᴹQ. en “there, yonder, far away; that” became late Q. en “then soon”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1568294729",
+    "785480477"
+   ],
+   "ru": "Середина стала сердечностью: ᴹQ. holmo «из середины» в поздней концепции — Q. holmo «искренне, от души».",
+   "en": "The middle became the heart: ᴹQ. holmo “from the middle” is in the late conception Q. holmo “sincerely, heartily”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "4231086885",
+    "190402303",
+    "813920167"
+   ],
+   "ru": "Эфир разросся до целого: ᴱQ. ilu «эфир», ᴹQ. ilu «вселенная, мир», Q. ilu «всё, целое».",
+   "en": "Ether grew into the whole: ᴱQ. ilu “ether”, ᴹQ. ilu “universe, world”, Q. ilu “everything, all, the whole”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2893773993",
+    "3926616413"
+   ],
+   "ru": "Месяц стал оружием: ранняя ᴱQ. kú «серп луны» превратилась в ᴹQ. cú «лук».",
+   "en": "The moon became a weapon: early ᴱQ. kú “crescent moon” turned into ᴹQ. cú “bow”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1706458239",
+    "436495421"
+   ],
+   "ru": "Чародейство стало ремеслом: ранняя ᴱQ. kuru «магия, волшебство» и поздняя Q. curu «умение».",
+   "en": "Sorcery became craft: early ᴱQ. kuru “magic, wizardry” and late Q. curu “skill”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2832210867",
+    "3973901321"
+   ],
+   "ru": "Растение стало пауком: ранняя ᴱQ. liante «усик, лоза» — и ᴹQ. liantë «паук».",
+   "en": "A plant became a spider: early ᴱQ. liante “tendril, vine” versus ᴹQ. liantë “spider”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2544413919",
+    "2417608783"
+   ],
+   "ru": "Избыток стал благом: ранняя ᴱQ. mai «слишком много» и поздняя Q. mai «хорошо».",
+   "en": "Excess turned into good: early ᴱQ. mai “too much” and late Q. mai “well”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2812135357",
+    "131359355"
+   ],
+   "ru": "Мир сузился до дома: ранняя ᴱQ. marda «мир» и поздняя Q. mar(da) «жилище, (большой) дом, обиталище».",
+   "en": "The world shrank to a house: early ᴱQ. marda “world” and late Q. mar(da) “dwelling, (great) house, residence, home”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3229817131",
+    "409997195",
+    "3423653599"
+   ],
+   "ru": "Случай стал предначертанием: ранние ᴱQ. mart- «случаться» и ᴱQ. marta- «выпадать (о случае)» дали позднюю Q. marta- «определять, предрешать, предназначать».",
+   "en": "Chance became destiny: early ᴱQ. mart- “to happen” and ᴱQ. marta- “to chance” gave late Q. marta- “to define, decree, destine”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "552494695",
+    "893107199"
+   ],
+   "ru": "Клякса растеклась болотом: ᴹQ. motto «пятно, клякса» и поздняя Q. motto «топь, болото».",
+   "en": "A blot spread into a bog: ᴹQ. motto “blot” and late Q. motto “fen, marsh”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2337100093",
+    "1559656549"
+   ],
+   "ru": "Лес сменился долиной: ранняя ᴱQ. nan «лесная страна, *земля» и поздняя Q. nan(do) «(широкая) долина».",
+   "en": "Woodland gave way to a valley: early ᴱQ. nan “woodland, *land” and late Q. nan(do) “(wide) valley, vale”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1835647439",
+    "3169405565"
+   ],
+   "ru": "Полка стала ладонью: ранняя ᴱQ. palta «полка» и поздняя Q. palta «ладонь, плоская сторона руки».",
+   "en": "A shelf became a palm: early ᴱQ. palta “shelf” and late Q. palta “flat of the hand”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3728610229",
+    "465404597"
+   ],
+   "ru": "Замысел стал закреплением: ранняя ᴱQ. panya- «замышлять, устраивать, намереваться» и ᴹQ. panya- «закреплять, устанавливать».",
+   "en": "Intention became fixing: early ᴱQ. panya- “to plan, arrange, intend, mean” and ᴹQ. panya- “to fix, set”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1328597973",
+    "3777624811"
+   ],
+   "ru": "Хватание стало размахиванием: ᴹQ. raf- «выхватывать, хватать» и поздняя Q. raf- «махать, потрясать».",
+   "en": "Grabbing became brandishing: ᴹQ. raf- “to snatch, seize” and late Q. raf- “to wave, brandish”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1308677939",
+    "2301157183"
+   ],
+   "ru": "Свобода стала блужданием: ᴹQ. ranya «свободный» и поздняя Q. ranya «беспорядочное странствие».",
+   "en": "Freedom became wandering: ᴹQ. ranya “free” and late Q. ranya “erratic wandering”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "547673641",
+    "1278346367",
+    "321095681"
+   ],
+   "ru": "Один свет сменял другой: ранняя ᴱQ. silme — «сияние, серебро», ᴹQ. silme — «лунный свет, свет Сильпиона», поздняя Q. silmë — «звёздный свет».",
+   "en": "One light replaced another: early ᴱQ. silme is “gleaming, silver”, ᴹQ. silme “moonlight, light of Silpion”, late Q. silmë “starlight”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "4145928747",
+    "938134375",
+    "968583411"
+   ],
+   "ru": "Мысль стала письмом: ранняя ᴱQ. tengwe — «знание, понимание; идея, понятие», ᴹQ. tengwe — «письмо», поздняя Q. tengwë — «знак, примета; письмо».",
+   "en": "Thought became writing: early ᴱQ. tengwe is “knowledge, understanding; idea, notion”, ᴹQ. tengwe “writing”, late Q. tengwë “sign, token, indication; writing”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2722827143",
+    "2266844375"
+   ],
+   "ru": "Чувство стало языком: ранняя ᴱQ. tengwele «смысл, чувство» и поздняя Q. tengwelë «язык (общее понятие)».",
+   "en": "Sense became speech: early ᴱQ. tengwele “sense” and late Q. tengwelë “language (general term)”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1839065415",
+    "224176419"
+   ],
+   "ru": "Ресница стала пальцем: ранняя ᴱQ. tille «ресница» и поздняя Q. tillë «кончик, острие; в сложениях — палец руки или ноги».",
+   "en": "An eyelash became a finger: early ᴱQ. tille “eyelash” and late Q. tillë “tip, point; [in compounds] finger, toe”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2960666923",
+    "3581410859",
+    "1127545279"
+   ],
+   "ru": "Святость стала красотой: ранняя ᴱQ. vanya — «добрый (не злой), святой», ᴹQ. vanya — «прекрасный», поздняя Q. vanya — «прекрасный, незапятнанный; светловолосый».",
+   "en": "Holiness became beauty: early ᴱQ. vanya is “good (not evil), holy”, ᴹQ. vanya “beautiful, fair”, late Q. vanya “fair, beautiful, unmarred; fair-haired”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "688523783",
+    "939145087"
+   ],
+   "ru": "Анатомия стала доблестью: ранняя ᴱQ. vie «*пенис» и ᴹQ. vië «мужественность, сила».",
+   "en": "Anatomy became virtue: early ᴱQ. vie “teors, *penis” and ᴹQ. vië “manhood, vigour”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2882030291",
+    "3902286425",
+    "1506435823",
+    "1933822795"
+   ],
+   "ru": "Стон стал приветствием: G. ai — «о!», ᴱN. ai — «крик боли или скорби», N. ai — «привет», S. ai — «привет; вот ты где».",
+   "en": "A groan became a greeting: G. ai is “oh!”, ᴱN. ai “cry of pain or woe”, N. ai “hail”, S. ai “hail; ha, there you are”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2356625351",
+    "1263784737"
+   ],
+   "ru": "Доспех стал телом: G. ammos «кольчуга, панцирь, кираса» в поздней реконструкции ᴺS. ammos — «*грудь».",
+   "en": "Armour became the body: G. ammos “byrne, hauberk, cuirass” became the reconstructed ᴺS. ammos “*breast, chest”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "774093347",
+    "1195288899",
+    "2937585315"
+   ],
+   "ru": "Свет стал скоростью: ᴱN. celeg «мерцающий, играющий светом», N. celeg «быстрый, проворный», S. celeg «*поспешный».",
+   "en": "Light became speed: ᴱN. celeg “lambent”, N. celeg “swift, agile”, S. celeg “*hasty”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1237267297",
+    "733464781",
+    "2500639107"
+   ],
+   "ru": "Жажда стала зиянием: ᴱN. faug и N. faug значили «жаждущий», а поздняя S. faug — «зияние, зев».",
+   "en": "Thirst became a gaping mouth: ᴱN. faug and N. faug meant “thirsty”, late S. faug “gape”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2742237609",
+    "1043006585",
+    "3924721813",
+    "2198351911"
+   ],
+   "ru": "Ненависть стала шумом: G. glâm и ᴱN. glam(m) — «ненависть», N. glamm — «крик, нестройный шум; варварская речь», S. glam — «гам, рёв зверей».",
+   "en": "Hatred became noise: G. glâm and ᴱN. glam(m) are “hatred”, N. glamm “shouting, confused noise; barbarous speech”, S. glam “din, uproar, the bellowing of beasts”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1935921799",
+    "462730299",
+    "1108144049"
+   ],
+   "ru": "Мудрость потемнела: ᴱN. gûl — «мудрость», N. gûl — «магия», поздняя S. gûl — «чёрное искусство, колдовство, (злое) знание».",
+   "en": "Wisdom darkened: ᴱN. gûl is “wisdom”, N. gûl “magic”, late S. gûl “black arts, sorcery, (evil) knowledge”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2245264645",
+    "3148908065"
+   ],
+   "ru": "Ощущение стало учёностью: G. ist «чувство, ощущение; понятие» и N. ist «знание, учение».",
+   "en": "Sensation became learning: G. ist “feeling, sensation; notion” and N. ist “lore, knowledge”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "526406801",
+    "2293581127"
+   ],
+   "ru": "Песок обратился пеплом: N. lith «песок» и поздняя S. lith «пепел».",
+   "en": "Sand turned to ash: N. lith “sand” and late S. lith “ash”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2611343695",
+    "1084218989"
+   ],
+   "ru": "Власть стала насилием: G. maitha- «править, владеть, держать» и ᴱN. maitha- «похищать, насиловать».",
+   "en": "Rule became rape: G. maitha- “to rule, govern, wield control” and ᴱN. maitha- “to ravish”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "758172077",
+    "3281616511"
+   ],
+   "ru": "Луг стал мысом: G. ness «заливной луг; высокая трава» и поздняя S. ness «мыс».",
+   "en": "A meadow became a headland: G. ness “water meadow; long grass” and late S. ness “headland”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2554173913",
+    "2557917401"
+   ],
+   "ru": "Эльф стал кем угодно: N. penn «эльф» и поздняя S. pen «некто, кто-нибудь, один».",
+   "en": "An Elf became anybody: N. penn “Elf” and late S. pen “one, somebody, anybody”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "457185151",
+    "1272639225"
+   ],
+   "ru": "Весло стало прибоем: G. plados «весло» и ᴱN. plados «прибой, край земли».",
+   "en": "An oar became the surf: G. plados “oar” and ᴱN. plados “surf, land’s edge”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "4195216183",
+    "1667426933"
+   ],
+   "ru": "Река стала улицей: N. rath «русло, ложе реки» и поздняя S. rath «улица».",
+   "en": "A river became a street: N. rath “course, river-bed” and late S. rath “street”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1025494469",
+    "2792669695"
+   ],
+   "ru": "Пещера раскрылась небом: N. rond «пещера» и поздняя S. rond «сводчатая кровля, сводчатый покой; небеса как кровля мира».",
+   "en": "A cave opened into the sky: N. rond “cave” and late S. rond “vaulted roof; vaulted chamber; heavens”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2342768847",
+    "3070461551"
+   ],
+   "ru": "Лесная фея стала дятлом: G. tavor «лесная фея» и N. tavor «дятел, стукач».",
+   "en": "A wood fay became a woodpecker: G. tavor “wood fay” and N. tavor “woodpecker, knocker”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "931048747",
+    "1652312361",
+    "3394608927"
+   ],
+   "ru": "Толпа стала гнётом: G. thang «толпа, давка, стадо», N. thang «принуждение, нужда, угнетение», S. thang «гнёт, давление».",
+   "en": "A crowd became oppression: G. thang “a crowd, crush, herd”, N. thang “compulsion, duress, need, oppression”, S. thang “oppression, pressure”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2304583973",
+    "2950002373"
+   ],
+   "ru": "Запах стал тьмой: N. thû «смрад» и поздняя S. thû «ужасная тьма, чёрная мгла».",
+   "en": "A smell became darkness: N. thû “stench” and late S. thû “horrible darkness, black mist”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1109865137",
+    "619118137",
+    "18160847"
+   ],
+   "ru": "Солнце стало огнём: ᴱN. úr — «солнце», а N. ûr и S. ûr — «огонь».",
+   "en": "The sun became fire: ᴱN. úr is “sun”, while N. ûr and S. ûr are “fire”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1690091855",
+    "1353450485"
+   ],
+   "ru": "Королева стала высотой: ᴹ√BARATH «*королева» и поздний √BARATH «высота в соединении с силой, величиной, величием».",
+   "en": "A queen became height: ᴹ√BARATH “*queen” and late √BARATH “height combined with strength/size/majesty”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2278767327",
+    "2377048185",
+    "2128212645"
+   ],
+   "ru": "Тень стала величием: ᴹ√DAY значил «тень», ᴹ√DAƷ — «великий», а поздний √DAY — «*великий».",
+   "en": "Shadow became greatness: ᴹ√DAY meant “shadow”, ᴹ√DAƷ “great”, and late √DAY “*great”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1855309421",
+    "464085607",
+    "3135262111"
+   ],
+   "ru": "Дерево стало свойством: ранний ᴱ√NDOÐO и средний ᴹ√DORON — «дуб», поздний √DOR — «твёрдый, жёсткий, иссохший, неподатливый».",
+   "en": "A tree became a quality: early ᴱ√NDOÐO and middle ᴹ√DORON are “oak”, late √DOR “hard, tough, dried up, unyielding”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2131119581",
+    "3103719119"
+   ],
+   "ru": "Холод стал отвращением: ранний ᴱ√DYELE «*холодный» и ᴹ√DYEL «испытывать страх и омерзение; гнушаться».",
+   "en": "Cold became loathing: early ᴱ√DYELE “*cold” and ᴹ√DYEL “feel fear and disgust; abhor”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1252963125",
+    "1043573163"
+   ],
+   "ru": "Вяз стал цветком: ᴹ√(L)ALAM «вяз» и поздний √GALAB «цветок».",
+   "en": "An elm became a flower: ᴹ√(L)ALAM “elm-tree” and late √GALAB “flower”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2869530125",
+    "1918614959",
+    "3868478593"
+   ],
+   "ru": "Вода стала ужасом: ранний ᴱ√AYA(LA) — «озеро», поздний √AY(AR) — «море», а √GAY(AR) — «трепет, ужас; поражать; море».",
+   "en": "Water became awe: early ᴱ√AYA(LA) is “lake”, late √AY(AR) “sea”, and √GAY(AR) “awe, dread; astound, make aghast; sea”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1045759391",
+    "2677449579"
+   ],
+   "ru": "Масляный блеск стал молоком: ранний ᴱ√ILI «блестеть маслянисто» и поздний ᴺ√ILIM «молоко».",
+   "en": "An oily gleam became milk: early ᴱ√ILI “shine oily” and reconstructed ᴺ√ILIM “milk”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1210961983",
+    "2268960111",
+    "4067558933"
+   ],
+   "ru": "Малое стало высшим: ранний ᴱ√INI — «малый», ᴹ√ING — «первый, передний», поздний √ING — «*высший, вершина».",
+   "en": "The small became the highest: early ᴱ√INI is “small”, ᴹ√ING “first, foremost”, late √ING “*highest, top”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3207293553",
+    "1188333779"
+   ],
+   "ru": "Дерзость стала приказом: ᴹ√KAN «сметь» и поздний √KAN «громко кричать; повелевать; вести, править».",
+   "en": "Daring became command: ᴹ√KAN “dare” and late √KAN “cry aloud; command; lead, rule”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "4037497523",
+    "2438873117"
+   ],
+   "ru": "Щипок стал речью: ранний ᴱ√KṚPṚ «щипать» и поздний √KARAP «*разговор, речь».",
+   "en": "Plucking became speech: early ᴱ√KṚPṚ “pluck” and late √KARAP “*talk, speech”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2491475691",
+    "2999839153"
+   ],
+   "ru": "Покой стал тайником: ᴹ√KHAW «отдыхать, лежать спокойно» и поздний √KHAW «укрывать, прятать, откладывать про запас».",
+   "en": "Rest became concealment: ᴹ√KHAW “rest, lie at ease” and late √KHAW “cover up, hide away, lay in store”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1965716919",
+    "3822814567",
+    "3996630621"
+   ],
+   "ru": "Потомство стало следованием: ранний ᴱ√HILI — «*юность, потомство», а ᴹ√KHIL и √KHIL — «следовать (за)».",
+   "en": "Offspring became following: early ᴱ√HILI is “*youth, offspring”, while ᴹ√KHIL and √KHIL are “follow (behind)”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2381653809",
+    "2449292609",
+    "471145475"
+   ],
+   "ru": "Край, деление, выбор: ранний ᴱ√KILI — «край», ᴹ√KIL — «делить», поздний √KIL — «выбирать».",
+   "en": "Edge, division, choice: early ᴱ√KILI is “edge”, ᴹ√KIL “divide”, late √KIL “choose, select”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1611492505",
+    "4192103905",
+    "1358649187"
+   ],
+   "ru": "Внимание, находка, край: ранний ᴱ√GIMI — «*внимать», ᴹ√KIM — «натыкаться, находить», поздний √KIM — «край, кромка».",
+   "en": "Heed, finding, brink: early ᴱ√GIMI is “*heed, pay attention”, ᴹ√KIM “light on, find, come by”, late √KIM “edge, brink of”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3773988493",
+    "1156944027"
+   ],
+   "ru": "Народ стал речью: ᴹ√KWEN(ED) «эльф» и поздний √KWENED «произнесённый, членораздельный».",
+   "en": "A people became speech: ᴹ√KWEN(ED) “Elf” and late √KWENED “spoken, articulate”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "848307903",
+    "1267998543",
+    "2788343861"
+   ],
+   "ru": "Зверь стал звуком: ранний ᴱ√LAMA — «*животное», а ᴹ√LAM и √LAM — «звук (нечленораздельный)».",
+   "en": "A beast became a sound: early ᴱ√LAMA is “*animal”, while ᴹ√LAM and √LAM are “(inarticulate voiced) sound”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "258770271",
+    "2201465135",
+    "1155887701"
+   ],
+   "ru": "Объятие, младенец, сгиб: ранний ᴱ√LAPA — «обёртывать», ᴹ√LAP — «*младенец», поздний √LAP — «складывать, сгибать».",
+   "en": "Wrap, babe, fold: early ᴱ√LAPA is “enfold”, ᴹ√LAP “*babe”, late √LAP “fold, bend”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "425887345",
+    "3605272593",
+    "1814927281",
+    "512164691",
+    "612862513"
+   ],
+   "ru": "Половина стала пятёркой: ранние ᴱ√LEFE и ᴱ√LEHE — «половина», ᴱ√LEǶE — «половина; *пять», а ᴹ√LEPEN и √LEPEN — «пять».",
+   "en": "Half became five: early ᴱ√LEFE and ᴱ√LEHE are “half”, ᴱ√LEǶE “half; *five”, while ᴹ√LEPEN and √LEPEN are “five”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3345260113",
+    "1714761307"
+   ],
+   "ru": "Сердце стало печенью: ранний ᴱ√LEFE «*сердце» и поздний ᴺ√LEPH «печень».",
+   "en": "The heart became the liver: early ᴱ√LEFE “*heart” and reconstructed ᴺ√LEPH “liver”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1724716143",
+    "634119487",
+    "2213706821"
+   ],
+   "ru": "Капля, вино, масло: ранний ᴱ√LIPI — «*капать», ᴹ√LIP — «*вино», поздний √LIP — «масло».",
+   "en": "Drip, wine, oil: early ᴱ√LIPI is “*drip, drop”, ᴹ√LIP “*wine”, late √LIP “oil”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2615802493",
+    "2552023595",
+    "3938142681"
+   ],
+   "ru": "Изгиб стал драконом и снова изгибом: ранний ᴱ√LOKO — «вить, закручивать», ᴹ√LOK — «великий змей, дракон», поздний √LOK — «сгибать, петля».",
+   "en": "A curl became a dragon and a curl again: early ᴱ√LOKO is “twine, twist, curl”, ᴹ√LOK “great serpent, dragon”, late √LOK “bend, loop”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "829587833",
+    "3596524575",
+    "2822647459"
+   ],
+   "ru": "От верблюда остался лишь горб: ранний ᴱ√ULUN(T) — «*верблюд», а ᴹ√LUB и √LUB — «ком, глыба».",
+   "en": "Of the camel only the hump remained: early ᴱ√ULUN(T) is “*camel”, while ᴹ√LUB and √LUB are “lump”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2464388553",
+    "297237175",
+    "1510102989"
+   ],
+   "ru": "Слизь, чары, тяга: ранний ᴱ√LUKU — «*слизь, грязь», ᴹ√LUK — «магия, чары», поздний √LUK — «тащить, волочить».",
+   "en": "Slime, spell, haul: early ᴱ√LUKU is “*slime, mud”, ᴹ√LUK “magic, enchantment”, late √LUK “haul, drag”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3499375961",
+    "4245797099"
+   ],
+   "ru": "Пользование стало благополучием: ᴹ√MAG «пользоваться, обращаться» и поздний √MAG «хороший (телесно); процветать».",
+   "en": "Use became wellbeing: ᴹ√MAG “use, handle” and late √MAG “good (physically); to thrive”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1294103135",
+    "2946846635",
+    "3548415883"
+   ],
+   "ru": "Случай стал роком: ранний ᴱ√M(B)ṚTṚ — «случай», ᴹ√MBARAT — «судьба», поздний √M(B)ARAT — «рок, судьба».",
+   "en": "Chance became doom: early ᴱ√M(B)ṚTṚ is “chance”, ᴹ√MBARAT “fate”, late √M(B)ARAT “doom, fate”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1562217667",
+    "44694637",
+    "1988701929"
+   ],
+   "ru": "Пламя стало мощью: ранний ᴱ√(M)BELEKE — «*пламя», поздние √MELEK и √MBELEK — «могучий, сильный, великий».",
+   "en": "Flame became might: early ᴱ√(M)BELEKE is “*flame”, late √MELEK and √MBELEK “mighty, powerful, strong, great”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1457434467",
+    "2471647651",
+    "1528349375"
+   ],
+   "ru": "Сумерки стали трясиной: ранний ᴱ√MBAÞA — «*сумерки», ᴹ√MBOTH — «*лужа, пруд», поздний √MOT — «топь, болото».",
+   "en": "Dusk became a bog: early ᴱ√MBAÞA is “*dusk”, ᴹ√MBOTH “*pool”, late √MOT “fen, marsh”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "4142677527",
+    "557595861",
+    "1246980477",
+    "2926213191"
+   ],
+   "ru": "Башня стала единицей: ранние ᴱ√MĪ — «*один» и ᴱ√MINI — «*башня», ᴹ√MIN — «стоять особняком, выдаваться», поздний √MIN — «один, первый в ряду».",
+   "en": "A tower became a unit: early ᴱ√MĪ “*one” and ᴱ√MINI “*tower”, ᴹ√MIN “stand alone, stick out”, late √MIN “one, first of a series”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1460803565",
+    "3923258365",
+    "2181260743"
+   ],
+   "ru": "Улыбка стала ценностью: ранний ᴱ√MIRI — «улыбка», ᴹ√MIR — «*драгоценный», поздний √MIR — «драгоценный; ценить».",
+   "en": "A smile became a treasure: early ᴱ√MIRI is “smile”, ᴹ√MIR “*precious”, late √MIR “precious; esteem, value”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2771484127",
+    "1517198753"
+   ],
+   "ru": "Рытьё стало головой: ранний ᴱ√NDOLO «копать» и ᴹ√NDOL «*голова».",
+   "en": "Digging became a head: early ᴱ√NDOLO “delve” and ᴹ√NDOL “*head”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "133290863",
+    "3684699955"
+   ],
+   "ru": "Покорность стала любовью: ᴹ√N(D)UR «склоняться, повиноваться, служить; темнеть» и поздний √(N)DUR «любовь, особая забота».",
+   "en": "Submission became love: ᴹ√N(D)UR “bow down, obey, serve; grow dark” and late √(N)DUR “love, feeling of special concern, care”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "4183444391",
+    "495972983",
+    "962324493"
+   ],
+   "ru": "Острие стало тройкой: ранний ᴱ√NELE — «остриё», а ᴹ√NEL и √NEL — «три».",
+   "en": "A point became a three: early ᴱ√NELE is “point”, while ᴹ√NEL and √NEL are “three”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2375966251",
+    "73029297"
+   ],
+   "ru": "Цвет стал хрупкостью: ранний ᴱ√NINI «*синий» и ᴹ√NINDI «хрупкий, тонкий».",
+   "en": "A colour became fragility: early ᴱ√NINI “*blue” and ᴹ√NINDI “fragile, thin”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1242798051",
+    "3563822803",
+    "964770057"
+   ],
+   "ru": "Обоняние стало мудростью: ранние ᴱ√NUSU и ᴱ√NUFU — «*запах», ᴹ√NUS — «смысл, мудрость».",
+   "en": "Smell became wisdom: early ᴱ√NUSU and ᴱ√NUFU are “*smell”, ᴹ√NUS “sense, wisdom”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1880385691",
+    "3808726429"
+   ],
+   "ru": "Зад стал передом: ранний ᴱ√POT-I «*сзади, позади, после» и поздний √OPO «впереди, перед (о месте)».",
+   "en": "Behind became before: early ᴱ√POT-I “*back, behind, after” and late √OPO “before of place, ahead, in front”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3944709119",
+    "2512438663",
+    "2002947343"
+   ],
+   "ru": "Стук стал семёркой: ранний ᴱ√OTO — «стучать», а ᴹ√OT/OTOS/OTOK и √OTOS/OTOK — «семь».",
+   "en": "A knock became seven: early ᴱ√OTO is “knock”, while ᴹ√OT/OTOS/OTOK and √OTOS/OTOK are “seven”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1757638881",
+    "2373452371"
+   ],
+   "ru": "Мостовая стала затвором: ранний ᴱ√PAKA «*мостовая» и поздний √PAK «закрывать, запирать».",
+   "en": "Pavement became closure: early ᴱ√PAKA “*pavement” and late √PAK “close, shut”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3817098533",
+    "2056783583"
+   ],
+   "ru": "Сияние стало духом: ᴹ√PHAY «излучать, испускать лучи света» и поздний √PHAY «дух».",
+   "en": "Radiance became spirit: ᴹ√PHAY “radiate, send out rays of light” and late √PHAY “spirit”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "4237444787",
+    "94769613",
+    "274140471"
+   ],
+   "ru": "Тьма стала выдохом: ранний ᴱ√ǶUẎU и средний ᴹ√PHUY — «*тьма», поздний √PHUY — «выдыхать».",
+   "en": "Darkness became breath: early ᴱ√ǶUẎU and middle ᴹ√PHUY are “*darkness”, late √PHUY “breathe out”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3193319325",
+    "3174096191",
+    "3196066717"
+   ],
+   "ru": "Мост стал восхождением: ранний ᴱ√RAÞA — «*арка, мост», а ᴹ√RAP и √RAP — «карабкаться».",
+   "en": "A bridge became a climb: early ᴱ√RAÞA is “*arch, bridge”, while ᴹ√RAP and √RAP are “climb”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "4149337363",
+    "1616448669",
+    "337340035"
+   ],
+   "ru": "Охота стала рёвом: ранние ᴱ√RAVA «*охотиться» и ᴱ√RAẆA «*мчаться, гнаться» и ᴹ√RAW «*рёв».",
+   "en": "The hunt became a roar: early ᴱ√RAVA “*hunt” and ᴱ√RAẆA “*rush, run, chase” and ᴹ√RAW “*roar”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "16705603",
+    "2600664849",
+    "3163621569"
+   ],
+   "ru": "Камень стал письмом: ᴹ√SAR — «*камень», поздние √SYAR и √SAR — «процарапывать, надрезать; писать».",
+   "en": "Stone became writing: ᴹ√SAR is “*stone”, late √SYAR and √SAR “score, incise; write”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1301803855",
+    "2958641403"
+   ],
+   "ru": "Единение стало пауком: ранний ᴱ√LIYA «соединять многое в одно» и ᴹ√SLIG «*сплетать, нить; паук».",
+   "en": "Union became a spider: early ᴱ√LIYA “unite many as one” and ᴹ√SLIG “*entwine, thread; spider”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1126335679",
+    "1692890117"
+   ],
+   "ru": "Белизна стала покровом: ᴹ√SPAN «белый» и поздний √SPAN «покрывать, завешивать, скрывать».",
+   "en": "Whiteness became a veil: ᴹ√SPAN “white” and late √SPAN “cover, veil, cloak, conceal”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1751922493",
+    "2732089993"
+   ],
+   "ru": "Покой стал древесиной: ранний ᴱ√SAMA «*комната; устраивать» и ᴹ√STAB «*дерево (древесина)».",
+   "en": "A chamber became timber: early ᴱ√SAMA “*chamber; arrange” and ᴹ√STAB “*wood”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "270011747",
+    "482541777"
+   ],
+   "ru": "Осязание стало направлением: ранний ᴱ√TENE «трогать, ощущать» и поздний √TEN «направление; указывать; цель».",
+   "en": "Touch became direction: early ᴱ√TENE “touch, feel” and late √TEN “direction; point (toward); end aimed at”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2288411681",
+    "4175113469",
+    "781413727"
+   ],
+   "ru": "Знание стало знаком: ранний ᴱ√TEŊE — «знать, понимать», поздние √TEW и √TEÑ — «показывать, обозначать, указывать».",
+   "en": "Knowing became signifying: early ᴱ√TEŊE is “know, understand”, late √TEW and √TEÑ “show, sign, indicate, signify”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "489611173",
+    "311967295"
+   ],
+   "ru": "Движение вперёд стало помощью: ᴹ√THA «вперёд» и поздний √THĀ/ATHA «облегчать, утешать, исцелять; помогать, соглашаться».",
+   "en": "Forward motion became help: ᴹ√THA “forward” and late √THĀ/ATHA “ease, comfort, heal; be helpful, agree”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "685705215",
+    "4238315533"
+   ],
+   "ru": "Мерцание стало металлом: ранний ᴱ√SṆTYṆ «мерцать» и ᴹ√TINKŌ «металл».",
+   "en": "A twinkle became metal: early ᴱ√SṆTYṆ “twinkle” and ᴹ√TINKŌ “metal”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3141449755",
+    "3652819447",
+    "232874441"
+   ],
+   "ru": "Паук стал мраком и снова пауком: ранний ᴱ√GUŊU — «*паук», ᴹ√UÑG — «*мрак», поздний √UÑG — «паук».",
+   "en": "A spider became gloom and a spider again: early ᴱ√GUŊU is “*spider”, ᴹ√UÑG “*gloom”, late √UÑG “spider”."
+  },
+  {
    "kind": "named",
    "ids": [
     "1223050479",

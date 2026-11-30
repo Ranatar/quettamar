@@ -2326,6 +2326,121 @@
    "en": "Q. linda “beautiful (of sound), melodious”, but also “soft, gentle, light”: from √LIN² “sing” via ✶lindā “sweet sounding”, a quality of sound widens into softness and lightness in general."
   },
   {
+   "kind": "shift",
+   "ids": [
+    "3955480101"
+   ],
+   "ru": "Чудовище — «знамение», как латинское monstrum: ᴱQ. fandor (fandos) «чудовище» выведено из ᴱ√FṆÐṆ, корня, от которого и fando «знамение, предвестие», поэтому Штрак предполагает у него смысл «*зловещий» (QL/38).",
+   "en": "A monster is a “portent”, like Latin monstrum: ᴱQ. fandor (fandos) “monster” is from ᴱ√FṆÐṆ, the root also of fando “portent, omen”, which is why Strack suggests a sense “*omen, ominous” for it (QL/38)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3574935753"
+   ],
+   "ru": "Узкое — то, что проходит сквозь цедилку: ᴱQ. kolwa «узкий, тонкий» стоит в «Лексиконе квенья» под ранним корнем ᴱ√KOLO¹ «процеживать» (QL/47).",
+   "en": "Narrow is what passes through a strainer: ᴱQ. kolwa “narrow, thin” is listed in the Qenya Lexicon under the early root ᴱ√KOLO¹ “to strain through” (QL/47)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "11657865"
+   ],
+   "ru": "Блуждать — от «шири, плоскости»: ᴱQ. palava- «сбиваться с пути, бродить» стоит под ранним ᴱ√PALA вместе с palis «лужайка», palta «полка» и Palúrin «Широкий мир» (QL/71); быть может, скитание мыслилось как ход по широкой равнине.",
+   "en": "To wander from “flatness, width”: ᴱQ. palava- “to stray, wander” stands under early ᴱ√PALA together with palis “sward”, palta “shelf” and Palúrin “Wide World” (QL/71); perhaps straying was pictured as roaming a wide plain."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "573246527"
+   ],
+   "ru": "Лёд — «звенящий»: ᴱQ. yalka «лёд» выведен из раннего ᴱ√ẎALA «звенеть, гулко звучать», от которого и yalle «гулкий звон» (QL/105); позже Толкин оставил для льда helke, а yalka, видимо, отбросил.",
+   "en": "Ice as “the ringing one”: ᴱQ. yalka “ice” is derived from the early root ᴱ√ẎALA “ring, sound hollow”, which also gave yalle “a hollow ring” (QL/105); later Tolkien kept helke for ice and seems to have abandoned yalka."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1216655801",
+    "3066046823",
+    "3458841921"
+   ],
+   "ru": "Высокий — «восседающий, как на престоле»: G. annor(in) «высокий, возвышенный» Толкин в «Гномском лексиконе» отсылает к doros «престол» и dorn «сиденье» от ᴱ√ÐORO «сидеть»; в поздних листках вариант annuir выведен из ᴱ✶amsŏrı̯a — быть может, «сидящий наверху» (GL/19; PE13/110).",
+   "en": "Lofty as “enthroned”: Tolkien’s Gnomish Lexicon refers G. annor(in) “lofty” to doros “throne” and dorn “seat” from ᴱ√ÐORO “sit”; in the later slips the variant annuir is derived from ᴱ✶amsŏrı̯a, perhaps “sitting up high” (GL/19; PE13/110)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2077489887",
+    "2876508623"
+   ],
+   "ru": "Каирн — «воздвигнутое»: G. dal «каирн» стоит в «Гномском лексиконе» рядом с dalech «(стоячий) камень» и daltha- «воздвигать, ставить», и потому, по мнению Штрака, быть может, восходит к ᴱ√TALA (*DALA) «опора» (GL/29; QL/88).",
+   "en": "A cairn as “something set up”: G. dal “cairn” stands in the Gnomish Lexicon beside dalech “(upright) stone” and daltha- “to erect, set up”, and so, in Strack’s view, may go back to ᴱ√TALA (*DALA) “support” (GL/29; QL/88)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "53734617",
+    "1163665003"
+   ],
+   "ru": "Безопасное — «мягкое, кроткое»: G. muin «безопасный, надёжный» стоит в одном гнезде с muig «мягкий, кроткий» и muis «мягкость, нежность»; их общий корень Штрак восстанавливает как ᴱ√MOYO «*мягкий, кроткий» (GL/58).",
+   "en": "Safety as softness: G. muin “safe, secure” belongs to one family with muig “soft, gentle” and muis “softness, tenderness”, whose common root Strack reconstructs as ᴱ√MOYO “*soft, gentle” (GL/58)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2044653639",
+    "1243175491"
+   ],
+   "ru": "Моча — «горькая»: G. piglin «моча», по мнению Штрака, вероятно, восходит к ᴱ√PIQI, чьи квенийские производные — ᴱQ. píqa «горький» и piqis(se) «горе», а гномское — pigwa «горький» (GL/64; QL/74).",
+   "en": "Urine as “the bitter”: in Strack’s view G. piglin “urine” is probably based on ᴱ√PIQI, whose Qenya derivatives are ᴱQ. píqa “bitter” and piqis(se) “grief”, with Gnomish pigwa “bitter” (GL/64; QL/74)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "227651571",
+    "2255543657"
+   ],
+   "ru": "Дух — просто «сущий»: Q. ëala «дух (невоплощённый), существо» — причастие на -(i)la от ëa- «существовать, быть в мире»; бестелесного духа, в отличие от fëa, назвали тем лишь, что он есть (MR/165, 470).",
+   "en": "A spirit is simply “one that exists”: Q. ëala “spirit (not incarnate), being” is the -(i)la participle of ëa- “to be, exist (in the world)”; the bodiless spirit, unlike the fëa, is named only for the fact that it is (MR/165, 470)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "694581347",
+    "3365154725"
+   ],
+   "ru": "Запрет — выставленная вперёд ладонь: S. ablad и T. aplat «запрет, отказ» восходят к ✶ap’lata, перестановкой звуков из ✶palátā «плоская сторона руки, ладонь»; по Толкину, ладонью, выставленной вперёд, эльфы запрещали действие или отклоняли просьбу (VT47/8, 13).",
+   "en": "Prohibition is a palm thrust forward: S. ablad and T. aplat “prohibition, refusal” go back to ✶ap’lata, a displaced form of ✶palátā “flat of the hand”; according to Tolkien, the Elves forbade an action or refused a plea with the palm held forward (VT47/8, 13)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1583260159"
+   ],
+   "ru": "Восток — «то, что позади»: дориатское Ilk. radhon «восток» выведено из ᴹ√RAD «назад, возвращаться» (Ety/RAD); по догадке Фаускангера, которую приводит Штрак, эльфы, определяя стороны света, стояли лицом на запад, и восток оказывался у них за спиной.",
+   "en": "The east is “what lies behind”: Doriathrin Ilk. radhon “east” is derived from ᴹ√RAD “back, return” (Ety/RAD); as Fauskanger suggested, cited by Strack, the Elves faced West when marking directions, so the East was behind them."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "3076857905",
+    "1866647771",
+    "2517110609"
+   ],
+   "ru": "Перо и стрела из одного корня: ранний безглоссный ᴱ√PILI² дал ᴱQ. pilin «перо» и pilna «стрела», его поздняя итерация ᴹ√PILIN — ᴹQ. pilin «стрела», а в «Склонении существительных» рядом стоит ᴹQ. pilen «перо»; быть может, стрела названа по своему оперению (QL/74; PE21/33–34).",
+   "en": "Feather and arrow from one root: the early unglossed ᴱ√PILI² gave ᴱQ. pilin “feather” and pilna “arrow”, its later iteration ᴹ√PILIN gave ᴹQ. pilin “arrow”, while the Declension of Nouns has ᴹQ. pilen “feather”; perhaps the arrow is named for its fletching (QL/74; PE21/33–34)."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "149105095",
+    "4183444391",
+    "3737453239"
+   ],
+   "ru": "Бук — от «острия»: в «Qenya Lexicon» ᴱQ. neldor «бук» стоит под ранним корнем ᴱ√NELE «остриё, точка» рядом с nele «зуб» и nelt «угол», и гномское G. deldron «бук» почти наверняка восходит к усиленной форме ndel- того же корня; быть может, по острым трёхгранным орешкам — объяснения Толкин не дал, а позже neldor стал «трёхствольным» деревом от корня «три» (QL/65; GL/30).",
+   "en": "The beech from a “point”: in the Qenya Lexicon ᴱQ. neldor “beech” stands under the early root ᴱ√NELE “point” beside nele “tooth” and nelt “corner”, and Gnomish G. deldron “beech” almost certainly goes back to a strengthened ndel- of the same root; perhaps for its sharp three-edged nuts, though Tolkien gave no explanation, and later neldor became the “three-trunked” tree from the root for “three” (QL/65; GL/30)."
+  },
+  {
    "kind": "drift",
    "ids": [
     "270459911",
@@ -3908,6 +4023,191 @@
    ],
    "ru": "Родительный предлог превратился в направительный: G. a и N. a(n) «(принадлежащий) чему-л., из» в ранних концепциях — и S. an «к, для» в поздней.",
    "en": "A genitive preposition became a directional one: G. a and N. a(n) “of” in the earlier conceptions, and S. an “to, for” in the late one."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3940319805"
+   ],
+   "ru": "Строить стало бить: ᴱQ. tump- в «Qenya Lexicon» — «строить» от ᴱ√TṂPṂ того же значения (QL/93), а в «Early Qenya Grammar» при той же деривации — «бить» (PE14/58); по мнению Штрака, корень родствен ᴱ√TAMA «(бить) плавить, ковать».",
+   "en": "Building became beating: ᴱQ. tump- in the Qenya Lexicon is “build” from ᴱ√TṂPṂ of the same meaning (QL/93), while in the Early Qenya Grammar, with the same derivation, it is “beat” (PE14/58); in Strack’s view the root is akin to ᴱ√TAMA “(beat) smelt, forge”."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "156962147",
+    "776812353"
+   ],
+   "ru": "Суша стала простынёй: ᴱQ. talat «суша» в ранних словниках 1920-х и ᴹQ. talat «простыня» в «Склонении существительных» начала 1930-х; происхождение второго, по Штраку, неясно (PE16/139; PE21/33).",
+   "en": "Dry land became a sheet: ᴱQ. talat “dry land” in the Early Qenya Word-lists of the 1920s and ᴹQ. talat “sheet” in the Declension of Nouns of the early 1930s, the latter of unclear derivation according to Strack (PE16/139; PE21/33)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1434550297",
+    "4293989811"
+   ],
+   "ru": "Змея стала рыбой: ᴱQ. lingwe (lingo) «змея», позже «червь», в «Лексиконе квенья» и ᴹQ. lingwe «рыба» под ᴹ√LIW в «Этимологиях» — хотя рыбой в ранней концепции была ingwe (QL/54; Ety/LIW).",
+   "en": "A snake became a fish: ᴱQ. lingwe (lingo) “snake”, later “worm”, in the Qenya Lexicon and ᴹQ. lingwe “fish” under ᴹ√LIW in the Etymologies, though the early word for fish was ingwe (QL/54; Ety/LIW)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3764453901",
+    "2470893287",
+    "902719883"
+   ],
+   "ru": "Почтение стало обороной: G. gartha- «восхищаться, питать привязанность или уважение», ᴱN. gartha- «ставить, назначать» и N. gartha- «защищать, хранить» — по мнению Штрака, от трёх разных корней (GL/42; PE13/161; EtyAC/GAR).",
+   "en": "Esteem became defence: G. gartha- “to admire, have affection or respect for”, ᴱN. gartha- “to set, put in position, appoint” and N. gartha- “to defend, keep”, from three different roots according to Strack (GL/42; PE13/161; EtyAC/GAR)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "165518329",
+    "2611912093"
+   ],
+   "ru": "Перворождённые стали звёздным народом: в отвергнутой статье «Этимологий» имя эльфов ᴹ✶edēlā (> eleda) значило «перворождённый, старший» от ᴹ√EDE(L) «предшествовать, выходить вперёд», а в принятой ᴹ✶eledā — «звёздный народ, эльф» от ELED (EtyAC/EDE; Ety/ELED).",
+   "en": "The Firstborn became the Star-folk: in a rejected entry of the Etymologies the name of the Elves ᴹ✶edēlā (> eleda) meant “firstborn, eldest” from ᴹ√EDE(L) “precede, come forward”, while the accepted ᴹ✶eledā is “Star-folk, Elf” from ELED (EtyAC/EDE; Ety/ELED)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "405874769",
+    "2801522269"
+   ],
+   "ru": "Стоять лицом к лицу стало переходить поперёк: ᴱN. athra- «быть обращённым, смотреть в какую-то сторону, противостоять» (от ant «лицо») и поздний S. athra- «пересекать (туда и обратно)» от √THAR (PE13/160; PE17/14).",
+   "en": "Facing became crossing: ᴱN. athra- “to face, look in a certain direction, oppose” (from ant “face”) and late S. athra- “to cross (to and fro)” from √THAR (PE13/160; PE17/14)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "419574407",
+    "1175638055"
+   ],
+   "ru": "Граница стала мерой: G. farn «межа, граница; берег» в ранней концепции и N. farn «довольно» в «Этимологиях», от ᴹ√PHAR «доставать, доходить до конца, хватать» (GL/34; Ety/PHAR).",
+   "en": "A boundary became a measure: G. farn “mark, boundary; shore” in the early conception and N. farn “enough” in the Etymologies, from ᴹ√PHAR “reach, go all the way, suffice” (GL/34; Ety/PHAR)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "4234762415",
+    "117181755"
+   ],
+   "ru": "Уединить и соединить — из одного: гномское G. er(e)tha- «обособлять; лишать, грабить» (от ereth «одиночество») и поздний S. ertha- «соединять», по мнению Штрака — понудительный глагол от √ER «один», то есть «сделать одним» (GL/33; S/113).",
+   "en": "To isolate and to unite, both from “one”: Gnomish er(e)tha- “to isolate; rob, deprive” (from ereth “solitude”) and late S. ertha- “to unite”, in Strack’s view a causative of √ER “one”, “*make one” (GL/33; S/113)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3703090807",
+    "1020489969"
+   ],
+   "ru": "Озеро поднялось к звёздам: в «Гномском словаре» имя G. Elwing — «Озёрная пена» (вариант Ailwing), а в «Этимологиях» N. Elwing — «Звёздные брызги»; первую часть Толкин сперва выводил из ᴹ√ƷEL «небо», затем из ᴹ√EL «звезда» (GL/32; Ety/EL).",
+   "en": "The lake rose to the stars: in the Gnomish Lexicon G. Elwing is “Lake Foam” (a variant of Ailwing), while N. Elwing in the Etymologies is “Star-spray”, its first element derived first from ᴹ√ƷEL “sky”, then from ᴹ√EL “star” (GL/32; Ety/EL)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "535254837",
+    "3426206997"
+   ],
+   "ru": "Поющее золото стало висящим пламенем: G. Glingol «Поющее золото», имя Лаурелин в «Утраченных сказаниях», и N. Glingal «Висящее пламя» в «Этимологиях» — от gling- «висеть» и √KAL «сиять» (LT2/216; Ety/LING, KAL).",
+   "en": "Singing gold became a hanging flame: G. Glingol “Singing Gold”, a name of Laurelin in the Lost Tales, and N. Glingal “Hanging Flame” in the Etymologies, from gling- “to hang” and √KAL “shine” (LT2/216; Ety/LING, KAL)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3573271205",
+    "1737280037",
+    "820961375"
+   ],
+   "ru": "Идолы обратились ужасом, а ужас — смертью: G. Nan Dumgorthin «Край тёмных идолов», Ilk. Nan Dungorthin «Долина чёрного ужаса» и S. Nan Dungortheb «Долина ужасной смерти»; как поздний перевод соотносится с формой, по мнению Штрака, неясно (LT2/35; Ety/DUN, ÑGOROTH; MR/297).",
+   "en": "Idols turned to horror, and horror to death: G. Nan Dumgorthin “Land of the Dark Idols”, Ilk. Nan Dungorthin “Vale of Black Horror” and S. Nan Dungortheb “Valley of Dreadful Death”; how the late translation fits the form is, in Strack’s view, unclear (LT2/35; Ety/DUN, ÑGOROTH; MR/297)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "1722792473",
+    "2537475819"
+   ],
+   "ru": "Свёрнутый парус встал на ноги: ᴱQ. tolu- «свёртывать, скатывать (парус)» в «Лексиконе квенья» и ᴹQ. tolu- «вставать, подниматься с места» в 1948 году — уже от ᴹ√TOL «*стоять, возвышаться» (QL/94; PE22/114).",
+   "en": "A furled sail stood up: ᴱQ. tolu- “roll up, furl” in the Qenya Lexicon and ᴹQ. tolu- “stand up, get up, leave one’s seat” in 1948, now from ᴹ√TOL “*stand up” (QL/94; PE22/114)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2013868631",
+    "2264576425"
+   ],
+   "ru": "Жизнь стала годом: в «Qenya Lexicon» ᴱQ. loa — «жизнь» (от ᴱ√LAWA, о растительной жизни; по-видимому, другое имя Ваны), а в заметках 1948 года ᴹQ. loa — уже «год», как в elloa «в следующем году» и nóloa «в прошлом году» (QL/52; PE22/124).",
+   "en": "Life became a year: in the Qenya Lexicon ᴱQ. loa is “life” (from ᴱ√LAWA, of plant life; apparently another name of Vána), while in notes from 1948 ᴹQ. loa is already “year”, as in elloa “next year” and nóloa “yesteryear” (QL/52; PE22/124)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3178149759",
+    "1516242319",
+    "3073446389"
+   ],
+   "ru": "Жизнь растений стала теплом, а тепло — ростом: ранний ᴱ√LAWA — «*жизнь (особенно растений)», ᴹ√LAW в «Этимологиях» — «тёплый», в 1948 году — «изобиловать», а поздний √LAW — «цвести (зеленея), расти» (QL/52; Ety/LAW; PE22/103; PE22/156).",
+   "en": "Plant life became warmth, and warmth became growth: early ᴱ√LAWA is “*life (esp. plants)”, ᴹ√LAW in the Etymologies is “warm”, in 1948 “abound”, and late √LAW is “flourish (green), grow” (QL/52; Ety/LAW; PE22/103; PE22/156)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "80943505",
+    "387185887"
+   ],
+   "ru": "Утёс стал орлом: в «Qenya Lexicon» ᴱQ. soron — «высокий пик, вершина, утёс», производное корня ᴱ√ÞORO «орёл» (быть может, как место, где гнездятся орлы), а с 1920-х ᴱQ. soron — уже сам «орёл» (QL/86; PE13/154).",
+   "en": "A crag became an eagle: in the Qenya Lexicon ᴱQ. soron is “a high peak, a pinnacle or crag”, derived from ᴱ√ÞORO “eagle” (perhaps as the place where eagles roost), while from the 1920s ᴱQ. soron is the “eagle” itself (QL/86; PE13/154)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2577666015",
+    "813828803"
+   ],
+   "ru": "Лесные духи ушли в горы: в версиях «Nieninquë» 1921–1931 годов ᴱQ. oromandi — «лесные эльфы, лесные духи», а в редакции 1950-х Q. oromandi — «горные жители» (PE16/90, 92, 96; MC/215).",
+   "en": "Wood-spirits moved to the mountains: in the 1921–1931 versions of Nieninquë ᴱQ. oromandi is “wood-elves, wood-spirits”, while in the 1950s version Q. oromandi is “mountain dwellers” (PE16/90, 92, 96; MC/215)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2080631323",
+    "2623939961"
+   ],
+   "ru": "Сок жизни стал теплом: G. laug «(о растениях) живой, полный соков, зелёный, крепкий» в ранней концепции и N. lhaug «тёплый» в «Этимологиях» (GL/53; Ety/LAW).",
+   "en": "The sap of life became warmth: G. laug “(of plants) alive, having sap, green, vigorous” in the early conception and N. lhaug “warm” in the Etymologies (GL/53; Ety/LAW)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "372367971",
+    "2114664387"
+   ],
+   "ru": "Вершина обернулась подземельем: N. feleg «рог (животного); крутой горный пик» в вычеркнутой статье «Этимологий» и S. feleg «пещера, копь, подземное жилище» от √PHELEK в заметках 1957 года; по мнению Штрака, слова, видимо, не связаны (EtyAC/PHELÉK; PE17/118).",
+   "en": "A peak turned into an underground dwelling: N. feleg “(animal’s) horn; steep mountain peak” in a deleted entry of the Etymologies and S. feleg “cave, mine, underground dwelling” from √PHELEK in notes of 1957; in Strack’s view the words are probably unrelated (EtyAC/PHELÉK; PE17/118)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "953203727",
+    "1501003255"
+   ],
+   "ru": "Царица деревьев стала деревом царицы: в «Утраченных сказаниях» G. Hirilorn — «Царица деревьев», а позднее тот же бук в Дориате, S. Hírilorn, переведён Кристофером Толкином «Древо Госпожи» (LT2/18; SI/Hírilorn).",
+   "en": "The queen of trees became the lady’s tree: in the Lost Tales G. Hirilorn is “Queen of Trees”, while the same beech of Doriath, S. Hírilorn, is translated by Christopher Tolkien “Tree of the Lady” (LT2/18; SI/Hírilorn)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2780978951",
+    "4006680025",
+    "874080201",
+    "2208159687",
+    "4047702777"
+   ],
+   "ru": "Ось стала частоколом: ᴱQ. и ᴹQ. peltas, как и ᴹ✶peltakse, — «ось, шкворень» (в «Qenya Lexicon» из PELE² и taks- «гвоздь»), а поздние ✶peltakse и Q. peltas — «ограда из вбитых кольев, пале»: Толкин отнял у √PEL смысл «вращаться», оставив «край, предел, изгородь» (QL/73; Ety/PEL; PE17/65).",
+   "en": "A pivot became a palisade: ᴱQ. and ᴹQ. peltas, like ᴹ✶peltakse, mean “pivot” (in the Qenya Lexicon from PELE² and taks- “nail”), while late ✶peltakse and Q. peltas are a “fence of fixed stakes, a pale”: Tolkien took “revolve” away from √PEL, leaving “edge, limit, fence” (QL/73; Ety/PEL; PE17/65)."
   },
   {
    "kind": "named",
@@ -8088,6 +8388,61 @@
    "en": "S. estolad “encampment” (the region where the Bëorians settled) resembles the verbal noun of *estola- “to encamp”: √ET “out” + √TOL “stick up”, referring to the erection of tents; Strack notes this is speculative."
   },
   {
+   "kind": "named",
+   "ids": [
+    "2791251837"
+   ],
+   "ru": "Водяной мальчик — «пузырёк»: ᴱQ. pumpole «пузырь», распространение pumpo «пузырь; пузырь (мочевой); волдырь», в «Поэтических и мифологических словах эльдариссы» глоссировано «пузырь (водяной мальчик)»; по мнению Штрака, это скорее название рода морских духов, мужская пара к oaris «русалка», чем имя персонажа (QL/75; PME/75).",
+   "en": "A merboy is a “bubble”: ᴱQ. pumpole “bubble”, an elaboration of pumpo “bubble; bladder; blister”, is glossed “bubble (a merboy)” in the Poetic and Mythological Words of Eldarissa; in Strack’s view it is more likely a term for a kind of sea-fairy, a masculine counterpart of oaris “mermaid”, than a character’s name (QL/75; PME/75)."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "433837997"
+   ],
+   "ru": "Богиня земли зовётся самим миром: в ранних «Утраченных сказаниях» второе имя Йаванны — ᴱQ. Palúrien «Широкий мир», выведенное из ᴱ√PALA «плоскость», то есть мир как ширь и равнина (QL/71; LT1A/Palúrien).",
+   "en": "The earth-goddess is named the world itself: in the early Lost Tales Yavanna’s second name is ᴱQ. Palúrien “Wide World”, derived from ᴱ√PALA “flatness”, the world as a broad level expanse (QL/71; LT1A/Palúrien)."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2461259387",
+    "1285838643",
+    "3801603119",
+    "484804667"
+   ],
+   "ru": "Птица — «певец полёта»: ᴱQ. Varavilindo «*Хранитель птиц», параллель гномского Gwarbilin, по мнению Штрака, сложено из ᴱ√WARA «хранить, стеречь», ᴱ√VILI «воздух, полёт» и lindo «певец» — так что птицы здесь названы певцами воздуха (GL/70).",
+   "en": "A bird is a “flight-singer”: ᴱQ. Varavilindo “*Birdwarden”, cognate of Gnomish Gwarbilin, is in Strack’s view a compound of ᴱ√WARA “guard, watch over”, ᴱ√VILI “air, flight” and lindo “singer”, so birds are named singers of the air (GL/70)."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3755253199"
+   ],
+   "ru": "Монастырь — «мужское»: раннеквенийское ᴱQ. anusta «монастырь» (и anustar «монах») построено на anu «мужчина, самец» с суффиксом -sta (QL/31).",
+   "en": "A monastery is a “men’s place”: Early Qenya anusta “monastery” (with anustar “monk”) is built on anu “a male, man” with the suffix -sta (QL/31)."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "843292309",
+    "429361725",
+    "2634126105"
+   ],
+   "ru": "Искушение — быть может, «покров насквозь», морок, застилающий взор: terfantië, вычеркнутое в первом черновике «Отче наш», складывается из ter «сквозь», fanta- «покрывать, окутывать, укрывать плащом» и -ië (VT43/22); потом Толкин перебрал terpellië, insangarë, sahtië и остановился на úsahtië.",
+   "en": "Temptation, perhaps, as a “veiling through”, a glamour clouding the sight: terfantië, deleted in the first draft of the Lord’s Prayer, is ter “through” + fanta- “to veil, cloak, mantle” + -ië (VT43/22); Tolkien then tried terpellië, insangarë and sahtië before settling on úsahtië."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1415383647",
+    "830737713",
+    "3892365993"
+   ],
+   "ru": "Кочка — «вместе затвердевшее»: N. gwastar «бугор, кочка» = gwa- «вместе» + ᴹ√STAR «жёсткий» (Ety/STAR; WŌ).",
+   "en": "A hummock is “stiffened together”: N. gwastar “hummock” = gwa- “together” + ᴹ√STAR “stiff” (Ety/STAR; WŌ)."
+  },
+  {
    "kind": "converge",
    "ids": [
     "3445738619",
@@ -10295,6 +10650,188 @@
    ],
    "ru": "Имя Идриль Толкин долго выводил из √ID «желать» (тогда правильнее Idhril), а в 1957 г. вывел из несвязанного √IT «сверкать» через квенийское Itarillë, корень же «желания» стал √IR (PE17/112, 155–156; PM/346).",
    "en": "Tolkien long derived Idril from √ID “desire” (which would require Idhril), but from 1957 from unrelated √IT “glitter, sparkle” via Quenya Itarillë, the “desire” root becoming √IR (PE17/112, 155–156; PM/346)."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "4260448757",
+    "877574545",
+    "2725571157"
+   ],
+   "ru": "Маска — «без расщелины»? ᴱN. orthanc = or- «без» + thanc «расщеплённый; трещина, пролом» значит «нерасколотый, цельный, сплошной», но в одном месте глоссировано «в маске» и приравнено к idanc; в заметке Штрака там же стоит обратное — «без маски» (unmasked), а второй элемент idanc, tanc, тогда значил «твёрдый», что не подходит: стоит сверить, «в маске» или «без маски» (PE13/156, 164–165).",
+   "en": "A mask as “without a cleft”? ᴱN. orthanc = or- “without” + thanc “cleft, split; breach” means “unbroken, united, continuous”, but in one place it is glossed “masked” and equated with idanc; Strack’s note gives the opposite, “unmasked”, and the second element of idanc, tanc, then meant “firm”, which does not fit: whether “masked” or “unmasked” is meant needs checking (PE13/156, 164–165)."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "1134104361",
+    "645838561"
+   ],
+   "ru": "Железо — «наружу»? Eldamo выводит ᴱQ. ere(n) «железо, сталь» из ᴱ√EÐE (ERE) «вон, наружу», но в «Лексиконе квенья» ERE(N) «железо или сталь» — отдельная статья, приравненная к YEREN, а ERE «наружу» стоит ниже особо; связь, по-видимому, — склейка омонимичных корней в данных, стоит проверить QL/36.",
+   "en": "Iron as “out”? Eldamo derives ᴱQ. ere(n) “iron, steel” from ᴱ√EÐE (ERE) “out”, but in the Qenya Lexicon ERE(N) “iron or steel” is a separate entry equated with YEREN, while ERE “out” stands apart below it; the link looks like a conflation of homonymous roots in the data, and QL/36 should be checked."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "1830755303",
+    "1992382089"
+   ],
+   "ru": "«Перед» из «открытого простора»? Eldamo выводит ᴱQ. la «перед; чем (при сравнении)» 1920-х из ᴱ√LAHA «*открывать, простирать» (ср. ᴱQ. lá «пустошь, открытое место», QL/50), но ссылка на корень в источниках не стоит — это отнесение Штрака; он же полагает, что корень, быть может, вернулся как √LAƷ «переходить, выходить за», откуда поздняя Q. lá «за, по ту сторону» в сравнениях (PE17/91).",
+   "en": "“Before” from “open space”? Eldamo derives ᴱQ. la “before; than (in comparison)” of the 1920s from ᴱ√LAHA “*open, extend” (cf. ᴱQ. lá “moor, open space”, QL/50), but no source gives the root: the attribution is Strack’s, who also suggests the root may have resurfaced as √LAƷ “cross, go beyond”, whence late Q. lá “beyond” in comparisons (PE17/91)."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "382082209"
+   ],
+   "ru": "Камешек от лепета? ᴱQ. lalle «галька» стоит в «Лексиконе квенья» под корнем ᴱ√LALA, чьи прочие производные — lala- «болтать, лепетать», lalar «болтун»; но Толкин пометил слово знаком «?», так что связь гальки с лепетом (быть может, через лепечущий по камням ручей) сомнительна и у самого автора (QL/50; PME/50).",
+   "en": "A pebble from babbling? ᴱQ. lalle “pebble” is listed in the Qenya Lexicon under ᴱ√LALA, whose other derivatives are lala- “chatter, babble” and lalar “babbler”; but Tolkien marked the word with “?”, so the link between pebble and babble (perhaps a brook babbling over stones) was doubtful to the author himself (QL/50; PME/50)."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "1135722419"
+   ],
+   "ru": "Свинья — «сильная»? ᴱQ. polka «свинья» Толкин поместил под ранний корень ᴱ√POLO «быть сильным», но поставил при этом «?» (QL/75); в karkapolka «вепрь», буквально «клык-свинья», слово стоит без пометы (QL/48). Стоит проверить, к POLO ли относится сомнение или к самому слову.",
+   "en": "The pig as “the strong one”? Tolkien placed ᴱQ. polka “pig” under the early root ᴱ√POLO “have strength”, but marked it with “?” (QL/75); in karkapolka “boar”, literally “tusk-pig”, the word appears unmarked (QL/48). Worth checking whether the doubt concerns the derivation or the word itself."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "2547804695"
+   ],
+   "ru": "Зев бездны — от крика? ᴱQ. yáme «зияющий» (mandu yáme «зияющая бездна» в «Oilima Markirya») Eldamo относит к раннему ᴱ√YAMA «*звать, кричать», но у этой связи нет источника — по-видимому, это отнесение Штрака, и само значение корня восстановлено по производным; в черновике стояло yape (MC/214; PE16/81).",
+   "en": "The yawning abyss from a shout? Eldamo places ᴱQ. yáme “yawning” (mandu yáme “the abyss yawning” in the Oilima Markirya) under the early root ᴱ√YAMA “*call, shout”, but the link has no source — apparently Strack’s assignment, and the root’s gloss is itself inferred from derivatives; a draft had yape (MC/214; PE16/81)."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "3641038967",
+    "2138792329"
+   ],
+   "ru": "Уют от золота? G. cluim «тёплый, уютный» Eldamo возводит к ᴱ√KULU «золото» лишь с вопросительной пометой и без заметки (GL/26): стоит проверить, не простое ли это созвучие.",
+   "en": "Cosiness from gold? Eldamo derives G. cluim “warm, cosy” from ᴱ√KULU “gold” only with a question mark and no note (GL/26): worth checking whether this is mere resemblance."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "992716863",
+    "53734617"
+   ],
+   "ru": "Горное озеро — «мягкая вода»? G. muil «горное озеро» Eldamo относит к восстановленному ᴱ√MOYO «*мягкий, кроткий», по соседству в словаре с muig «мягкий», muis «мягкость», muin «безопасный», хотя сам Штрак пишет, что этимология слова неясна (GL/58): связь держится лишь на соседстве статей.",
+   "en": "A tarn as “soft water”? Eldamo assigns G. muil “tarn” to the reconstructed ᴱ√MOYO “*soft, gentle”, next to muig “soft”, muis “softness”, muin “safe” in the lexicon, though Strack himself says the word’s etymology is unclear (GL/58): the link rests only on neighbouring entries."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "3436374779",
+    "1535352751"
+   ],
+   "ru": "Ворчун — от «гнома»? G. naur «сварливый, кислый, ворчливый» Штрак ставит вместе с naug «гном» и naud «согнутый, сгорбленный» под восстановленный им ᴱ√NAWA «гном» с пометой сомнения, замечая, что ранний Толкин изображал гномов неприязненно (GL/59); корня у Толкина нет, а значение «гном» приписано ему по производным.",
+   "en": "A grumbler from “dwarf”? Strack places G. naur “ill-tempered, sour, grumbling” with naug “dwarf” and naud “bowed, bent” under his reconstructed ᴱ√NAWA “dwarf”, marked as doubtful, noting that Tolkien’s earliest portrayal of Dwarves was not positive (GL/59); Tolkien gave no root, and the gloss “dwarf” is inferred from the derivatives."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "985798135",
+    "2562596025",
+    "2226182847"
+   ],
+   "ru": "Человек — «тот, кто есть»? Q. námo «лицо, некто (безымянный)» Eldamo разлагает на ná- «быть» + -mo «(не)кто» (PM/340), но у Толкина там только глосса, без разбора; стоит проверить, его ли это сложение и не совпадает ли форма с Námo «Судия» от nam- «судить».",
+   "en": "A person as “one who is”? Q. námo “a person, somebody (unnamed)” is analysed in Eldamo as ná- “to be” + -mo “(some)one” (PM/340), but Tolkien gives only the gloss there, no analysis; it is worth checking whether the compound is his and whether the form coincides with Námo “Judge” from nam- “to judge”."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "729605245",
+    "3938607967"
+   ],
+   "ru": "Одно слово — и «вчера», и «завтра»: Q. nöa в заметках конца 1960-х — «прежний», а noa ré «прежний день» сокращено до «вчера» (VT49/34); в других заметках того же времени ecuva nin carë sa nöa — «я могу сделать это завтра» (VT49/20). Если nöa — прилагательное от nó «до (о времени); сзади (о месте)», то «завтра» выпадает из эльфийской картины, где прошлое позади; Уинн отмечал, что Толкин всю жизнь колебался в словах «до» и «после» (VT49/32, 34) — стоит проверить, не две ли это разные концепции.",
+   "en": "One word for both “yesterday” and “tomorrow”: in late-1960s notes Q. nöa is “former”, and noa ré “former day” is reduced to “yesterday” (VT49/34); in other notes of the same period ecuva nin carë sa nöa is “I may do that tomorrow” (VT49/20). If nöa is an adjective from nó “before (of time); at back (of place)”, “tomorrow” breaks the Elvish picture of the past lying behind; Wynne noted that Tolkien vacillated over “before” and “after” words all his life (VT49/32, 34) — worth checking whether these are two different conceptions."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "2319392235",
+    "974820991"
+   ],
+   "ru": "Должник — «тот, кто страшится»? Q. rocindë (мн. rocindi, затем rucindi) «*должник, согрешающий» из черновиков «Отче наш» 1950-х Eldamo со знаком вопроса возводит к ruc- «испытывать страх, ужас; *бежать» + -ndo (VT43/20); рядом стоят rohta «*долг, прегрешение» и rohtalië «должники», так что стоит проверить, не к гнезду ли rohta принадлежит слово, а связь со страхом — лишь созвучие.",
+   "en": "A debtor as “one who dreads”? Q. rocindë (pl. rocindi, then rucindi) “*debtor, one who trespasses” from the 1950s drafts of the Lord’s Prayer is traced in Eldamo, with a question mark, to ruc- “to feel fear or horror; *to flee” + -ndo (VT43/20); beside it stand rohta “*debt, trespass” and rohtalië “debtors”, so it is worth checking whether the word belongs with rohta and the link to fear is mere resemblance."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "195870091",
+    "2576731971"
+   ],
+   "ru": "Сад — «устроенное место»? S. parth «поле, лужайка, дёрн, сад, огороженный луг» Eldamo выводит из √PAR¹ «упорядочивать, составлять», но, по словам самого Штрака, этимология неясна: parth может быть и поздней формой N. pathw «ровное место, дёрн» от ᴹ√PATH, через *path-re с перестановкой в parth(e); какая связь верна, стоит проверить (UT/260; PE23/139, 141).",
+   "en": "A garden as an “arranged place”? Eldamo derives S. parth “field, lawn, sward, garden, enclosed grassland” from √PAR¹ “arrange, compose”, but Strack himself calls its etymology unclear: parth might instead be a later form of N. pathw “level place, sward” from ᴹ√PATH, via *path-re with metathesis to parth(e); which link is right is worth checking (UT/260; PE23/139, 141)."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "2425354631",
+    "2486808971",
+    "565641899"
+   ],
+   "ru": "Ограда из пещеры: дориатское Ilk. gad «ограда» Толкин дописал в «Этимологиях» к корню ᴹ√GAT(H), все прочие производные которого — о пещерах (N. gath «пещера», gador «темница»); по догадке Фаускангера, которую приводит Штрак, здесь виден переход в толковании имени Doriath от «Земли Пещеры» к «Земле Ограды» (Ety/GAT(H); WJ/370) — стоит проверить, не склейка ли это двух корней.",
+   "en": "A fence from a cave: Tolkien added Doriathrin Ilk. gad “fence” in the Etymologies to the root ᴹ√GAT(H), whose other derivatives all concern caves (N. gath “cavern”, gador “prison, dungeon”); as Fauskanger suggested, cited by Strack, this may mark the shift in the meaning of Doriath from “Land of the Cave” to “Land of the Fence” (Ety/GAT(H); WJ/370) — worth checking whether two roots are conflated here."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "3413924877",
+    "3794268799"
+   ],
+   "ru": "Ульмо — «объемлющий»? N. Uiar (Guiar) по «Этимологиям» выведено из ᴹ✶Wāyārō под корнем WAY «обвивать, объемлять», но в Eldamo элементом имени указано N. ui¹ «вечно»; стоит проверить, какая из двух связей верна (Ety/WAY; Ety/ULU).",
+   "en": "Ulmo as “the enfolder”? N. Uiar (Guiar) is derived in the Etymologies from ᴹ✶Wāyārō under the root WAY “enfold”, yet Eldamo lists N. ui¹ “ever” as an element of the name; which of the two links is right should be checked (Ety/WAY; Ety/ULU)."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "1296856217",
+    "3540500607"
+   ],
+   "ru": "«В» или «как»? ben в «Письме короля» переводят «в (этом)», и Хостеттер связывал S. be с корнем MI/IMI «в»; Салó же видел в нём родича Q. ve «как, подобно» от ✶bē — «как в [счислении Шира]», и этот вариант, по мнению Штрака, вероятнее. Гномское G. ba «в» тоже приравнено к ᴱQ. ve «как» (GL/21; VT31/19–20).",
+   "en": "“In” or “as”? ben in the King’s Letter is rendered “in the”, and Hostetter connected S. be with MI/IMI “in”; Salo instead saw a cognate of Q. ve “as, like” from ✶bē, “as in the [Shire-reckoning]”, which Strack thinks more likely. Gnomish G. ba “in” was likewise equated with ᴱQ. ve “as, like” (GL/21; VT31/19–20)."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "528179107",
+    "2041809317"
+   ],
+   "ru": "Выемка стала внутренним углом? Ранний ᴱ√VENE «придавать форму, вырезать, выдалбливать» (сначала «лодочка») и ᴹ√BEN «угол (изнутри)» с единственным производным N. bennas «угол»; что второй корень — позднее воплощение первого, лишь догадка Штрака (QL/100–101; Ety/BEN).",
+   "en": "A scooped hollow turned into an inside corner? Early ᴱ√VENE “shape, cut out, scoop” (first “small boat”) and ᴹ√BEN “corner (from inside)” with its sole derivative N. bennas “angle”; that the later root continues the earlier is only Strack’s guess (QL/100–101; Ety/BEN)."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "1210338713",
+    "479841379"
+   ],
+   "ru": "Листва стала рябиной? ᴹQ. farne «листва» (от ᴹ√PHAS, прежде ᴹ√PHARAN) и Q. farnë «ясень, рябина» в объяснении имени Orofarnë, но сам Толкин пометил слово «?», а Штрак полагает, что farnë скорее заменило ᴹQ. ferne «бук», чем выросло из «листвы» (EtyAC/PHAS; PE17/83).",
+   "en": "Foliage became the rowan? ᴹQ. farne “foliage” (from ᴹ√PHAS, earlier ᴹ√PHARAN) and Q. farnë “ash, rowan” in the explanation of Orofarnë, but Tolkien himself marked the word with “?”, and Strack thinks farnë more likely replaced ᴹQ. ferne “beech” than grew out of “foliage” (EtyAC/PHAS; PE17/83)."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "1495783007",
+    "2528452447",
+    "3992639495"
+   ],
+   "ru": "Подобие на миг стало сопутствием: ve «как, подобно» держится от «Qenya Lexicon» до «Намариэ», и лишь в «Quenya Verbal System» 1948 года ᴹQ. ve переведено «с» (QL/101; PE22/119; LotR/377); стоит проверить, смена ли это значения или перевод в одном контексте.",
+   "en": "Likeness briefly became accompaniment: ve “as, like” runs from the Qenya Lexicon to Namárië, and only in the Quenya Verbal System of 1948 is ᴹQ. ve translated “with” (QL/101; PE22/119; LotR/377); worth checking whether this is a real change of sense or a one-off contextual rendering."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "726874591",
+    "2102469119",
+    "3970706861"
+   ],
+   "ru": "Рассекать или сжимать: в «Этимологиях» и в 1948 году ᴹ√SYAD — «рассекать насквозь» (hyar- «рассекать», hast «удар топора»), а в обеих редакциях «Tengwesta Qenderinwa» и «Outline of Phonology» — «сжимать» (hyarna «сжатый»); по мнению Штрака, «сжимать» — отклонение, и √SYAD в целом значил «рассекать», хотя поздняя статья Eldamo дана с глоссой «compress» (Ety/SYAD; PE22/102; PE18/51, 101; PE19/45, 92).",
+   "en": "Cleave or compress: in the Etymologies and in 1948 ᴹ√SYAD is “shear through, cleave” (hyar- “cleave”, hast “axe-stroke”), but in both versions of Tengwesta Qenderinwa and the Outlines of Phonology it is “compress” (hyarna “compressed”); Strack considers “compress” an aberration and √SYAD generally “cleave”, though Eldamo’s late entry carries the gloss “compress” (Ety/SYAD; PE22/102; PE18/51, 101; PE19/45, 92)."
   }
  ]
 }

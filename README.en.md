@@ -325,7 +325,9 @@ A click on a link picks it and both its ends (the rest fades); the card shows th
 derivative and how the link is written in the sources; a click on an empty spot or Esc clears it.
 
 **Vocabulary** (a switch in the legend): “Neo-Eldarin” is like Eldamo's pages with `?neo`: neologisms ᴺQ., ᴺS., ᴺ✶,
-ᴺ√, the ⚠ mark, deprecated words and their “instead” replacements; “Tolkien only” is like Eldamo without `?neo` (which
+ᴺ√, the ⚠ mark, deprecated words and their “instead” replacements, neo glosses (`@ngloss`: the gloss with the senses
+of the forms merged and filed under the word, each with its marker, and ⚠️ before senses to avoid) and links to
+Eldamo with `?neo`; “Tolkien only” is like Eldamo without `?neo` (which
 hides everything of class `neo`, `c:is-neo`): neologisms are hidden, and the words Eldamo advises against for
 Neo-Eldarin and the other ⚠️ words become ordinary words of their languages — no ⚠, not faded, no “instead” links;
 their switches do not apply then. So are the words merged (`<combine>`) into another for Neo-Eldarin: with `?neo`
@@ -345,9 +347,11 @@ lit. “right hand”), *convergences* — words alike in form and meaning from 
 “grey”: √KHITH and √MITH), *near-homophones* — words of one language that sound almost alike, from different roots and
 of contrasting meaning, and such roots too (ᴹQ. lin- “to sing” and lína- “to be silent”; √MEL “love” and √MAL “gold”) and *links worth checking* (perhaps merged roots or a gap in the data). Each entry has
 Eldamo pages and a note in both languages; it shows also in the card of each of its nodes. The list has its own checkboxes, apart from the side panel's (which
-govern the graph): sections, conceptions, words (ordinary, deprecated, other with ⚠️, names) and languages by branch;
-an entry shows while one of its words (a root, for an entry of roots only) passes them all, and the choice is kept in
-the browser. There is also a text search and an order: by section, conception, language or alphabetically. A click on
+govern the graph): sections, words (ordinary, deprecated, other with ⚠️, names) and languages by branch; a conception's
+checkbox is a shortcut to its languages in all branches (ticked while all are on, half while some are). An entry shows
+while one of its words (a root, for an entry of roots only) passes them all; the number by a checkbox is how many
+entries it gives with the other checkboxes and the search as they are; the choice is kept in the browser. In the card
+of a node its entries are folded under a heading with their number. There is also a text search and an order: by section, conception, language or alphabetically. A click on
 a word opens it on the graph, switching on in the side panel its language and kind of words if they were off. The list comes from a full pass over candidates (derivatives
 whose gloss shares nothing with that of the root and of the derivatives close to it; glosses with “(lit.)” and
 “(orig.)”; pairs of alike words without a common source), checked against Eldamo's notes, and from reading through 2373 Eldamo notes that explain an origin (because, so called, literally, originally, connected to…), and of compounds whose gloss shares nothing or little with their elements' (a literal picture: ᴱQ. Ungoliante, “cloud-spider”). Derivatives of roots, Eldamo nests, compounds and near-homophones were gone through twice: first with no word shared by the glosses, then with a partial overlap (at most a third of the words shared) where the rest is unexpected; all the agents passed over (the notes too) was looked through once more.

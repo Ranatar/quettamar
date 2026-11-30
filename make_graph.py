@@ -236,6 +236,17 @@ def main(src, template, out, standalone=False):
         ds = sum(1 for y in seen if y != i and nodes[y].get('grp') and not nodes[y].get('x'))
         if ds:
             n['ds'] = ds
+    # Eldamo's neo gloss (@ngloss: the gloss with the senses of the forms filed under the word, each with its
+    # marker, and ⚠️ before senses to avoid), shown instead of the gloss in the Neo-Eldarin vocabulary
+    xml = os.path.join(os.path.dirname(os.path.abspath(template)), 'data', 'eldamo-data.xml')
+    if os.path.exists(xml):
+        import xml.etree.ElementTree as ET
+        for _, w in ET.iterparse(xml):
+            if w.tag == 'word':
+                ng, i = w.get('ngloss'), w.get('page-id')
+                if ng and i in nodes and ng != (w.get('gloss') or nodes[i].get('g')):
+                    nodes[i]['ng'] = ng
+                w.clear()
     ids = list(nodes)
     index = {x: k for k, x in enumerate(ids)}
     graph = {

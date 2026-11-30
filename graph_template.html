@@ -137,6 +137,10 @@ a.ext { color: var(--accent); font-size: 12.5px; }
 .sec h3 {
   margin: 0 0 4px; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
 }
+.sec > summary { cursor: pointer; list-style: revert; }
+.sec > summary h3 { display: inline; margin: 0; }
+.sec > summary .cnt { color: var(--muted); font-size: 11px; margin-left: 4px; }
+details.sec[open] > summary { margin-bottom: 4px; }
 .links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3px; }
 .links li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 6px; }
 .links .rel { font-size: 11.5px; padding: 0 6px; border-radius: 4px; border: 1px solid currentColor; }
@@ -216,6 +220,7 @@ a.ext { color: var(--accent); font-size: 12.5px; }
 .ux-set > div { display: flex; flex-wrap: wrap; gap: 2px 12px; }
 .ux-set label { display: inline-flex; flex-direction: row; gap: 4px; align-items: center; color: var(--ink, inherit); white-space: nowrap; }
 .ux-set .cnt { color: var(--muted); font-size: 11px; }
+.ux-set label.zero { opacity: .45; }
 .ux-langs[open] { flex-basis: 100%; }
 .ux-langs .ux-branch { margin-top: 4px; }
 .ux-langs .ux-branch > label:first-child { font-weight: 600; }
@@ -634,6 +639,10 @@ const PARALLEL = new Set(['combine', 'merged', 'filed']);
 // (ᴱQ. aiko to ᴺQ.[ᴱQ.] aico), without it each is a word of its own language, and the merge is not shown
 let vocab = (() => { try { return localStorage.getItem('neo-roots-vocab') === 'tolkien' ? 'tolkien' : 'neo'; } catch (e) { return 'neo'; } })();
 const tolkien = () => vocab === 'tolkien';
+// the gloss shown: Eldamo's neo gloss (@ngloss, with the senses of the forms filed under the word) in
+// Neo-Eldarin, the gloss in Tolkien's vocabulary; and the page of Eldamo with ?neo or without, likewise
+const gl = n => (!tolkien() && n.ng) || n.g;
+const siteUrl = id => SITE + id + '.html' + (tolkien() ? '' : '?neo');
 // whether a word of its kind is shown (the switches of the legend and the vocabulary)
 function kindShown(n) {
   if (tolkien() && NEO.has(n.l)) return false;
@@ -1784,7 +1793,7 @@ function pointerGraph(ev) {
 // what the svg's <title> said, as a tip beside the pointer
 function nodeTip(i) {
   const hin = hiddenIn(i), hout = hiddenOut(i);
-  let tip = `${marker(i)} ${shown(i)}${G.nodes[i].g ? ' “' + G.nodes[i].g + '”' : ''}`;
+  let tip = `${marker(i)} ${shown(i)}${gl(G.nodes[i]) ? ' “' + gl(G.nodes[i]) + '”' : ''}`;
   const ws = wordWarnings(i);
   if (ws.length && !tolkien()) tip += '\n⚠ ' + ws.join(', ');
   if (hin) tip += '\n' + t('hidden.in', { n: hin });
@@ -1890,7 +1899,7 @@ function nodeButton(i) {
   const n = G.nodes[i];
   const cls = n.k === 'root' ? 'fm root-fm' : 'fm';
   return `<button type="button" data-node="${i}"${n.x === 'd' ? ' class="dep"' : n.x === 'o' ? ' class="oth"' : n.x === 'n' ? ' class="nam"' : ''}>${markerHtml(i)}${n.k === 'root' ? '' : ' '}<span class="${cls}">${esc(shown(i))}</span></button>`
-    + (n.g ? ` <span class="gl">“${esc(n.g)}”</span>` : '');
+    + (gl(n) ? ` <span class="gl">“${esc(gl(n))}”</span>` : '');
 }
 function relTag(rel) {
   return `<span class="rel" style="color:${css('--e-' + rel)}">${esc(REL[rel][0])}</span>`;
@@ -1956,7 +1965,7 @@ function select(i) {
 
   let html = `<div class="card-head">
       <div class="big">${markerHtml(i)}${n.k === 'root' ? '' : ' '}<span class="${n.k === 'root' ? 'fm root-fm' : 'fm'}">${esc(shown(i))}</span></div>
-      ${n.g ? `<div class="gl">“${esc(n.g)}”</div>` : ''}
+      ${gl(n) ? `<div class="gl">“${esc(gl(n))}”</div>` : ''}
       <div class="meta">${esc(kind)} · ${esc(lang)}${n.sp && n.sp !== n.f ? ` · ${esc(t('card.dbForm', { f: n.f }))}` : ''}</div>
     </div>
     <div class="tags">${tags.join('')}</div>`;
@@ -1975,7 +1984,7 @@ function select(i) {
       ${i !== focusNode && visible.has(i) ? `<button class="btn" type="button" data-act="remove">${esc(t('act.remove'))}</button>` : ''}
       <button class="btn" type="button" data-act="path-a" title="${esc(t('act.pathFrom.title'))}">${esc(t('act.pathFrom'))}</button>
       <button class="btn" type="button" data-act="path-b" title="${esc(t('act.pathTo.title'))}">${esc(t('act.pathTo'))}</button>
-      ${/^\d+$/.test(id) ? `<a class="ext" href="${SITE}${esc(id)}.html" target="_blank" rel="noopener">${esc(t('card.eldamo'))}</a>` : ''}
+      ${/^\d+$/.test(id) ? `<a class="ext" href="${SITE}${esc(id)}.html${tolkien() ? '' : '?neo'}" target="_blank" rel="noopener">${esc(t('card.eldamo'))}</a>` : ''}
     </div>`;
 
   // in Tolkien's vocabulary the card is Eldamo's page without ?neo: no merges, nothing of Neo-Eldarin
@@ -2046,10 +2055,13 @@ function uxRow(e, tag) {
   const parts = e.nodes.map(nodeButton).join('<span class="ux-sep"> · </span>');
   return `<li class="ux-row">${parts}${uxNeo(e) ? `<span class="ux-neo">${esc(t('ux.neo'))}</span>` : ''}${tag ? `<span class="ux-kindtag">${esc(t('ux.kindShort.' + e.kind))}</span>` : ''}<div class="ux-note">${esc(uiLang === 'en' ? e.en : e.ru)}</div></li>`;
 }
+// in the card of a node its entries, folded by default (the choice holds while the page is open)
+let uxCardOpen = false;
 function uxCard(i) {
   const es = UX.filter(e => e.nodes.includes(i));
-  return es.length ? `<div class="sec"><h3>${esc(t('ux.title'))}</h3><ul class="links ux-out">${es.map(uxRow).join('')}</ul></div>` : '';
+  return es.length ? `<details class="sec ux-card"${uxCardOpen ? ' open' : ''}><summary><h3>${esc(t('ux.title'))}</h3><span class="cnt">${es.length}</span></summary><ul class="links ux-out">${es.map(uxRow).join('')}</ul></details>` : '';
 }
+document.addEventListener('toggle', ev => { if (ev.target.classList && ev.target.classList.contains('ux-card')) uxCardOpen = ev.target.open; }, true);
 // the view of the list (mode 'ux', #unexpected): its own switches, apart from the legend's (they govern the
 // graph, which the list hides): sections, conceptions, kinds of words (Eldamo's deprecated, other words with
 // ⚠️, names) and languages; grouped by section, conception or language of the entry (its first word passing
@@ -2058,61 +2070,78 @@ const UX_KINDS = ['shift', 'drift', 'named', 'converge', 'homophone', 'check'];
 const UX_CONCS = [2, 1, 0, 3];
 const UX_STS = ['plain', 'd', 'o', 'n'];
 const UX_KEY = 'neo-roots-ux';
+// what is switched off: sections, kinds of words, languages (a conception is the set of its languages)
 const uxOff = (() => {
   let o = {};
   try { o = JSON.parse(localStorage.getItem(UX_KEY) || '{}') || {}; } catch (e) { o = {}; }
   const set = k => new Set(Array.isArray(o[k]) ? o[k].map(String) : []);
-  return { kind: set('kind'), conc: set('conc'), st: set('st'), lang: set('lang') };
+  return { kind: set('kind'), st: set('st'), lang: set('lang') };
 })();
 const uxSave = () => {
   try { localStorage.setItem(UX_KEY, JSON.stringify(Object.fromEntries(Object.entries(uxOff).map(([k, v]) => [k, [...v]])))); }
   catch (e) { /* storage may be refused */ }
 };
 const uxSt = n => (n.x === 'd' || n.x === 'o' || n.x === 'n' ? n.x : 'plain');
-// a word of an entry passes the switches of the view
-const uxPass = i => { const n = G.nodes[i];
-  return !uxOff.conc.has(String(eraOf(n.l))) && !uxOff.st.has(uxSt(n)) && !uxOff.lang.has(n.l); };
-const uxShown = e => !uxOff.kind.has(e.kind) && uxHeads(e).some(uxPass);
+// a word of an entry passes the switches of the view; with `ask` = [group, value] one group is asked
+// instead of switched: the word must have that value (the counts beside the checkboxes)
+const uxPass = (i, ask) => { const n = G.nodes[i], g = ask && ask[0], v = ask && ask[1];
+  return (g === 'st' ? uxSt(n) === v : !uxOff.st.has(uxSt(n)))
+    && (g === 'lang' ? n.l === v : g === 'conc' ? eraOf(n.l) === +v : g === 'branch' ? branchOf(n.l) === v : !uxOff.lang.has(n.l)); };
+const uxShown = (e, ask) => (ask && ask[0] === 'kind' ? e.kind === ask[1] : !uxOff.kind.has(e.kind))
+  && uxHeads(e).some(i => uxPass(i, ask));
 // the word an entry is filed under: its first word passing the switches
-const uxWord = e => { const ws = uxHeads(e); return ws.find(uxPass) ?? ws[0]; };
+const uxWord = e => { const ws = uxHeads(e); return ws.find(i => uxPass(i)) ?? ws[0]; };
 // the languages of the words entries are filed under, by branch
 const UX_LANGS = (() => {
   const c = new Map();
-  for (const e of UX) for (const i of new Set(uxHeads(e).map(i => G.nodes[i].l))) c.set(i, (c.get(i) || 0) + 1);
+  for (const e of UX) for (const l of new Set(uxHeads(e).map(i => G.nodes[i].l))) c.set(l, (c.get(l) || 0) + 1);
   return c;
 })();
-const uxCount = f => UX.filter(e => uxHeads(e).some(i => f(G.nodes[i]))).length;
-const UX_CNT = {
-  kind: Object.fromEntries(UX_KINDS.map(k => [k, UX.filter(e => e.kind === k).length])),
-  conc: Object.fromEntries(UX_CONCS.map(c => [c, uxCount(n => eraOf(n.l) === c)])),
-  st: Object.fromEntries(UX_STS.map(k => [k, uxCount(n => uxSt(n) === k)])),
+const UX_HAS = {
+  kind: new Set(UX.map(e => e.kind)),
+  conc: new Set([...UX_LANGS.keys()].map(eraOf)),
+  st: new Set(UX.flatMap(e => uxHeads(e).map(i => uxSt(G.nodes[i])))),
 };
-const uxBox = (group, v, label, n) =>
-  `<label><input type="checkbox" data-ux="${group}" value="${esc(String(v))}"${uxOff[group].has(String(v)) ? '' : ' checked'}>${label} <span class="cnt">${num(n)}</span></label>`;
+const uxLangsOf = c => [...UX_LANGS.keys()].filter(l => eraOf(l) === c);
+// the text searched in the list
+let uxQ = '';
+const uxMatch = e => !uxQ || e.nodes.some(i => fold(G.nodes[i].f).includes(uxQ) || fold(G.nodes[i].sp).includes(uxQ)
+  || (G.nodes[i].g || '').toLowerCase().includes(uxQ) || (G.nodes[i].ng || '').toLowerCase().includes(uxQ))
+  || (uiLang === 'en' ? e.en : e.ru).toLowerCase().includes(uxQ);
+// how many entries a checkbox gives, the other checkboxes as they are (and the search)
+const uxCount = (group, v) => UX.filter(e => uxMatch(e) && uxShown(e, [group, String(v)])).length;
+const uxBox = (group, v, label, on, extra = '') => { const n = uxCount(group, v);
+  return `<label${n ? '' : ' class="zero"'}><input type="checkbox" data-ux="${group}" value="${esc(String(v))}"${on ? ' checked' : ''}${extra}>${label} <span class="cnt">${num(n)}</span></label>`; };
 function uxFilters() {
-  document.querySelector('#ux-kinds > div').innerHTML = UX_KINDS.filter(k => UX_CNT.kind[k])
-    .map(k => uxBox('kind', k, esc(t('ux.kindShort.' + k)), UX_CNT.kind[k])).join('');
-  document.querySelector('#ux-concs > div').innerHTML = UX_CONCS.filter(c => UX_CNT.conc[c])
-    .map(c => uxBox('conc', c, esc(CONC_NAME(c)), UX_CNT.conc[c])).join('');
-  document.querySelector('#ux-sts > div').innerHTML = UX_STS.filter(k => UX_CNT.st[k])
-    .map(k => uxBox('st', k, esc(t('ux.st.' + k)), UX_CNT.st[k])).join('');
+  document.querySelector('#ux-kinds > div').innerHTML = UX_KINDS.filter(k => UX_HAS.kind.has(k))
+    .map(k => uxBox('kind', k, esc(t('ux.kindShort.' + k)), !uxOff.kind.has(k))).join('');
+  // a conception checkbox switches its languages: ticked while all are on, half while some are
+  document.querySelector('#ux-concs > div').innerHTML = UX_CONCS.filter(c => UX_HAS.conc.has(c)).map(c => {
+    const ls = uxLangsOf(c), on = ls.filter(l => !uxOff.lang.has(l)).length;
+    return uxBox('conc', c, esc(CONC_NAME(c)), on === ls.length, on && on < ls.length ? ' data-half="1"' : '');
+  }).join('');
+  document.querySelector('#ux-sts > div').innerHTML = UX_STS.filter(k => UX_HAS.st.has(k))
+    .map(k => uxBox('st', k, esc(t('ux.st.' + k)), !uxOff.st.has(k))).join('');
   const groups = new Map(BRANCH_ORDER.map(b => [b, []]));
   for (const code of UX_LANGS.keys()) groups.get(branchOf(code)).push(code);
   $('ux-langs').innerHTML = BRANCH_ORDER.filter(b => groups.get(b).length).map(b => {
     const codes = groups.get(b).sort((x, y) => eraOf(y) - eraOf(x) || x.localeCompare(y));
-    const all = codes.every(c => !uxOff.lang.has(c));
-    return `<div class="ux-branch"><label><input type="checkbox" data-ux-branch="${b}"${all ? ' checked' : ''}> ${esc(t('branch.' + b))}</label><div>`
-      + codes.map(c => uxBox('lang', c, `<span class="mk" style="color:${langColor(c, false)}">${esc(codeMarker(c, false))}</span>${esc(langName(c))}`, UX_LANGS.get(c))).join('')
+    const on = codes.filter(c => !uxOff.lang.has(c)).length;
+    return `<div class="ux-branch">${uxBox('branch', b, esc(t('branch.' + b)), on === codes.length, on && on < codes.length ? ' data-half="1"' : '')}<div>`
+      + codes.map(c => uxBox('lang', c, `<span class="mk" style="color:${langColor(c, false)}">${esc(codeMarker(c, false))}</span>${esc(langName(c))}`, !uxOff.lang.has(c))).join('')
       + '</div></div>';
   }).join('');
+  for (const c of document.querySelectorAll('#ux-view input[data-half]')) c.indeterminate = true;
   const on = [...UX_LANGS.keys()].filter(c => !uxOff.lang.has(c)).length;
   $('ux-langs-n').textContent = on === UX_LANGS.size ? t('ux.all') : `${on} / ${UX_LANGS.size}`;
 }
 $('ux-view').addEventListener('change', ev => {
-  const c = ev.target;
-  if (c.dataset.ux) { if (c.checked) uxOff[c.dataset.ux].delete(c.value); else uxOff[c.dataset.ux].add(c.value); }
-  else if (c.dataset.uxBranch) { for (const code of UX_LANGS.keys()) if (branchOf(code) === c.dataset.uxBranch) { if (c.checked) uxOff.lang.delete(code); else uxOff.lang.add(code); } }
-  else return;
+  const c = ev.target, g = c.dataset && c.dataset.ux;
+  if (!g) return;
+  const set = (s, v) => { if (c.checked) s.delete(v); else s.add(v); };
+  if (g === 'kind' || g === 'st' || g === 'lang') set(uxOff[g], c.value);
+  else if (g === 'conc') for (const l of uxLangsOf(+c.value)) set(uxOff.lang, l);
+  else if (g === 'branch') for (const l of UX_LANGS.keys()) if (branchOf(l) === c.value) set(uxOff.lang, l);
   uxSave();
   uxFilters();
   uxRender();
@@ -2120,13 +2149,11 @@ $('ux-view').addEventListener('change', ev => {
 function uxRender() {
   if (mode !== 'ux') return;
   const order = $('ux-order').value;
-  const q = fold($('ux-q').value.trim());
-  const kinds = UX_KINDS.filter(k => !uxOff.kind.has(k) && UX_CNT.kind[k]);
+  uxQ = fold($('ux-q').value.trim());
+  const kinds = UX_KINDS.filter(k => !uxOff.kind.has(k) && UX_HAS.kind.has(k));
   $('ux-about').textContent = t(kinds.length === 1 ? 'ux.about.' + kinds[0] : 'ux.about.all');
   if (!UX.length) { $('ux-out').innerHTML = `<p class="more">${esc(t('ux.none'))}</p>`; return; }
-  let es = UX.filter(e => uxShown(e)
-    && (!q || e.nodes.some(i => fold(G.nodes[i].f).includes(q) || fold(G.nodes[i].sp).includes(q) || (G.nodes[i].g || '').toLowerCase().includes(q))
-      || (uiLang === 'en' ? e.en : e.ru).toLowerCase().includes(q)));
+  let es = UX.filter(e => uxShown(e) && uxMatch(e));
   const groups = new Map();
   const put = (k, label, e) => { if (!groups.has(k)) groups.set(k, { label, es: [] }); groups.get(k).es.push(e); };
   if (order === 'alpha') {
@@ -2151,7 +2178,7 @@ function uxRender() {
   $('ux-out').innerHTML = es.length ? html.join('') : `<p class="more">${esc(t('ux.empty'))}</p>`;
 }
 $('ux-order').addEventListener('change', uxRender);
-$('ux-q').addEventListener('input', uxRender);
+$('ux-q').addEventListener('input', () => { uxRender(); uxFilters(); });
 $('ux-out').addEventListener('click', ev => {
   const b = ev.target.closest('[data-node]');
   if (!b) return;
@@ -2174,7 +2201,7 @@ const fold = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '')
   .replace(/qu/g, 'q').replace(/c/g, 'k').replace(/ks/g, 'x');
 let keys = null;
 function searchKeys() {
-  if (!keys) keys = G.nodes.map(n => [fold(n.f), fold(n.sp), (n.g || '').toLowerCase()]);
+  if (!keys) keys = G.nodes.map(n => [fold(n.f), fold(n.sp), ((n.g || '') + ' ' + (n.ng || '')).toLowerCase()]);
   return keys;
 }
 // the nodes a query finds, best first: the form or the spelling (exact, then its beginning), the
@@ -2211,7 +2238,7 @@ function search() {
     const tag = n.x === 'd' && !tolkien() ? ` <span class="tag warn">⚠ ${esc(t('tag.deprecatedWord'))}</span>` : n.x === 'm' && !tolkien() ? ` <span class="tag">${esc(t('tag.mergedForm'))}</span>`
       : n.x === 'o' && !tolkien() ? ` <span class="tag warn">⚠ ${esc(t('tag.outside'))}</span>` : n.x === 'n' ? ` <span class="tag">${esc(t('tag.name'))}</span>` : '';
     return `<button type="button" data-hit="${i}">${markerHtml(i)}${n.k === 'root' ? '' : ' '}<span class="${n.k === 'root' ? 'fm root-fm' : 'fm'}">${esc(shown(i))}</span>`
-      + `${n.g ? ` <span class="gl">“${esc(n.g)}”</span>` : ''}${tag}</button>`;
+      + `${gl(n) ? ` <span class="gl">“${esc(gl(n))}”</span>` : ''}${tag}</button>`;
   }).join('') || `<div class="none">${esc(t('search.none'))}</div>`;
   box.hidden = false;
 }
@@ -2408,7 +2435,7 @@ svg.on('click.ov', ev => {
   svg.classed('hover', !!d);
   if (!d) { ovTip.hidden = true; return; }
   const i = d.data.i, n = G.nodes[i], v = ovValue(i);
-  ovTip.textContent = `${marker(i)} ${shown(i)}${n.g ? ' “' + n.g + '”' : ''}${v ? '\n' + t('tag.noRootDerivatives', { n: v }) : ''}`;
+  ovTip.textContent = `${marker(i)} ${shown(i)}${gl(n) ? ' “' + gl(n) + '”' : ''}${v ? '\n' + t('tag.noRootDerivatives', { n: v }) : ''}`;
   ovTip.hidden = false;
   placeTip(ev.clientX, ev.clientY);
 }).on('mouseleave.ov', () => { if (mode === 'roots') { ovTip.hidden = true; svg.classed('hover', false); } });
@@ -2695,7 +2722,7 @@ function pickField(side) {
   input.addEventListener('input', () => {
     if (side === 'a') pathA = -1; else pathB = -1;
     const hits = findWords(input.value, 12);
-    box.innerHTML = hits.map(i => `<button type="button" data-hit="${i}">${markerHtml(i)}${G.nodes[i].k === 'root' ? '' : ' '}<span class="${G.nodes[i].k === 'root' ? 'fm root-fm' : 'fm'}">${esc(shown(i))}</span>${G.nodes[i].g ? ` <span class="gl">“${esc(G.nodes[i].g)}”</span>` : ''}</button>`).join('')
+    box.innerHTML = hits.map(i => `<button type="button" data-hit="${i}">${markerHtml(i)}${G.nodes[i].k === 'root' ? '' : ' '}<span class="${G.nodes[i].k === 'root' ? 'fm root-fm' : 'fm'}">${esc(shown(i))}</span>${gl(G.nodes[i]) ? ` <span class="gl">“${esc(gl(G.nodes[i]))}”</span>` : ''}</button>`).join('')
       || (input.value.trim() ? `<div class="none">${esc(t('search.none'))}</div>` : '');
     box.hidden = !box.innerHTML;
   });
@@ -2852,8 +2879,8 @@ async function exportAs(kind) {
       focus: focusNode >= 0 ? G.ids[focusNode] : null,
       nodes: shownNow.map(i => {
         const n = G.nodes[i], id = G.ids[i];
-        return Object.assign({ id, form: n.f, lang: n.l, kind: n.k }, n.g ? { gloss: n.g } : {},
-          /^\d+$/.test(id) ? { url: SITE + id + '.html' } : {});
+        return Object.assign({ id, form: n.f, lang: n.l, kind: n.k }, n.g ? { gloss: n.g } : {}, n.ng ? { ngloss: n.ng } : {},
+          /^\d+$/.test(id) ? { url: siteUrl(id) } : {});
       }),
       edges: currentLinks.map(l => Object.assign({ from: G.ids[l.a], to: G.ids[l.b], rel: l.rel },
         l.via ? { through_hidden: true } : {}, l.x && l.x.nm ? { not_matched: true } : {},

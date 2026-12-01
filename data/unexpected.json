@@ -4264,6 +4264,43 @@
    "en": "A pivot became a palisade: ᴱQ. and ᴹQ. peltas, like ᴹ✶peltakse, mean “pivot” (in the Qenya Lexicon from PELE² and taks- “nail”), while late ✶peltakse and Q. peltas are a “fence of fixed stakes, a pale”: Tolkien took “revolve” away from √PEL, leaving “edge, limit, fence” (QL/73; Ety/PEL; PE17/65)."
   },
   {
+   "kind": "drift",
+   "ids": [
+    "32620621",
+    "445436069"
+   ],
+   "ru": "Вечер перешёл в утро: ᴹQ. tindóme в «Этимологиях» — «звёздные сумерки, звёздный вечер», а Q. tindómë в приложениях к «Властелину колец» — сумерки, что «чаще всего означали время близ рассвета», в противоположность undómë, вечерним сумеркам (Ety/DOMO, TIN; LotR/1111).",
+   "en": "Evening turned into morning: ᴹQ. tindóme in the Etymologies is “starry twilight, starlit dusk”, while Q. tindómë in the Lord of the Rings appendices is twilight that “most often referred to the time near dawn”, as opposed to undómë, the twilight of dusk (Ety/DOMO, TIN; LotR/1111)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2999515967",
+    "205528829"
+   ],
+   "ru": "Позади стало впереди: ᴱQ. pote в «Лексиконе квенья» значило «после, позади (о месте)», а поздняя Q. opo (pō, pono, poto-) — «впереди (о месте), перед», и при этом «после» о времени; как заметил Патрик Винн, за десятилетия (O)PO перевернулось с «позади» на «впереди» (QL/75; VT49/32).",
+   "en": "Behind became in front: ᴱQ. pote in the Qenya Lexicon meant “after, behind (of place)”, while late Q. opo (pō, pono, poto-) is “in front (of place), before”, and “after” only of time; as Patrick Wynne noted, over the decades (O)PO flipped from “behind” to “in front” (QL/75; VT49/32)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "3402689569",
+    "2455460301",
+    "1362437273"
+   ],
+   "ru": "Жажда стала пеплом: ᴱN. Dor-na-Fauglith в «Песнях Белерианда» — «Равнина жажды», «Земля жажды», N. Dor-na-Fauglith в «Сильмариллионе» 1930-х — «Земля (задыхающейся) жажды», а в правках 1950–60-х Толкин переделал имя в S. Dor-nu-Fauglith «Земля под удушливым пеплом» (LB/39, 275; LR/132; WJ/239–240).",
+   "en": "Thirst became ash: ᴱN. Dor-na-Fauglith in the Lays of Beleriand is “Thirsty Plain”, “Land of Thirst”, N. Dor-na-Fauglith in the 1930s Silmarillion is “Land of (Gasping) Thirst”, and in revisions of the 1950s–60s Tolkien turned it into S. Dor-nu-Fauglith “Land under Choking Ash” (LB/39, 275; LR/132; WJ/239–240)."
+  },
+  {
+   "kind": "drift",
+   "ids": [
+    "2666375027",
+    "1231740975"
+   ],
+   "ru": "Иней стал озером: ᴱQ. ringwe в «Лексиконе квенья» — «иней, изморозь» (в списках 1920-х — «холод»), а ᴹQ. ringwe в «Этимологиях» — «холодный пруд или озеро (в горах)», от ᴹ√RINGI «холодный» (QL/80; PE16/145; Ety/RINGI).",
+   "en": "Frost became a lake: ᴱQ. ringwe in the Qenya Lexicon is “rime, frost” (in the 1920s word-lists “cold”), while ᴹQ. ringwe in the Etymologies is “cold pool or lake (in mountains)”, from ᴹ√RINGI “cold” (QL/80; PE16/145; Ety/RINGI)."
+  },
+  {
    "kind": "named",
    "ids": [
     "1223050479",

@@ -2441,6 +2441,60 @@
    "en": "The beech from a “point”: in the Qenya Lexicon ᴱQ. neldor “beech” stands under the early root ᴱ√NELE “point” beside nele “tooth” and nelt “corner”, and Gnomish G. deldron “beech” almost certainly goes back to a strengthened ndel- of the same root; perhaps for its sharp three-edged nuts, though Tolkien gave no explanation, and later neldor became the “three-trunked” tree from the root for “three” (QL/65; GL/30)."
   },
   {
+   "kind": "shift",
+   "ids": [
+    "2758426527",
+    "87390175"
+   ],
+   "ru": "Физическое поле — «готовность»: ᴺQ. fermië, слово Араэля, от Q. ferya- «приготовить (без промедления)»; поле понято как «стоящая наготове готовность», сокращение tárafermië.",
+   "en": "A physical field is “readiness”: ᴺQ. fermië, a coinage by Arael, is from Q. ferya- “to make ready (promptly)”; the field is understood as “standing readiness”, a reduction of tárafermië."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "439198369",
+    "1102274685"
+   ],
+   "ru": "ᴺQ. hwinda — «безумный, сумасшедший»: от ᴹQ. hwinde «водоворот, вихрь» безумие понято как круговорот.",
+   "en": "ᴺQ. hwinda is “mad, crazy”: from ᴹQ. hwinde “eddy, whirlpool”, madness is understood as a whirl."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1539515987",
+    "3914786375"
+   ],
+   "ru": "Груша — «капля»: ᴺQ. líva от ᴹ√LIB¹ «капать», по каплевидной форме плода; слово Луиньелле.",
+   "en": "The pear is a ‘drop’: ᴺQ. líva from ᴹ√LIB¹ ‘drip’, for the drop-like shape of the fruit; a word by Luinyelle."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2303260557",
+    "2707610183"
+   ],
+   "ru": "Запятая — «связка»: ᴺQ. nutta, буквально «то, что связывает, скрепляет», от ᴹ√NUT «вязать, связывать»; слово Ракуна.",
+   "en": "The comma is a ‘tie’: ᴺQ. nutta, literally ‘that which ties or binds (together)’, from ᴹ√NUT ‘tie, bind’; a word by Raccoon."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "2671994255",
+    "3938045535"
+   ],
+   "ru": "ᴺQ. tiuta- — «подтверждать» и «утешать», изначально «делать крепким»: от ᴹ√TIW «толстый, жирный» утешение понято как то, что делает человека плотнее и твёрже.",
+   "en": "ᴺQ. tiuta- is “to confirm” and “to comfort, console”, originally “to make firm”: from ᴹ√TIW “fat, thick”, comfort is what makes one thicker and firmer."
+  },
+  {
+   "kind": "shift",
+   "ids": [
+    "1815491119",
+    "2550799343"
+   ],
+   "ru": "Ползти — перевёрнутая «щекотка»: ᴺQ. tixa- «ползти», слово Луиньелле, построено на перестановке ᴺ√KIT «щекотать».",
+   "en": "To crawl is “tickle” turned around: ᴺQ. tixa- “to crawl”, coined by Luinyelle, is built on an inversion of ᴺ√KIT “tickle”."
+  },
+  {
    "kind": "drift",
    "ids": [
     "270459911",
@@ -8443,6 +8497,416 @@
    "en": "A hummock is “stiffened together”: N. gwastar “hummock” = gwa- “together” + ᴹ√STAR “stiff” (Ety/STAR; WŌ)."
   },
   {
+   "kind": "named",
+   "ids": [
+    "3375513149",
+    "3139850309"
+   ],
+   "ru": "Придираться — «þ-кать»: ᴺQ. súleta- (слово Луиньелле) — каузатив от имени тенгвы Q. súlë, þúlë «дыхание, дух», которую ныне читают как s; кто выговаривает þúleta-, признаёт придирку справедливой, кто súleta- — нет.",
+   "en": "To nitpick is to ‘make þúle’: ᴺQ. súleta- (Luinyelle’s coinage) is a causative from Q. súlë, þúlë ‘breath, spirit’, the name of the tengwa now pronounced s; saying þúleta- grants that the nitpick is fair, saying súleta- does not."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3646584473",
+    "1613809687",
+    "3686939787"
+   ],
+   "ru": "Известняк — «растущий камень»: alon = ala- «сажать, растить» + ondo «камень (как вещество), скала».",
+   "en": "Limestone is ‘grow-stone’: alon = ala- ‘to plant, grow’ + ondo ‘stone (as a material), rock’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3958415465",
+    "1336115611",
+    "3921937245"
+   ],
+   "ru": "Азалия и рододендрон — «доблестный цветок»: astallos = усиленный ᴺ√STAL «*доблестный» + √LOT(H) «цветок».",
+   "en": "The azalea and rhododendron are the ‘valiant flower’: astallos = augmented ᴺ√STAL ‘*valiant’ + √LOT(H) ‘flower’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1117584629",
+    "875081585"
+   ],
+   "ru": "Бирюза — «бледный цвет прибоя»: ᴺQ. falwa, слово Валери, — прилагательное от √PHAL «пена, плеск».",
+   "en": "Turquoise is “pale surf colour”: ᴺQ. falwa, a coinage by Valerie, is an adjective from √PHAL “foam, splash”."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2369213625",
+    "2898800039",
+    "1726258315"
+   ],
+   "ru": "Нарвал — «ледяной копейщик»: ᴺQ. helcehtyar = ᴹQ. helke «лёд» + ᴹQ. ehtyar «копейщик»; слово Валери.",
+   "en": "The narwhal is an ‘ice-spearman’: ᴺQ. helcehtyar = ᴹQ. helke ‘ice’ + ᴹQ. ehtyar ‘spearman’; a word by Valerie."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "712652669",
+    "3631481693",
+    "2707392759",
+    "2971302431"
+   ],
+   "ru": "Лицемерие — «самоукрашательство»: ᴺQ. imnetyalë (и прил. imnetyala «лицемерный») = im- «сам, тот же» + netya- «прихорашивать, украшать».",
+   "en": "Hypocrisy is ‘self-adornment’: ᴺQ. imnetyalë (and the adjective imnetyala ‘hypocritical’) = im- ‘self, same’ + netya- ‘to trim, adorn’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1633715209",
+    "652229961",
+    "2783018231",
+    "3277535253"
+   ],
+   "ru": "Нарцисс — «жёлтый смех»: ᴺQ. lalië-malina = lalië «смех» + malina «жёлтый», обновление раннего ᴱQ. kankale-malina из «Qenya Lexicon» (QL/44).",
+   "en": "The daffodil is “yellow laughter”: ᴺQ. lalië-malina = lalië “laughter” + malina “yellow”, an update of early ᴱQ. kankale-malina from the Qenya Lexicon (QL/44)."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "404694877",
+    "2463173891"
+   ],
+   "ru": "Евангелие — «ловец сетью»: ᴺQ. raitando от Q. raita- «плести сеть; ловить сетью».",
+   "en": "The gospel is a ‘net-catcher’: ᴺQ. raitando from Q. raita- ‘to make network; to catch in a net’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3289515269",
+    "3241401725",
+    "2475504767"
+   ],
+   "ru": "Корунд — «твёрдое солнце»: sardanar = sarda «твёрдый (как камень)» + Anar «Солнце».",
+   "en": "Corundum is a ‘hard sun’: sardanar = sarda ‘hard (as stone)’ + Anar ‘Sun’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "501425665",
+    "3408200903",
+    "2769781381"
+   ],
+   "ru": "Алоэ — «орлиное дерево», как английское eaglewood: sortöa = ᴹ√THOR(ON) «стремительно падать вниз», корень слов «орёл», + töa «дерево (как материал)»; слово Фаускангера.",
+   "en": "Aloe is ‘eaglewood’, as in English: sortöa = ᴹ√THOR(ON) ‘come swooping down’, the root of eagle words, + töa ‘wood (as material)’; a word of Fauskanger’s."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1370802239",
+    "64743683",
+    "2659335039"
+   ],
+   "ru": "Растратить — «наполнить не туда»: usquanta-, слово Кристофера Гилсона, = us- «негодный, дурной, бесполезный» + quanta- «наполнять».",
+   "en": "To squander is to ‘fill wrongly’: usquanta-, coined by Christopher Gilson, = us- ‘unsuitable, bad, useless’ + quanta- ‘fill’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1510008071",
+    "2015886571",
+    "1599566955",
+    "2823618849"
+   ],
+   "ru": "Косметика — средство «доделать лицо»: (sir)ritwa = √STIR «лицо» + √SRIT «завершать работу, наносить последние штрихи» + суффикс орудия ✶-mā, слово Луиньелле.",
+   "en": "Make-up is a means of ‘finishing the face’: (sir)ritwa = √STIR ‘face’ + √SRIT ‘complete a work, add the finishing touches’ + the instrumental suffix ✶-mā, a word by Luinyelle."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3923884485",
+    "3579488663",
+    "1472988455"
+   ],
+   "ru": "Послушный — «прилипающий к приказу»: canwahimya = canwa «объявление, приказ» + ᴹQ. him- «прилипать, держаться».",
+   "en": "Obedient is ‘order-adhering’, sticking to the command: canwahimya = canwa ‘announcement, order’ + ᴹQ. him- ‘to adhere’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "500830969",
+    "2372856703",
+    "3921937245"
+   ],
+   "ru": "Тюльпан — «цветок-шапка»: carpalos = carpë «шапка» + √LOT(H) «цветок»; как и в европейских языках, где «тюльпан» восходит к «тюрбану».",
+   "en": "The tulip is the ‘hat-flower’: carpalos = carpë ‘hat’ + √LOT(H) ‘flower’, much as European tulip goes back to ‘turban’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1728138545",
+    "2394428783",
+    "2953589645"
+   ],
+   "ru": "Спаржа — «палец земли»: ᴺQ. cemellet = cemen «земля» + сокращённое ✶lepetā «палец» (слово Луиньелле).",
+   "en": "Asparagus is an ‘earth-finger’: ᴺQ. cemellet = cemen ‘earth’ + a reduced ✶lepetā ‘finger’ (a coinage by Luinyelle)."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "152715899",
+    "4096399935",
+    "2248528883"
+   ],
+   "ru": "Грецкий орех — «орех-череп»: ᴺQ. corpecco = corpë «череп» + pecco «орех» (слово Ангона).",
+   "en": "The walnut is a ‘skull-nut’: ᴺQ. corpecco = corpë ‘skull’ + pecco ‘nut’ (a coinage by Angon)."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3136347151",
+    "1833310499",
+    "749112953"
+   ],
+   "ru": "Облегчение — «падение ноши», как груз с плеч: ᴺQ. cólolante = cólo «ноша, бремя» + lanta «падение».",
+   "en": "Relief is ‘the fall of the burden’, a weight off one’s shoulders: ᴺQ. cólolante = cólo ‘burden’ + lanta ‘fall’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3899728433",
+    "1319998893",
+    "39949443"
+   ],
+   "ru": "Светлячок — «звёздная мушка»: ᴺQ. elenitsë = elen «звезда» + itsë «муха, мошка».",
+   "en": "The firefly is a ‘star-fly’: ᴺQ. elenitsë = elen ‘star’ + itsë ‘(small) fly’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "745439191",
+    "1313199847",
+    "3950740861"
+   ],
+   "ru": "Пограничная марка — «подол земли»: glandor = glân «кайма, подол (ткани и рукоделья)» + dôr «земля»; слово Валери.",
+   "en": "A march is the land’s ‘hem’: glandor = glân ‘hem, border (of textiles and other hand-made things)’ + dôr ‘land’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2408415795",
+    "1647088037",
+    "2575504447"
+   ],
+   "ru": "Бровь — «кровля глаза»: hendelu = hen(d) «глаз» + N. telu «купол, высокая кровля»; слово Тамаша Ференца.",
+   "en": "The brow is the ‘eye-roof’: hendelu = hen(d) ‘eye’ + N. telu ‘dome, high roof’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1722299371",
+    "4054949657",
+    "2990893285"
+   ],
+   "ru": "Сердцебиение — «сердечный барабан»: hontompa = hón «сердце (орган)» + tompa «(малый) барабан».",
+   "en": "A heartbeat is a ‘heart-drum’: hontompa = hón ‘heart (physical organ)’ + tompa ‘(small) drum’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3416655953",
+    "4179712901",
+    "1836197855"
+   ],
+   "ru": "Зависть — «злое зрение»: ᴺQ. hrúcen = hru- «злой, дурной» + cen «зрение», как в латинском invidia, «недоброе глядение».",
+   "en": "Envy is ‘evil-sight’: ᴺQ. hrúcen = hru- ‘evil-’ + cen ‘sight’, as in Latin invidia, ‘looking askance’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1138136865",
+    "926599885",
+    "3855390275"
+   ],
+   "ru": "Пемза — «губчатый камень»: hwandasar = hwan «губка, гриб» + sar «камень (небольшой)».",
+   "en": "Pumice is ‘sponge-stone’: hwandasar = hwan ‘sponge, fungus’ + sar ‘(small) stone’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "458219787",
+    "1583596137",
+    "1954409315"
+   ],
+   "ru": "Оцепенение — «сон ума»: indolor = indo «состояние духа, мысль» + lórë «сон, сновидение» (ᴹQ. lóre «дремота»); слово Лаиквы.",
+   "en": "Stupor is ‘mind-sleep’: indolor = indo ‘(state of) mind, inner thought’ + lórë ‘dream’ (ᴹQ. lóre ‘slumber’); a coinage by Laiqua."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3392690011",
+    "258159641",
+    "3546800451"
+   ],
+   "ru": "Сложный, запутанный — «многонитный»: linipsinwa = li(n)- «много» + ipsin «тонкая нить»; слово Луиньелле.",
+   "en": "Complex, convoluted is ‘many-threaded’: linipsinwa = li(n)- ‘many’ + ipsin ‘fine thread’; a coinage by Luinyelle."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2654338951",
+    "3893277751",
+    "2355375457"
+   ],
+   "ru": "Убедить — «вговорить»: mirquet- = mir «внутрь» + quet- «говорить», как нем. einreden и русское «внушить».",
+   "en": "To persuade is to ‘into-talk’: mirquet- = mir ‘to the inside, into’ + quet- ‘to say, speak’, like German einreden."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "2798665677",
+    "1073746985",
+    "1601162693"
+   ],
+   "ru": "Кальмар — «чернильная рыба», как нем. Tintenfisch: mórolingwe = móro «чернила» (из раннего квенья) + lingwë «рыба».",
+   "en": "The squid is an ‘ink-fish’, like German Tintenfisch: mórolingwe = móro ‘ink’ (from Early Qenya) + lingwë ‘fish’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3575695369",
+    "3149142565",
+    "2660218905"
+   ],
+   "ru": "Почти — «к полному»: nabant = na «к, по направлению к» + pant «полный»; слово Хьяльмара Хольма.",
+   "en": "Almost is ‘towards full’: nabant = na ‘to, towards’ + pant ‘full’; a coinage by Hialmr Holm."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "631297975",
+    "800769433",
+    "3721387163"
+   ],
+   "ru": "Выкуп — «узы назад», освобождение из пут: ᴺQ. nanwera = nan- «назад, обратно» + ᴹ✶wedā «узы».",
+   "en": "A ransom is a ‘back-bond’, a release from bonds: ᴺQ. nanwera = nan- ‘back (again)’ + ᴹ✶wedā ‘bond’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "587328689",
+    "1552102041",
+    "1528181925"
+   ],
+   "ru": "Выдра — «водяной волк»: ᴺQ. nengarmo = nén «вода» + narmo «волк» (слово Дирхерона).",
+   "en": "The otter is a ‘water-wolf’: ᴺQ. nengarmo = nén ‘water’ + narmo ‘wolf’ (a coinage of Dírheron)."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "4277262847",
+    "1516575487",
+    "2256124959"
+   ],
+   "ru": "Тембр — «цвет голоса»: onquilë = √OM «о звучных звуках», корень óma «голос», + quilë «цвет, оттенок»; слово Луиньелле.",
+   "en": "Timbre is ‘voice-colour’: onquilë = √OM ‘of resonant sounds’, the root of óma ‘voice’, + quilë ‘colour, hue’; a coinage by Luinyelle."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "860834049",
+    "3716260439",
+    "246715839"
+   ],
+   "ru": "Упомянуть — «указать губами»: pententa- = √PEÑ «губа, рот» + tenta- «указывать, направлять»; слово Луиньелле.",
+   "en": "To mention is to ‘point with the lips’: pententa- = √PEÑ ‘lip, mouth’ + tenta- ‘point (to/out), indicate’; a coinage by Luinyelle."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "4034177453",
+    "2076017911",
+    "3630748889"
+   ],
+   "ru": "Пробегать текст — «читать вполглаза»: perhenta- = per- «полу-» + henta- «оглядывать, читать», глагол от hen «глаз»; слово Санвэ.",
+   "en": "To skim is to ‘half-eye’ a text: perhenta- = per- ‘half-’ + henta- ‘to eye, examine, read’, a verb from hen ‘eye’; a coinage by Sanwë."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "301367245",
+    "23535743",
+    "2581783165"
+   ],
+   "ru": "Легкомысленный — «перосердый»: quessehonda = quessë «перо» + honda «-сердый», по образцу толкиновского sincahonda «кремнесердый».",
+   "en": "Frivolous is ‘feather-hearted’: quessehonda = quessë ‘feather’ + honda ‘hearted’, on the model of Tolkien’s sincahonda ‘flint-hearted’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "1561835655",
+    "2871376991",
+    "2761759351"
+   ],
+   "ru": "Фанатик — «слуга неотступной мысли»: selmandur = selma «неподвижная мысль, воля» + -(n)dur «слуга».",
+   "en": "A fanatic is a ‘servant of a fixed idea’: selmandur = selma ‘fixed idea, will’ + -(n)dur ‘servant’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "319202749",
+    "113668315",
+    "1805133179"
+   ],
+   "ru": "Енот — «медведь-мойщик»: sovamorco = ᴺ√SOW «мыть» + ᴹQ. morko «медведь»; слово Dírheron по образцу немецкого Waschbär.",
+   "en": "The raccoon is a ‘wash-bear’: sovamorco = ᴺ√SOW ‘wash’ + ᴹQ. morko ‘bear’; Dírheron’s coinage after German Waschbär."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "4026242583",
+    "3158934985",
+    "2007866263"
+   ],
+   "ru": "Сваривать — «скреплять искрой»: tillimya- = TIN «искра, искриться» + limya- «соединять» (слово Луиньелле).",
+   "en": "To weld is to ‘spark-join’: tillimya- = TIN ‘spark’ + limya- ‘join’ (a coinage by Luinyelle)."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "4110520253",
+    "2829717375",
+    "3769968199"
+   ],
+   "ru": "Бардак — «троллья нора»: torcotun = Torco «тролль» + tundo «дыра».",
+   "en": "A mess is a ‘troll-hole’: torcotun = Torco ‘troll’ + tundo ‘hole’."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3455207491",
+    "514545285",
+    "3910325795"
+   ],
+   "ru": "Персик — «шерстяное яблоко»: tuorva = tó «шерсть» + orva «яблоко», как корнское aval gwlanek.",
+   "en": "The peach is a ‘wool-apple’: tuorva = tó ‘wool’ + orva ‘apple’, like Cornish aval gwlanek."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "94985051",
+    "2973873715",
+    "55597677"
+   ],
+   "ru": "Прокрастинация — «вечное удлинение»: vorotailë = vor(o)- «вечно, непрерывно» + tailë «удлинение»; слово Тамаша Ференца.",
+   "en": "Procrastination is ‘ever-lengthening’: vorotailë = vor(o)- ‘ever, continually’ + tailë ‘lengthening’; a coinage of Tamas Ferencz."
+  },
+  {
+   "kind": "named",
+   "ids": [
+    "3830453687",
+    "1266830029",
+    "3701117201"
+   ],
+   "ru": "Душный — «с поношенным воздухом», воздух износился, как старая вещь: yerwissa = ᴹ√GYER «старый, изношенный (о вещах)» + ᴹ√WIS «воздух».",
+   "en": "Stuffy is ‘with worn-out air’, air worn old like a thing: yerwissa = ᴹ√GYER ‘old, worn out (of things)’ + ᴹ√WIS ‘air’."
+  },
+  {
    "kind": "converge",
    "ids": [
     "3445738619",
@@ -10832,6 +11296,74 @@
    ],
    "ru": "Рассекать или сжимать: в «Этимологиях» и в 1948 году ᴹ√SYAD — «рассекать насквозь» (hyar- «рассекать», hast «удар топора»), а в обеих редакциях «Tengwesta Qenderinwa» и «Outline of Phonology» — «сжимать» (hyarna «сжатый»); по мнению Штрака, «сжимать» — отклонение, и √SYAD в целом значил «рассекать», хотя поздняя статья Eldamo дана с глоссой «compress» (Ety/SYAD; PE22/102; PE18/51, 101; PE19/45, 92).",
    "en": "Cleave or compress: in the Etymologies and in 1948 ᴹ√SYAD is “shear through, cleave” (hyar- “cleave”, hast “axe-stroke”), but in both versions of Tengwesta Qenderinwa and the Outlines of Phonology it is “compress” (hyarna “compressed”); Strack considers “compress” an aberration and √SYAD generally “cleave”, though Eldamo’s late entry carries the gloss “compress” (Ety/SYAD; PE22/102; PE18/51, 101; PE19/45, 92)."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "1721428077",
+    "662130851"
+   ],
+   "ru": "ᴺQ. telemmar «банк» — буквально «серебряный дом», из telpë (telep-) «серебро» + már «дом», но элементом слова в Eldamo указано Q. saila «мудрый».",
+   "en": "ᴺQ. telemmar ‘bank’ is literally ‘silver-house’, from telpë (telep-) ‘silver’ + már ‘house’, yet Eldamo lists Q. saila ‘wise’ as its element."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "1407780433",
+    "3394382045",
+    "2977430193"
+   ],
+   "ru": "ᴺQ. liscornë «пончик, сладкий жареный хлеб» по заметке — lissë «сладкий» + cornë «каравай», но среди элементов Eldamo вместо lissë¹ стоит Q. cirya¹ «корабль».",
+   "en": "ᴺQ. liscornë “doughnut, sweet fried bread” is per the note lissë “sweet” + cornë “loaf”, yet Eldamo lists Q. cirya¹ “ship” instead of lissë¹ among its elements."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "3173774935",
+    "1664305583"
+   ],
+   "ru": "Россыпь цветов — от снега: ᴺQ. olotsë «собрание цветов», слово Шапиро, Eldamo выводит из √(G)LOS «снег, белизна», но сама заметка эту связь не объясняет — то ли цветы в массе поняты как белый покров, то ли это ошибка данных.",
+   "en": "A mass of flowers from snow: ᴺQ. olotsë “collection of flowers”, a word of Shapiro’s, is derived in Eldamo from √(G)LOS “snow, whiteness”, but the note does not explain the link: either massed blossoms are seen as a white cover, or the data is in error."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "1313624043",
+    "2700941727",
+    "4158663553"
+   ],
+   "ru": "Печень — «плотная, твёрдая»: гномское G. rôn «печень» без ясной этимологии Штрак для ᴺS. rôn лишь предположительно выводит из √RON² «твёрдый, плотный, осязаемый».",
+   "en": "The liver as ‘the solid one’: Gnomish rôn ‘liver’ has no clear etymology, and Strack only tentatively derives ᴺS. rôn from √RON² ‘solid, tangible, firm’."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "4025953171",
+    "4053066113",
+    "3389605587"
+   ],
+   "ru": "Иногда — «может-время»: ailumë = ai «предположим, может быть» + lúmë «время», слово Тамаша Ференца.",
+   "en": "Sometimes is ‘maybe-time’: ailumë = ai ‘supposing, maybe’ + lúmë ‘time’, a word by Tamas Ferencz."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "1954645343",
+    "3368191295",
+    "23219073"
+   ],
+   "ru": "Том — «свёрнутое»: ᴺQ. corda «том, одна книга из серии» = √KOR «круглый» + ✶-dā «плод действия», по образцу лат. volumen (слово Араэля).",
+   "en": "A volume is a ‘thing rolled up’: ᴺQ. corda ‘volume, single book of a series’ = √KOR ‘round’ + ✶-dā ‘product of an action’, after Latin volumen (a suggestion by Arael)."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "1383334431",
+    "1552102041",
+    "2640939045"
+   ],
+   "ru": "Осьминог — «водяной паук»: ᴺQ. nenungol = nén «вода» + ungol «(чудовищный) паук».",
+   "en": "The octopus is a ‘water-spider’: ᴺQ. nenungol = nén ‘water’ + ungol ‘(monstrous) spider’."
   }
  ]
 }

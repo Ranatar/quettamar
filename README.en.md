@@ -338,7 +338,7 @@ the “form of another conception” mark, the card names neither their merge no
 they stand on their own. The marker ᴺQ.[ᴱQ.] belongs to the neologism and is hidden with it. The choice is remembered
 in the browser.
 
-**Unexpected etymologies** (a third view beside the graph and the origins map, address `#unexpected`) — a list of 1194 entries picked by hand, in
+**Unexpected etymologies** (a third view beside the graph and the origins map, address `#unexpected`) — a list of 1215 entries picked by hand, in
 `data/unexpected.json`; `make_graph.py` embeds it in the graph. Six sections: *shifts of meaning* — a root and
 derivatives far from it (√LAM “inarticulate sound” → Q. laman “animal”; √TOL “stick up” → Q. tollë “island”),
 *meaning across conceptions* — one form in an Eldamo nest whose meaning changed unexpectedly (ᴱQ. liante “tendril,

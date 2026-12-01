@@ -10836,6 +10836,177 @@
    "en": "‘Today’ and the river differ only in vowel length, as if recalling the river one cannot step into twice: S. sír ‘*this day, today’ from √HYA/KI/SI and sîr ‘river, stream’ from √SIR/SIÐI/SIŘI."
   },
   {
+   "kind": "homophone",
+   "ids": [
+    "600379281",
+    "833100145"
+   ],
+   "ru": "Герой и слеза звучат одинаково: ᴱN. nîr² «герой, князь, эльф-воин» от ᴱ✶NERE и nîr¹ «слеза».",
+   "en": "The hero and the tear sound the same: ᴱN. nîr² ‘hero, prince, warrior-elf’ from ᴱ✶NERE and nîr¹ ‘tear’."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "4119142445",
+    "1094982943"
+   ],
+   "ru": "Холм и яма звучат одинаково: ᴹ✶tundu¹ «холм, курган» от ᴹ√TUN и tundu² «яма, дыра» от ᴱ✶TUM(B)U.",
+   "en": "A hill and a hole sound the same: ᴹ✶tundu¹ ‘hill, mound’ from ᴹ√TUN and tundu² ‘hole’ from ᴱ✶TUM(B)U."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1733879207",
+    "1427636825"
+   ],
+   "ru": "Лилия и боль носят одно имя: ᴱQ. narwe¹ «(сладкая) лилия» от ᴱ√NṚÞṚ «сладко пахнуть» и narwe² «боль» от ✶nṝgwē.",
+   "en": "The lily and pain share one name: ᴱQ. narwe¹ ‘(sweet) lily’ from ᴱ√NṚÞṚ ‘smell sweet’ and narwe² ‘pain’ from ✶nṝgwē."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1274430911",
+    "340614377"
+   ],
+   "ru": "«Все» и «умереть» звучат почти одинаково: G. gôr «каждый, всякий; все» от ᴱ✶ŋguār и gor- «умирать» от ᴱ✶GWṚÐṚ.",
+   "en": "‘All’ and ‘to die’ sound almost alike: G. gôr ‘each, every; all’ from ᴱ✶ŋguār and gor- ‘to die’ from ᴱ✶GWṚÐṚ."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "4049082049",
+    "2992781345"
+   ],
+   "ru": "Ненависть и кровь звучат одинаково: ᴱQ. hari- «ненавидеть» и hari «кровь» от ᴱ✶HARA.",
+   "en": "Hatred and blood sound the same: ᴱQ. hari- ‘to hate’ and hari ‘blood’ from ᴱ✶HARA."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1318978407",
+    "1012736025"
+   ],
+   "ru": "Лето и песнь — одно слово: ᴹQ. laire¹ «лето» от ᴹ√LAYA и laire² «стихотворение» от ᴹ√GLIR.",
+   "en": "Summer and song are one word: ᴹQ. laire¹ ‘summer’ from ᴹ√LAYA and laire² ‘poem’ from ᴹ√GLIR."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "4053756473",
+    "4085198861"
+   ],
+   "ru": "Травинка и жидкий свет — одно слово: Q. linquë¹ «(лист) гиацинта», по Штраку, вероятно «*трава, травоподобный лист», и linquë² «светоносное вещество, жидкий свет» от √LIK «скользить, сочиться, капать».",
+   "en": "A blade of grass and liquid light are one word: Q. linquë¹ ‘(leaf of a) hyacinth’, per Paul Strack probably ‘*grass or grass-like leaf’, and linquë² ‘light-substance, liquid light’ from √LIK ‘glide, slip, slide, drip’."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "2815966649",
+    "3974564575"
+   ],
+   "ru": "Безмолвие и мерцание звёзд звучат одинаково: S. tîn³ «безмолвный, тихий» (вариант dîn от √DIN) и tîn¹ «искра, мерцание звёзд» от √TIN.",
+   "en": "Silence and the twinkling of stars sound the same: S. tîn³ ‘silent, quiet’ (a variant of dîn from √DIN) and tîn¹ ‘spark, sparkle, twinkle of stars’ from √TIN."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "2264058833",
+    "888464515"
+   ],
+   "ru": "Мёд и сестрёнка — одно слово: T. nettë² «мёд» от ✶negdē и nettë¹ «сестричка (уменьш.)» от √NETH.",
+   "en": "Honey and little sister are one word: T. nettë² ‘honey’ from ✶negdē and nettë¹ ‘sister (diminutive)’ from √NETH."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "4187921567",
+    "1268548799"
+   ],
+   "ru": "Тайное знание и смрад — одно слово: N. angol¹ «глубокое знание, магия» от ᴹ√ÑGOL и angol² «смрад» от ᴹ√ÑOL «пахнуть»; позднее Толкин переделал «смрад» в ongol.",
+   "en": "Deep lore and stench are one word: N. angol¹ ‘deep lore, magic’ from ᴹ√ÑGOL and angol² ‘stench’ from ᴹ√ÑOL ‘smell’; Tolkien later changed ‘stench’ to ongol."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3058990217",
+    "3075708713"
+   ],
+   "ru": "Сердце и гулкий удар — одно слово: ᴱQ. londa- «гудеть, грохать» от ᴱ√LOŘO и londa «сердце» (вариант hon, hond-).",
+   "en": "The heart and a booming bang are one word: ᴱQ. londa- ‘to boom, bang’ from ᴱ√LOŘO and londa ‘heart’ (a variant of hon, hond-)."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "2630650401",
+    "3847414239"
+   ],
+   "ru": "Жар и богатство — почти один корень: ᴱ√AWA «гореть; быть иссохшим, жёлтым, тёплым» и ᴱ√AW̯A «*богатство».",
+   "en": "Heat and wealth are almost one root: ᴱ√AWA “burn; be parched, yellow, warm” and ᴱ√AW̯A “*wealth”."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3939509697",
+    "2706181533"
+   ],
+   "ru": "«Слишком» и водопад различаются лишь долготой гласной: G. ach «слишком, *чрезмерно» от aki и âch «водопад» (вариант acha от aksa).",
+   "en": "‘Too much’ and a waterfall differ only in vowel length: G. ach ‘too, *excessively’ from aki and âch ‘waterfall’ (a variant of acha from aksa)."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "1674295359",
+    "4124171555"
+   ],
+   "ru": "Прах и кость — одно слово: ᴹQ. asto¹ «пыль» от ᴹ√ÁS-AT и asto² «кость» (основа astu-).",
+   "en": "Dust and bone are one word: ᴹQ. asto¹ ‘dust’ from ᴹ√ÁS-AT and asto² ‘bone’ (stem astu-)."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3076529389",
+    "75962847"
+   ],
+   "ru": "Женщина и благоухание звучат почти одинаково: Q. nís «женщина» от √NIS и nis- «*сладко пахнуть» от ✶NITH.",
+   "en": "Woman and fragrance sound almost alike: Q. nís ‘woman’ from √NIS and nis- ‘*to smell sweetly’ from ✶NITH."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "473073231",
+    "240352577"
+   ],
+   "ru": "Ноша и свет — одно слово: G. gaul¹ «ноша» из ✶dyulu и gaul² «свет», вариант gal(a) «дневной свет».",
+   "en": "A burden and a light are one word: G. gaul¹ ‘burden’ from ✶dyulu and gaul² ‘light’, a variant of gal(a) ‘daylight’."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "922620063",
+    "1952675039"
+   ],
+   "ru": "«Да» и «нет» — одно слово: Q. lá³ «да» от √LĀ и lá¹ «нет, не» от √ALA.",
+   "en": "‘Yes’ and ‘no’ are one word: Q. lá³ ‘yes’ from √LĀ and lá¹ ‘no, not’ from √ALA."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3747919453",
+    "1506773199"
+   ],
+   "ru": "Целомудренная и нагая — одно слово: ᴱN. orvaith¹ «необесчещенная» из or- + maith «похищение, насилие» от ᴱ√MAPA и orvaith² «без одежды» из or- + baith «одежда».",
+   "en": "Chaste and naked are one word: ᴱN. orvaith¹ ‘unravished’ from or- + maith ‘ravishment’ from ᴱ√MAPA and orvaith² ‘garmentless’ from or- + baith ‘garments’."
+  },
+  {
+   "kind": "homophone",
+   "ids": [
+    "3166314501",
+    "401724119"
+   ],
+   "ru": "Святое и иное — одно слово: ᴹQ. aina¹ «святой» от ᴹ√AYAN и aina² «иное, другое» — местоимение из «Указательных, относительных и соотносительных основ» (1948).",
+   "en": "The holy and the other are one word: ᴹQ. aina¹ ‘holy’ from ᴹ√AYAN and aina² ‘other’, a pronoun from Demonstrative, Relative, and Correlative Stems (1948)."
+  },
+  {
    "kind": "check",
    "ids": [
     "2108335185",
@@ -11401,6 +11572,24 @@
    ],
    "ru": "Осьминог — «водяной паук»: ᴺQ. nenungol = nén «вода» + ungol «(чудовищный) паук».",
    "en": "The octopus is a ‘water-spider’: ᴺQ. nenungol = nén ‘water’ + ungol ‘(monstrous) spider’."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "713601101",
+    "3423182753"
+   ],
+   "ru": "Eldamo не связывает эти корни, но, возможно, вместимость стала способностью: ᴹ√KAB² «быть в состоянии, способный» (1940-е) и √KAB «держать, вмещать, владеть» в поздней концепции.",
+   "en": "Eldamo does not link these roots, but perhaps capacity became capability: ᴹ√KAB² ‘to be able, capable’ (1940s) and √KAB ‘hold, contain, retain, possess’ in the late conception."
+  },
+  {
+   "kind": "check",
+   "ids": [
+    "3604522033",
+    "833503711"
+   ],
+   "ru": "Рана, ставшая напором? Eldamo не связывает эти корни по смыслу, но вычеркнутый ᴹ√NID² «ранить, повредить» в «Этимологиях» и поздний √NID «давить, толкать, принуждать; воля» имеют одну форму; Штрак лишь замечает, что NID¹ «прислоняться» мог заменить NID² словами иного значения.",
+   "en": "A wound that became pressure? Eldamo does not link these roots in sense, but the deleted ᴹ√NID² “hurt, injure” of the Etymologies and the late √NID “force, press(ure), thrust; will” share a form; Strack only notes that NID¹ “lean against” may have replaced NID² with words of different meaning."
   }
  ]
 }

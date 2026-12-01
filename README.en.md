@@ -299,6 +299,13 @@ only, with Ctrl (or Alt, ⌥) the sources only; with nothing to expand on that s
 expanded. The card has the same as the “← Sources” and “Derivatives →” buttons. Cognate links need no special
 handling: on the graph a cognate stands only on the way to a root, so it is always a source.
 
+The card also has the **farthest source** — the farthest ancestor by derivations, with the chain of steps (√KAL →
+√KALAR → ✶aklar(a) → Q. alcar); equal chains are all given (Q. anna — from √NA/ANA and from √AMA). The parts of
+compounds do not enter the chain: a compound has as many sources as parts, and for it the **sources of the parts** are
+given (Q. Ungoliantë — ᴹ√UÑG → ᴹQ. ungo and ᴹ√SLIG → ᴹQ. liantë). The **farthest descendants** are those at the
+greatest depth, compounds included, with the number of steps, folded. Both show when there is more than one step (one
+step is “Comes from” and “Gives”).
+
 Links go around nodes and their labels (their own ends' labels too). A link is drawn as a plain S-curve as long as it
 misses every node on its way. Where it would cross one, a passage is found first: through a stretch (a column of
 nodes) by one point at the free height nearest its course, or, failing that, level; at its own ends the link eases
@@ -356,11 +363,14 @@ a word opens it on the graph, switching on in the side panel its language and ki
 whose gloss shares nothing with that of the root and of the derivatives close to it; glosses with “(lit.)” and
 “(orig.)”; pairs of alike words without a common source), checked against Eldamo's notes, and from reading through 2373 Eldamo notes that explain an origin (because, so called, literally, originally, connected to…), and of compounds whose gloss shares nothing or little with their elements' (a literal picture: ᴱQ. Ungoliante, “cloud-spider”). Derivatives of roots, Eldamo nests, compounds and near-homophones were gone through twice: first with no word shared by the glosses, then with a partial overlap (at most a third of the words shared) where the rest is unexpected; all the agents passed over (the notes too) was looked through once more. The list was then extended from a blind census of all derivatives, compounds and meaning changes between conceptions (the `studies/metaphor-stages` study in Quettamin): the candidates with a shift score of 2–3 missing from the list were checked against their Eldamo entries; neo-words (coined, or Tolkien's words given a new etymology) were gone through the same way, keeping the most striking images.
 
-**Path between words** (a panel under the search; the ends are picked in the fields or with “path from here” / “path
-to here” in a card; address `#path-<A>-<B>-<kind>-<crossings>`). Three kinds:
+**Path between words** (a panel under the search; the ends are picked in the fields, with “path from here” / “path
+to here” in a card, or with Ctrl (⌘) + click on a second word while the first is selected; address
+`#path-<A>-<B>-<kind>-<crossings>`). Four kinds:
 
 - **kinship** — the nearest common source: a search up the links of origin from both ends, the source with the least
   sum of the two chains (Q. telpë and S. celeb — ✶kyelepē; Q. Elda and S. Edhel — ✶edelā);
+- **descent** — the nearest common descendant: a search down from both ends, most often a compound of the two or a
+  word derived from both (Q. alda and rembina — aldarembina);
 - **origin** — whether one comes from the other, along the links (√GAL² → ✶galadā → alda → aldarembina), either
   way round;
 - **any connection** — the shortest chain over all links, both ways.

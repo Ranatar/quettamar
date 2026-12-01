@@ -1004,8 +1004,8 @@
   "en": "Clear"
  },
  "path.pick": {
-  "ru": "Выберите оба конца: в полях выше или кнопками «путь отсюда» / «путь сюда» в карточке.",
-  "en": "Pick both ends: in the fields above or with “path from here” / “path to here” in a card."
+  "ru": "Выберите оба конца: в полях выше, кнопками «путь отсюда» / «путь сюда» в карточке или щелчком с Ctrl (⌘) по второму слову, когда первое выбрано.",
+  "en": "Pick both ends: in the fields above, with “path from here” / “path to here” in a card, or with Ctrl (⌘) + click on a second word while the first is selected."
  },
  "path.same": {
   "ru": "Начало и конец совпадают.",
@@ -1302,5 +1302,29 @@
  "ux.langs": {
   "ru": "Языки",
   "en": "Languages"
+ },
+ "card.origin": {
+  "ru": "Исток (ступеней: {n})",
+  "en": "Farthest source ({n} steps)"
+ },
+ "card.originParts": {
+  "ru": "Истоки частей",
+  "en": "Sources of the parts"
+ },
+ "card.farthest": {
+  "ru": "Дальше всего (ступеней: {n})",
+  "en": "Farthest descendants ({n} steps)"
+ },
+ "card.farMore": {
+  "ru": "и ещё {n}",
+  "en": "and {n} more"
+ },
+ "path.mode.heir": {
+  "ru": "потомство: ближайший общий потомок",
+  "en": "descent: the nearest common descendant"
+ },
+ "path.heir": {
+  "ru": "общий потомок:",
+  "en": "common descendant:"
  }
 }

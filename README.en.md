@@ -20,18 +20,22 @@ Besides the words of the lists, `words` holds four more kinds of entries, with t
   words of the group's languages with `<deprecated>`, not names, phrases, grammar or phonetics; roots are in the
   root index): 3366 + 3026 + 31, with roots found for 5551. `see_instead` is what Eldamo suggests instead;
 - **forms of other conceptions** (`merged_into`) — entries nested in a word's page and merged into it by
-  `<combine>` (in Q. cala: ᴹQ. kala and ᴱQ. kala¹; Eldamo shows them on the word's page, under it): 1664 + 944 + 54,
-  with roots for 2187;
-- **other ⚠️ words outside the lists** (`outside_lists: true`) — words of the group's languages that Eldamo marks ⚠️
-  and puts neither in a vocabulary list nor among the deprecated words: early (G. caineglad, ᴱQ., ᴱN., ᴱ✶),
-  rejected, deleted, unglossed (the reason is in `warnings`). Not names, phrases, grammar, phonetics, roots or `<see>`
-  stubs (those are only other spellings of words present anyway): 624 + 813 + 429, with roots for 1056. On the graph
-  they are hidden until their switch is on — except 470 that someone's tree of origin passes through: those always
-  show, as before;
-- **names** (`name: true`) — names of the group's languages (speech ending in `-name`: 1395 place names, 1247
-  masculine, 371 feminine, 814 other proper names, 211 collective ones like Q. Tareldar = tar-¹ + Elda). Eldamo keeps
-  them out of its lists, but their elements and derivations are those of words: 1512 + 2370 + 156, with roots for
-  3323. On the graph they are hidden until the “names” switch is on (except 388 on someone's way to a root);
+  `<combine>` (in Q. cala: ᴹQ. kala and ᴱQ. kala¹; Eldamo shows them on the word's page, under it): 1678 + 963 + 55,
+  with roots for 2209;
+- **other words outside the lists** (`outside_lists: true`) — every other word of the group's languages that is
+  neither in a vocabulary list nor among the deprecated words: those Eldamo marks ⚠️ — early (G. caineglad, ᴱQ., ᴱN.,
+  ᴱ✶), rejected, deleted, unglossed (the reason is in `warnings`); `<see>` stubs — other spellings of a word (G. nosc →
+  noth¹); words with only a neo gloss (Q. felehta- [unglossed], *to excavate); and every word of the languages of the
+  branch that no Eldamo list has (`extra` in `GROUPS`: Ancient Quenya, Middle Ancient Quenya and Vanyarin for `nq`;
+  Ancient Telerin, Old Sindarin, Old Noldorin and North Sindarin for `ns` — AQ. alaurē, Van. ezel(la), OS. ūba-,
+  ON. trebat-; their deprecated words too). Not names, phrases, grammar, phonetics or roots: 1408 + 1710 + 480, with
+  roots for 2451. On the graph they are hidden until their switch is on — except 836 that someone's tree of origin
+  passes through: those always show;
+- **names** (`name: true`) — names of the group's languages and of its branch, `<see>` stubs among them too (speech
+  ending in `-name`: 1416 place names, 1269 masculine, 383 feminine, 821 other proper names, 211 collective ones like
+  Q. Tareldar = tar-¹ + Elda). Eldamo keeps them out of its lists, but their elements and derivations are those of
+  words: 1524 + 2420 + 156, with roots for 3377. On the graph they are hidden until the “names” switch is on (except
+  425 on someone's way to a root);
   switching it on also brings in the names around the focus — Elda gains Tareldar, Eldarion, Elendil and others.
 
 The counts in `groups` (`count`, `with_roots`, `by_rule`) and the root index are for the words of the lists; the
@@ -96,14 +100,16 @@ it is its own root.
 - `same_as` — where Eldamo merges the root itself: the chain of its `<combine>` links and the Neo-Primitive root
   it is filed under (ᴹ√LUB² ≡ √LUB³ ≡ N√LUP). The last item is handy for matching roots of different periods.
 - `gaps` — parts without a root, in their place (Q. firya = √PHIR + -ya; suffixes, words without an etymology).
+  `gaps` holds the element itself; when it derives from a rootless primitive form, the tree goes on to that form
+  (Q. calima: -ima < ✶-imā).
 - `also` — roots from lower-ranked sources that are not among the chosen ones; each has a `rule` saying where it
   comes from.
 - `rule` — the rule that chose the roots; `uncertain` — the chain goes through `deprecated`, `cognate` or a struck
   reference (`struck`; such a root and tree node also carry `struck: true`).
 - `cognates` — the Cognates section of Eldamo's page (`allReferenceCognates` + `allWordCognates`: words of other
   languages joined by `<cognate>` through the word's references and the word itself, transitively): S. Edhelharn ~
-  Q. Elessar. A comparison, not origin; roots via a cognate are still taken by rule 8 only. 7497 entries have such
-  lists. On the graph — a “cognate” link without an arrow (5196 pairs; 681 nodes are known only as someone's cognate —
+  Q. Elessar. A comparison, not origin; roots via a cognate are still taken by rule 8 only. 7678 entries have such
+  lists. On the graph — a “cognate” link without an arrow (5241 pairs; 629 nodes are known only as someone's cognate —
   T., Ilk. and others — and stay off the origins map); the focus's cognates show at once, and the card has a
   “Cognates” section. The “+N” counters by a label do not count them, a double-click expands them too; in the path
   search a cognate is a loose link (weight 2) and a change of branch. Before, the graph showed a cognate only when a
@@ -139,6 +145,11 @@ When a word's roots are not chosen by its elements (but by a derivation, an inte
 none, its block still holds its elements (`parts`) beside the derivations (`from`): ᴹQ. mir < ᴹ√MĪ/IMI with the
 suffix -r², Q. calima < √KAL with the elements cal- (< √KAL) and -ima, NQ. aialca = ai(a)- + -lka (both rootless).
 This does not change the choice of roots (`roots`, `gaps`, `also`); 812 trees are completed this way.
+
+A rootless element that derives from a rootless primitive form goes on in the tree to that form (the element an
+ordinary node, the primitive form the gap): Q. calima = cal- + -ima < ✶-imā, S. adaneth = adan + -eth < ✶-ittā;
+1066 nodes in 1041 trees. A root in a tree has `derives_from`, the roots it derives from (a root outside the index
+too: ᴹ√MINIK(W), merged into the word ✶min(i)kewē̆, < ᴹ√MIN).
 
 ```
 python show.py --en --tree neo-roots.json alda estolië
@@ -198,7 +209,9 @@ np LUP 'hump, lump, fat'  recommended
 An entry has `form`, `lang`, `url`, `gloss` (and `ngloss` if different), `mark`, the status, and also
 `merged` (roots of other conceptions merged into this one by `<combine>`: √LAS¹ holds ᴹ√LAS¹ and ᴱ√LASA),
 `filed_under` / `filed_here` (the Neo-Primitive root it is filed under, and the roots filed under it), `see`,
-`derives_from` (roots the root itself derives from: ᴹ√GALAD < √GAL²) and `derivatives` — the words of the three
+`derives_from` (roots the root itself derives from, by its derivations and references — ᴹ√GALAD < √GAL² — and by
+its own elements: √NDU < √NŪ/UNU; in the records of `merged` and `filed_here`, the same for each root merged or filed
+there: ᴹ√BARAD < ᴹ√BAR) and `derivatives` — the words of the three
 lists that have this root among their chosen roots, by group, as links to their entries (`through` when the word
 names a root merged into this one: √LAS¹ also gets the words of ᴹ√LAS¹). Trees and glosses of the words are not
 repeated; they are in the word entries by `url`. Roots in `also` do not count as derivations.
@@ -217,7 +230,7 @@ root but into a Primitive Elvish word (ᴹ√LŌ → ✶lō¹, ᴱ√SA → ✶s
 An interactive d3 page: nodes are roots, primitive forms and words; arrows go from the source to what derives
 from it; colour and line pattern show the kind of link (derivation, element, merged form, stub, replacement, root
 via a cognate, and for roots — merging, filing under another root, derivation from a root; and cognates — without an
-arrow, a comparison rather than origin). The whole graph — 29,278 nodes and 48,795 links, nearly all in one component — is not drawn at once: that would be slow and unreadable.
+arrow, a comparison rather than origin). The whole graph — 30,810 nodes and 51,128 links, nearly all in one component — is not drawn at once: that would be slow and unreadable.
 The page shows a neighbourhood: the chosen word with its tree down to the roots and its nearest derivatives, or a
 root with its derivatives two steps deep; double-clicking a node expands its neighbours; “+N” right of a label is
 the number of the node's derivatives still hidden, left of it its sources. Shortcuts (`shortcut`) are hidden by default so that the path runs
@@ -252,7 +265,7 @@ In the graph's legend:
 - **deprecated words** — hidden by default; switched on, they show faded, and an “instead” link runs from such a
   word to what Eldamo suggests instead (the card has “Eldamo suggests instead” and “Replaces”). This link is not one
   of origin and is not part of the trees;
-- **other ⚠️ words outside the lists** — hidden by default (except those on someone's way to a root); switched on,
+- **other words outside the lists** (⚠️, other spellings, words of languages outside the lists) — hidden by default (except those on someone's way to a root); switched on,
   they show faded, with a dashed outline and a ⚠;
 - **forms of other conceptions** — a word and the forms nested in it (for roots, the roots merged into it and filed
   under it): the way they are laid out is described below;

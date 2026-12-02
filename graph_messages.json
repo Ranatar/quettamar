@@ -864,12 +864,12 @@
   "en": "Eldamo advises against this word for Neo-Eldarin and suggests no replacement"
  },
  "filter.other": {
-  "ru": "прочие слова с ⚠️ вне перечней (ранние, отвергнутые, вычеркнутые, без значения)",
-  "en": "other ⚠️ words outside the lists (early, rejected, deleted, unglossed)"
+  "ru": "прочие слова вне перечней (с ⚠️ — ранние, отвергнутые, вычеркнутые, без значения; иные написания; слова языков вне перечней)",
+  "en": "other words outside the lists (⚠️ — early, rejected, deleted, unglossed; other spellings; words of languages outside the lists)"
  },
  "legend.n.other": {
-  "ru": "слово вне перечней (⚠️ у Eldamo)",
-  "en": "word outside the lists (⚠️ in Eldamo)"
+  "ru": "слово вне перечней",
+  "en": "word outside the lists"
  },
  "tag.outside": {
   "ru": "вне перечней",
@@ -1292,8 +1292,8 @@
   "en": "deprecated"
  },
  "ux.st.o": {
-  "ru": "прочие с ⚠️ (ранние, отвергнутые, вычеркнутые)",
-  "en": "other with ⚠️ (early, rejected, struck)"
+  "ru": "прочие вне перечней (ранние, отвергнутые, вычеркнутые, иные написания)",
+  "en": "other outside the lists (early, rejected, struck, other spellings)"
  },
  "ux.st.n": {
   "ru": "имена",

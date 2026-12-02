@@ -26,6 +26,11 @@ KINDS = ['word', 'form', 'protoform', 'root']
 WARN = ['deprecated', 'deleted', 'rejected', 'doubtful', 'unglossed', 'early']
 
 
+def _load(path):
+    with open(path, encoding='utf-8') as f:
+        return json.load(f)
+
+
 def pid(url):
     return url.split('word-')[1].split('.')[0] if url else None
 
@@ -42,7 +47,7 @@ HEAD = """<!doctype html>
 
 
 def main(src, template, out, standalone=False):
-    doc = json.load(open(src, encoding='utf-8'))
+    doc = _load(src)
     nodes = {}          # id -> record
     edges = {}          # (from, to, rel) -> record
 
@@ -116,6 +121,7 @@ def main(src, template, out, standalone=False):
 
     gap_seq = [0]
     in_tree = set()     # nodes some word's tree passes through
+    rootderiv = set()   # (root, root) derivations of the roots on the trees
 
     def walk(parent_id, t):
         for c in t.get('parts', []) + t.get('from', []):
@@ -128,10 +134,16 @@ def main(src, template, out, standalone=False):
             node(ci, c['form'], c['lang'], c['kind'], c.get('gloss'))
             edge(ci, parent_id, c['rel'], c.get('written'), nm=bool(c.get('not_matched')),
                  sc=bool(c.get('shortcut')), st=bool(c.get('struck')))
+            for y in c.get('derives_from', []):          # a root of the tree from a root
+                yi = pid(y['url'])
+                node(yi, y['form'], y['lang'], 'root', y.get('gloss'))
+                rootderiv.add((yi, ci))
             walk(ci, c)
 
     for e in doc['words']:
         walk(pid(e['url']), e.get('tree', {}))
+    for a, b in sorted(rootderiv):
+        edge(a, b, 'rootderiv')
     # cognates: one link per pair, from the smaller page id; not where a cognate already gives a root
     before_cognates = set(nodes)
     for e in doc['words']:
@@ -185,6 +197,12 @@ def main(src, template, out, standalone=False):
             xi = pid(x['url'])
             node(xi, x['form'], x['lang'], 'root', x.get('gloss'))
             edge(xi, i, 'filed')
+        # the roots a merged or filed root derives from (ᴹ√BARAD < ᴹ√BAR)
+        for x in r.get('merged', []) + r.get('filed_here', []):
+            for y in x.get('derives_from', []):
+                yi = pid(y['url'])
+                node(yi, y['form'], y['lang'], 'root', y.get('gloss'))
+                edge(yi, pid(x['url']), 'rootderiv')
         for x in r.get('derives_from', []):
             xi = pid(x['url'])
             node(xi, x['form'], x['lang'], 'root', x.get('gloss'))
@@ -263,14 +281,15 @@ def main(src, template, out, standalone=False):
     # and a note in both languages; the page shows those whose nodes are on the graph
     picked = os.path.join(os.path.dirname(os.path.abspath(template)), 'data', 'unexpected.json')
     if os.path.exists(picked):
-        graph['unexpected'] = json.load(open(picked, encoding='utf-8'))
+        graph['unexpected'] = _load(picked)
     data = json.dumps(graph, ensure_ascii=False, separators=(',', ':'))
     data = data.replace('</', '<\\/')
-    page = open(template, encoding='utf-8').read()
+    with open(template, encoding='utf-8') as f:
+        page = f.read()
     assert '/*GRAPH*/' in page and '/*MESSAGES*/' in page
     # the interface catalog (key -> {ru, en}) lies next to the template
     messages = os.path.join(os.path.dirname(os.path.abspath(template)), 'graph_messages.json')
-    catalog = json.load(open(messages, encoding='utf-8'))
+    catalog = _load(messages)
     page = page.replace('/*MESSAGES*/', json.dumps(catalog, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'), 1)
     page = page.replace('/*GRAPH*/', data, 1)
     if standalone:

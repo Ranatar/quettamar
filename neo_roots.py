@@ -60,10 +60,12 @@ from collections import defaultdict
 SITE = 'https://eldamo.org/content/words/word-{}.html'
 # the languages of each vocabulary page (c:lang-words) and the ones the page filters out
 GROUPS = {
-    'nq': {'langs': ('nq', 'q', 'mq', 'eq'), 'name': 'Neo-Quenya'},
-    'ns': {'langs': ('ns', 's', 'n', 'en', 'g'), 'name': 'Neo-Sindarin'},
-    'np': {'langs': ('np', 'p', 'mp', 'ep'), 'name': 'Neo-Primitive Elvish'},
+    'nq': {'langs': ('nq', 'q', 'mq', 'eq'), 'name': 'Neo-Quenya', 'extra': ('aq', 'maq', 'van')},
+    'ns': {'langs': ('ns', 's', 'n', 'en', 'g'), 'name': 'Neo-Sindarin', 'extra': ('at', 'os', 'on', 'norths')},
+    'np': {'langs': ('np', 'p', 'mp', 'ep'), 'name': 'Neo-Primitive Elvish', 'extra': ()},
 }
+# 'extra': languages of the group's branch on no list of Eldamo (Ancient Quenya, Vanyarin; Ancient Telerin,
+# Old Sindarin, Old Noldorin, North Sindarin): their words are among the other words outside the lists
 FILTERED_LANGS = ('eq', 'en', 'g', 'ep')
 SINDARIN_LIKE = ('ns', 's', 'n', 'en', 'g', 'on', 'os', 'norths', 'ilk', 'eilk', 'dan', 'nan')
 PRIMITIVE = ('p', 'mp', 'ep', 'np')
@@ -321,6 +323,16 @@ class Resolver:
                     out.append(x)
         return out
 
+    def root_sources(self, w):
+        """The roots a root derives from: by its derivations and references (derived_from: ᴹ√GALAD
+        < √GAL²) and the roots its own elements name (√NDU, element √NŪ/UNU)."""
+        d = self.d
+        out = [x for x in self.derived_from(w) if d.is_root(x)]
+        for el in w.findall('element'):
+            if self.live(el, w):
+                out += [x for x in d.get_word(el)[:1] if d.is_root(x) and x is not w and x not in out]
+        return out
+
     def derived_from(self, w):
         """Words the word derives from: its <deriv> (c:get-word) and the words whose
         reference a <deriv source> of its valid references names (c:get-ref); plus
@@ -411,8 +423,23 @@ class Resolver:
                 for g in sub:
                     parts.append([dict(a, via=[step] + a['via']) for a in g])
             else:
-                parts.append([{'gap': e.get('page-id'), 'rel': 'element', 'via': []}])
+                # an element without a root ends at the primitive form it derives from, when there is
+                # one (Q. calima = cal- + -ima < ✶-imā; S. adaneth = adan + -eth < ✶-ittā): the tree
+                # shows that form, `element` keeps the element itself (the gap of the flat list)
+                proto = self.gap_form(e)
+                if proto is not None:
+                    parts.append([{'gap': proto.get('page-id'), 'rel': 'deriv', 'via': [step],
+                                   'element': e.get('page-id')}])
+                else:
+                    parts.append([{'gap': e.get('page-id'), 'rel': 'element', 'via': []}])
         return parts
+
+    def gap_form(self, w):
+        """The first primitive form (not a root) a word without roots derives from, or None."""
+        for x in self.derived_from(w):
+            if not self.d.is_root(x) and self.d.lang(x) in ('p', 'mp', 'ep'):
+                return x
+        return None
 
     def _candidates(self, w, depth, cognates, pid, parts, real, derived, direct):
         d = self.d
@@ -438,13 +465,14 @@ class Resolver:
                 if _real(g) or not g[0].get('gap'):
                     filled.append(g)
                     continue
-                form = d.by_id[g[0]['gap']].get('v') or ''
-                if form.startswith('-') or form.endswith('-') and d.speech(d.by_id[g[0]['gap']]) in ('pref', 'suf'):
+                el = g[0].get('element') or g[0]['gap']
+                form = d.by_id[el].get('v') or ''
+                if form.startswith('-') or form.endswith('-') and d.speech(d.by_id[el]) in ('pref', 'suf'):
                     filled.append(g)             # an affix is not a root's stand-in
                     continue
                 fit = [a for a in direct if a['id'] not in used
                        and same_first_consonant(form, d.by_id[a['id']].get('v'))]
-                filled.append([dict(a, via=[('element', g[0]['gap'])]) for a in fit] or g)
+                filled.append([dict(a, via=[('element', el)]) for a in fit] or g)
             if sum(1 for g in filled if _real(g)) >= 2:
                 parts, real = filled, [g for g in filled if _real(g)]
         if len(real) == 1 and not direct and len(inter) == 1:
@@ -802,33 +830,40 @@ def deprecated_words(d: Data, group: str):
 
 
 def other_words(d: Data, group: str, taken: set):
-    """The other words of the group's languages (c:lang-words) that Eldamo marks ⚠️ and keeps
-    out of both the vocabulary and the deprecation pages: early ones (G. caineglad, ᴱQ., ᴱN.,
-    ᴱ✶), rejected, deleted, unglossed. Not names, phrases, texts, grammar, phonetics or roots;
-    not the stubs that only point elsewhere (<see>: a spelling of a word shown anyway)."""
+    """The other words of the group's languages (c:lang-words) that are on neither the vocabulary nor
+    the deprecation pages: those Eldamo marks ⚠️ -- early ones (G. caineglad, ᴱQ., ᴱN., ᴱ✶), rejected,
+    deleted, unglossed --, the stubs that only point elsewhere (<see>: another spelling of a word, G.
+    nosc see noth¹), the words with only a neo gloss (Q. felehta- [unglossed], *to excavate), and every
+    word of the languages of the branch Eldamo lists nowhere ('extra': AQ. alaurē, Van. ezel(la), OS.
+    ūba-, ON. trebat-): every other word of these languages. Not names, phrases, texts, grammar,
+    phonetics or roots."""
     langs = GROUPS[group]['langs']
+    extra = GROUPS[group].get('extra', ())
     out = []
     for w in d.words:
-        if d.lang(w) not in langs or w.find('combine') is not None or w.find('deprecated') is not None:
+        lang = d.lang(w)
+        if lang not in langs + extra or w.find('combine') is not None:
             continue
-        if w.find('see') is not None or d.is_root(w) or w.get('page-id') in taken:
+        if w.find('deprecated') is not None and lang not in extra:
+            continue                     # on the deprecation pages
+        if d.is_root(w) or w.get('page-id') in taken:
             continue
         sp = d.speech(w) or ''
         if sp.endswith('-name') or sp in ('text', 'phrase', 'grammar', 'root') or sp.startswith('phone'):
             continue
-        if word_warnings(d, w):
-            out.append(w)
+        out.append(w)        # whatever keeps it off the lists (⚠️, <see>, [unglossed] with a neo gloss...)
     return out
 
 
 def name_words(d: Data, group: str, taken: set):
-    """Names of the group's languages (speech ...-name: places, persons, peoples like Q. Tareldar
-    = tar-¹ + Elda): Eldamo keeps them out of its vocabulary pages, but their elements and
-    derivations are the same as those of words. Not roots, not the <see> stubs, not merged forms."""
-    langs = GROUPS[group]['langs']
+    """Names of the group's languages and of its 'extra' ones (speech ...-name: places, persons, peoples
+    like Q. Tareldar = tar-¹ + Elda), the <see> stubs among them too: Eldamo keeps them out of its
+    vocabulary pages, but their elements and derivations are the same as those of words. Not roots,
+    not merged forms."""
+    langs = GROUPS[group]['langs'] + GROUPS[group].get('extra', ())
     out = []
     for w in d.words:
-        if d.lang(w) not in langs or w.find('combine') is not None or w.find('see') is not None:
+        if d.lang(w) not in langs or w.find('combine') is not None:
             continue
         if d.is_root(w) or w.get('page-id') in taken:
             continue
@@ -953,6 +988,10 @@ class Out:
     def alt(self, a, part, several):
         if 'id' in a:
             rec = self.word(a['id'])
+        elif a.get('element'):
+            # an element without a root, whose tree ends at its primitive form: the element is the gap
+            rec = self.word(a['element'])
+            a = dict(a, via=a['via'][:-1])
         elif a.get('gap'):
             rec = self.word(a['gap'])
         else:
@@ -1089,6 +1128,11 @@ class Tree:
                 canon = self.o.canonical(pid)
                 if canon:
                     rec['same_as'] = [self.o.word(x) for x in canon]
+                src = self.R.root_sources(self.d.by_id[pid])
+                if src:
+                    # the roots this root derives from (also for one outside the index: ᴹ√MINIK(W),
+                    # merged into the word ✶min(i)kewē̆, < ᴹ√MIN)
+                    rec['derives_from'] = [self.o.word(x.get('page-id')) for x in src]
         if n.get('gap'):
             rec['gap'] = True
         if n.get('struck'):
@@ -1337,6 +1381,16 @@ def build_root_index(d: Data, R: Resolver, entries):
                     todo.append(xp)
         return out
 
+    root_sources = R.root_sources
+
+    def with_sources(pid):
+        rec = o.word(pid)
+        w = d.by_id[pid]
+        src = root_sources(w) if d.is_root(w) else []
+        if src:
+            rec = dict(rec, derives_from=[o.word(x.get('page-id')) for x in src])
+        return rec
+
     # the words that use each root, credited to the root and to the roots it is merged into
     users = defaultdict(list)
     for e in entries:
@@ -1414,8 +1468,9 @@ def build_root_index(d: Data, R: Resolver, entries):
             rec['see'] = see
         mf = merged_from(pid)
         if mf:
-            # the roots (and words) of other conceptions Eldamo merged into this one
-            rec['merged'] = [o.word(x) for x in mf]
+            # the roots (and words) of other conceptions Eldamo merged into this one, each root with
+            # the roots it derives from (ᴹ√BARAD, merged into √BARAD, < ᴹ√BAR: Ety/BAR)
+            rec['merged'] = [with_sources(x) for x in mf]
         # a root filed under a Neo-Primitive root (p LUB³ under N√LUP)
         canon = o.canonical(pid)
         filed = [x for x in canon if x not in merged_into(pid)]
@@ -1424,8 +1479,8 @@ def build_root_index(d: Data, R: Resolver, entries):
         nested = [x.get('page-id') for x in w.iter('word') if x is not w and d.is_root(x)
                   and x.find('combine') is None and x.get('page-id') in listed]
         if nested:
-            rec['filed_here'] = [o.word(x) for x in nested]
-        src = [x for x in R.derived_from(w) if d.is_root(x)]
+            rec['filed_here'] = [with_sources(x) for x in nested]
+        src = root_sources(w)
         if src:
             rec['derives_from'] = [o.word(x.get('page-id')) for x in src]
         der = defaultdict(list)

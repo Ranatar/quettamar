@@ -118,7 +118,8 @@ if __name__ == '__main__':
     tree = '--tree' in args
     root = '--root' in args
     args = [a for a in args if a not in ('--tree', '--root', '--en')]
-    doc = json.load(open(args[0], encoding='utf-8'))
+    with open(args[0], encoding='utf-8') as f:
+        doc = json.load(f)
     want = set(args[1:])
     if root:
         for r in doc.get('roots', []):

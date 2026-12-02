@@ -8,8 +8,8 @@
   "en": "Graph of the origin of words and roots"
  },
  "page.stat": {
-  "ru": "Eldamo {v} · слов трёх перечней: {words} (и заменённых: {dep}, прочих с ⚠️: {oth}, имён: {nam}) · корней: {roots} · связей: {edges}",
-  "en": "Eldamo {v} · words of the three lists: {words} (and deprecated: {dep}, other ⚠️: {oth}, names: {nam}) · roots: {roots} · links: {edges}"
+  "ru": "Eldamo {v} · слов трёх перечней: {words} (и заменённых: {dep}, прочих вне перечней: {oth}, имён: {nam}) · корней: {roots} · связей: {edges}",
+  "en": "Eldamo {v} · words of the three lists: {words} (and deprecated: {dep}, other outside the lists: {oth}, names: {nam}) · roots: {roots} · links: {edges}"
  },
  "lang.switch": {
   "ru": "English",
